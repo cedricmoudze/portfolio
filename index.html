@@ -31,11 +31,33 @@ nav .wrap{display:flex;gap:20px;align-items:center;padding:12px max(5vw,16px);fl
 nav b{font-weight:800;margin-right:auto}
 nav a{text-decoration:none;color:var(--soft);font-weight:600;padding:8px 0}
 nav a:hover{color:var(--acc)}
-@media(max-width:600px){nav .wrap{flex-wrap:nowrap;overflow-x:auto;gap:16px}nav b{flex:none}nav a{flex:none;font-size:15px}}
+nav .wrap{flex-wrap:nowrap;gap:14px;position:relative}
+nav b{flex:none;white-space:nowrap}
+.links{display:flex;gap:20px;align-items:center;overflow-x:auto;scrollbar-width:none;min-width:0}
+.links::-webkit-scrollbar{display:none}
+.links a{flex:none}
+#menubtn{display:none;flex:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px;padding:0}
+#menubtn span{display:block;width:20px;height:2px;border-radius:2px;background:var(--ink);transition:transform .2s,opacity .2s}
+#menubtn[aria-expanded=true] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+#menubtn[aria-expanded=true] span:nth-child(2){opacity:0}
+#menubtn[aria-expanded=true] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+#menubtn:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.mono{display:none;width:40px;height:40px;border-radius:50%;background:var(--ink);color:var(--bg);place-items:center;font-size:13px;letter-spacing:.04em}
+@media(max-width:1100px){.links{gap:14px}nav a{font-size:15px}}
+@media(min-width:601px) and (max-width:1000px){nav .full{display:none}nav .mono{display:grid}nav .wrap{padding-left:max(4vw,16px);padding-right:max(4vw,16px)}.links{gap:11px;margin-left:auto}nav a{font-size:13.5px}}
+@media(min-width:601px) and (max-width:720px){.links{gap:9px}nav a{font-size:12.5px}#theme{width:40px;height:40px}}
+@media(max-width:600px){
+ nav b{margin-right:auto;font-size:16px}
+ #menubtn{display:flex}
+ .links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 14px 24px rgba(0,0,0,.14);padding:6px max(5vw,16px) 12px;max-height:calc(100dvh - 70px);overflow-y:auto}
+ .links.open{display:flex}
+ .links a{font-size:17px;padding:13px 4px;border-bottom:1px solid var(--line);color:var(--ink)}
+ .links a:last-child{border-bottom:0}
+}
 </style>
-<nav><div class="wrap"><b><a href="#top" style="text-decoration:none;color:var(--ink)">Cedric Moudze Tatsum</a></b><a href="#what">What I do</a><a href="#experience">Experience</a><a href="#cases">Case studies</a><a href="#skills">Skills</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a><button id="theme" type="button" aria-label="Switch to dark mode" title="Dark / light mode"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1Z"/></svg></button></div></nav>
+<nav><div class="wrap"><b><a href="#top" style="text-decoration:none;color:var(--ink)" aria-label="Cedric Moudze Tatsum, back to top"><span class="full">Cedric Moudze Tatsum</span><span class="mono" aria-hidden="true">CMT</span></a></b><div class="links" id="navlinks"><a href="#what">What I do</a><a href="#experience">Experience</a><a href="#cases">Case studies</a><a href="#skills">Skills</a><a href="#certifications">Certifications</a><a href="#news">Tech watch</a><a href="#contact">Contact</a></div><button id="menubtn" type="button" aria-expanded="false" aria-controls="navlinks" aria-label="Open menu"><span></span><span></span><span></span></button><button id="theme" type="button" aria-label="Switch to dark mode" title="Dark / light mode"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1Z"/></svg></button></div></nav>
 <style>
-#theme{position:sticky;right:0;box-shadow:-10px 0 12px var(--bg);flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);display:grid;place-items:center;cursor:pointer;margin-left:6px}
+#theme{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);display:grid;place-items:center;cursor:pointer;margin-left:6px}
 #theme:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 #theme svg{width:20px;height:20px}
 #theme .moon{display:none}
@@ -46,6 +68,13 @@ nav a:hover{color:var(--acc)}
 if(!t)t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';r.dataset.theme=t;
 const b=document.getElementById('theme');const lab=()=>b.setAttribute('aria-label',r.dataset.theme==='dark'?'Switch to light mode':'Switch to dark mode');lab();
 b.addEventListener('click',()=>{r.dataset.theme=r.dataset.theme==='dark'?'light':'dark';lab();try{localStorage.setItem('theme',r.dataset.theme)}catch(e){}});})();
+(()=>{const m=document.getElementById('menubtn'),l=document.getElementById('navlinks');
+const set=o=>{l.classList.toggle('open',o);m.setAttribute('aria-expanded',o);m.setAttribute('aria-label',o?'Close menu':'Open menu')};
+m.addEventListener('click',e=>{e.stopPropagation();set(!l.classList.contains('open'))});
+l.addEventListener('click',e=>{if(e.target.closest('a'))set(false)});
+document.addEventListener('click',e=>{if(l.classList.contains('open')&&!l.contains(e.target))set(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&l.classList.contains('open')){set(false);m.focus()}});
+matchMedia('(min-width:601px)').addEventListener('change',()=>set(false));})();
 </script>
 
 <main id="home">
@@ -70,6 +99,7 @@ b.addEventListener('click',()=>{r.dataset.theme=r.dataset.theme==='dark'?'light'
 .tlrow:hover .bar{opacity:.8}
 .axis{display:grid;grid-template-columns:118px minmax(0,1fr);gap:10px;font-size:13px;color:var(--soft)}
 .axis div{display:flex;justify-content:space-between}
+@media(max-width:480px){.axis div span:nth-child(2),.axis div span:nth-child(4){visibility:hidden}}
 .tlnote{font-size:13px;color:var(--soft);margin-top:6px}
 </style>
 <header class="band hero" id="top">
@@ -122,6 +152,23 @@ b.addEventListener('click',()=>{r.dataset.theme=r.dataset.theme==='dark'?'light'
 .fig b{display:block;font-size:clamp(32px,4vw,44px);font-weight:800;line-height:1;color:var(--acc)}
 .fig span{color:var(--soft);font-size:15px}
 </style>
+<style>
+.pulse{border-bottom:1px solid var(--line);background:var(--card)}
+.pulse .wrap{display:flex;align-items:center;gap:14px;padding:10px max(5vw,16px);min-height:46px}
+.pulse b{flex:none;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--acc);display:flex;align-items:center;gap:8px}
+.pulse b::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 0 var(--acc);animation:ping 2s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--acc) 60%,transparent)}100%{box-shadow:0 0 0 10px transparent}}
+.tick{flex:1;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 4%,#000 92%,transparent)}
+.tick ul{display:flex;gap:36px;list-style:none;margin:0;padding:0;width:max-content;animation:scroll 90s linear infinite}
+.tick:hover ul,.tick:focus-within ul{animation-play-state:paused}
+.tick li{white-space:nowrap;font-size:14px}
+.tick a{color:var(--ink);text-decoration:none}.tick a:hover{color:var(--acc)}
+.tick em{font-style:normal;color:var(--soft);font-size:12px;margin-right:6px;text-transform:uppercase;letter-spacing:.04em}
+@keyframes scroll{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.tick{overflow-x:auto}.tick ul{animation:none}}
+</style>
+<div class="pulse" id="pulse" hidden><div class="wrap"><b>Tech pulse</b><div class="tick"><ul id="tick"></ul></div></div></div>
+
 <section class="band figs" aria-label="Key figures"><div class="wrap" id="figs"></div></section>
 
 <style>
@@ -337,10 +384,32 @@ b.addEventListener('click',()=>{r.dataset.theme=r.dataset.theme==='dark'?'light'
 #copy{border:1px solid var(--bg);background:transparent;color:var(--bg);border-radius:10px;padding:0 16px;min-height:44px;cursor:pointer;font-weight:600}
 #contact p{margin:0;opacity:.8;font-size:15px}
 </style>
+<style>
+.nw .tabs{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 20px}
+.nw .tabs button{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.nw .tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.nlist{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.ncard{display:flex;flex-direction:column;gap:6px;padding:16px 18px;border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink);text-decoration:none;transition:border-color .15s,transform .15s}
+.ncard:hover{border-color:var(--acc);transform:translateY(-2px)}
+.ncard small{color:var(--soft);font-size:12px;text-transform:uppercase;letter-spacing:.05em}
+.ncard b{font-size:16px;line-height:1.3}
+.ncard span{color:var(--soft);font-size:13px;margin-top:auto}
+.nw .upd{font-size:13px;color:var(--soft);margin-top:14px}
+@media(max-width:600px){.nlist .ncard:nth-child(n+5){display:none}.nw .tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:-16px;padding-right:16px}.nw .tabs button{flex:none}}
+</style>
+<section class="band nw" id="news" hidden><div class="wrap">
+<h2>Tech watch</h2>
+<p class="hint">What I keep an eye on: the latest from Microsoft, cybersecurity, DevOps, digital transformation, AI and education. Refreshed automatically several times a day.</p>
+<div class="tabs" id="ntabs" role="group" aria-label="Filter news by topic"></div>
+<div class="nlist" id="nlist" aria-live="polite"></div>
+<p class="upd" id="nupd"></p>
+</div></section>
+
 <footer class="band" id="contact"><div class="wrap">
 <h2>Contact</h2>
 <div class="ct"><span>cedtats@outlook.com</span><button id="copy" type="button">Copy email</button><span>+1 (613) 209-0827</span><span>+237 698 38 97 84</span><a href="https://wa.me/237698389784" target="_blank" rel="noopener">WhatsApp</a><a href="https://calendly.com/cedtats/30min" target="_blank" rel="noopener">Book a 30-min call</a><a href="Cedric-Moudze-Tatsum-CV.pdf" download>Download CV</a><a href="https://www.linkedin.com/in/cedricmoudze/">linkedin.com/in/cedricmoudze</a></div>
 <p>Open to senior cloud, infrastructure, network security and IT management roles in Canada, and to Microsoft training engagements.</p>
+<p style="margin-top:10px;font-size:13px">This site counts visits anonymously (country, city, device type and network). It sets no cookies and stores no IP address.</p>
 </div></footer>
 
 <script>
@@ -664,6 +733,31 @@ return `<svg viewBox="0 0 320 180" aria-hidden="true"><defs><linearGradient id="
 $('road').innerHTML=MS.map(m=>`<div class="ms${m[2]?' hi':''}"><b>${m[0]}</b><span>${esc(m[1])}</span></div>`).join('');
 apply();route();
 }
+</script>
+<script>
+(async()=>{
+const $=id=>document.getElementById(id),E=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let d;try{const r=await fetch('news.json',{cache:'no-cache'});if(!r.ok)return;d=await r.json()}catch(e){return}
+const items=(d.items||[]).filter(i=>i.title&&/^https?:/.test(i.link));if(!items.length)return;
+const ago=t=>{const s=(Date.now()-Date.parse(t))/36e5;return isNaN(s)?'':s<1?'just now':s<24?Math.round(s)+' h ago':Math.round(s/24)+' d ago'};
+const card=i=>`<a class="ncard" href="${E(i.link)}" target="_blank" rel="noopener"><small>${E(i.topic)}</small><b>${E(i.title)}</b><span>${E(i.source)}${i.date?' · '+ago(i.date):''}</span></a>`;
+const top=[];const seen=new Set();for(const i of items){if(!seen.has(i.topic)){seen.add(i.topic);top.push(i)}}
+const tk=[...top,...items.filter(i=>!top.includes(i)).slice(0,6)];
+$('tick').innerHTML=[...tk,...tk].map((i,n)=>`<li${n>=tk.length?' aria-hidden="true"':''}><em>${E(i.topic)}</em><a href="${E(i.link)}" target="_blank" rel="noopener"${n>=tk.length?' tabindex="-1"':''}>${E(i.title)}</a></li>`).join('');
+$('pulse').hidden=false;
+const topics=['All',...new Set(items.map(i=>i.topic))];let cur='All';
+const draw=()=>{$('nlist').innerHTML=(cur==='All'?top.concat(items.filter(i=>!top.includes(i))).slice(0,9):items.filter(i=>i.topic===cur).slice(0,9)).map(card).join('');
+$('ntabs').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===cur))};
+$('ntabs').innerHTML=topics.map(t=>`<button type="button" data-t="${E(t)}">${E(t)}</button>`).join('');
+$('ntabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){cur=b.dataset.t;draw()}});
+draw();if(d.updated)$('nupd').textContent='Last refreshed '+new Date(d.updated).toLocaleString();$('news').hidden=false;
+})();
+/* Anonymous visit counter: sends no cookie and no personal data. The endpoint adds coarse location and network from the request, then writes one line to a private log. */
+(()=>{const EP='';if(!EP||navigator.webdriver)return;
+let k='v';try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1')}catch(e){}
+const w=innerWidth,ua=navigator.userAgent,dev=/iPad|Tablet/i.test(ua)||(/Android/i.test(ua)&&!/Mobi/i.test(ua))?'tablet':/Mobi|iPhone|Android/i.test(ua)?'phone':'desktop';
+const body=JSON.stringify({p:location.pathname+location.hash.slice(0,40),r:document.referrer?new URL(document.referrer).hostname:'',d:dev,w,l:navigator.language,tz:Intl.DateTimeFormat().resolvedOptions().timeZone});
+try{navigator.sendBeacon?navigator.sendBeacon(EP,body):fetch(EP,{method:'POST',body,keepalive:true})}catch(e){}})();
 </script>
 </body>
 </html>

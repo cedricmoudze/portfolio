@@ -1,0 +1,8 @@
+name = "portfolio-visits"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+ALLOWED_ORIGIN = "https://cedricmoudze.github.io"
+LOG_REPO = "cedricmoudze/portfolio-visits"
+# GITHUB_TOKEN is a secret: run  npx wrangler secret put GITHUB_TOKEN
