@@ -5,4 +5,8 @@ compatibility_date = "2025-09-01"
 [vars]
 ALLOWED_ORIGIN = "https://cedricmoudze.github.io"
 LOG_REPO = "cedricmoudze/portfolio-visits"
+GEO_CONTINENTS = "NA,SA,EU"
+CV_REGIONAL_PATH = "cv/Cedric-Moudze-Tatsum-CV-canada.pdf"   # file inside the private repo
+CV_NEUTRAL_URL = "https://cedricmoudze.github.io/portfolio/Cedric-Moudze-Tatsum-CV.pdf"
+# GEO_COUNTRIES, GEO_LOCATION, GEO_PHONE and GEO_ROLES are set in the Cloudflare dashboard only
 # GITHUB_TOKEN is a secret: run  npx wrangler secret put GITHUB_TOKEN
