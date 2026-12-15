@@ -741,11 +741,11 @@ let d;try{const r=await fetch('news.json',{cache:'no-cache'});if(!r.ok)return;d=
 const items=(d.items||[]).filter(i=>i.title&&/^https?:/.test(i.link));if(!items.length)return;
 const ago=t=>{const s=(Date.now()-Date.parse(t))/36e5;return isNaN(s)?'':s<1?'just now':s<24?Math.round(s)+' h ago':Math.round(s/24)+' d ago'};
 const card=i=>`<a class="ncard" href="${E(i.link)}" target="_blank" rel="noopener"><small>${E(i.topic)}</small><b>${E(i.title)}</b><span>${E(i.source)}${i.date?' · '+ago(i.date):''}</span></a>`;
-const top=[];const seen=new Set();for(const i of items){if(!seen.has(i.topic)){seen.add(i.topic);top.push(i)}}
+const top=['Microsoft','Cybersecurity','DevOps','Digital transformation','AI','Education'].map(t=>items.find(i=>i.topic===t)).filter(Boolean);
 const tk=[...top,...items.filter(i=>!top.includes(i)).slice(0,6)];
 $('tick').innerHTML=[...tk,...tk].map((i,n)=>`<li${n>=tk.length?' aria-hidden="true"':''}><em>${E(i.topic)}</em><a href="${E(i.link)}" target="_blank" rel="noopener"${n>=tk.length?' tabindex="-1"':''}>${E(i.title)}</a></li>`).join('');
 $('pulse').hidden=false;
-const topics=['All',...new Set(items.map(i=>i.topic))];let cur='All';
+const ORD=['Microsoft','Cybersecurity','DevOps','Digital transformation','AI','Education'];const topics=['All',...ORD.filter(t=>items.some(i=>i.topic===t))];let cur='All';
 const draw=()=>{$('nlist').innerHTML=(cur==='All'?top.concat(items.filter(i=>!top.includes(i))).slice(0,9):items.filter(i=>i.topic===cur).slice(0,9)).map(card).join('');
 $('ntabs').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===cur))};
 $('ntabs').innerHTML=topics.map(t=>`<button type="button" data-t="${E(t)}">${E(t)}</button>`).join('');
