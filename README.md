@@ -93,10 +93,10 @@ It also runs unchanged on **Azure Static Web Apps** (Free plan), which adds a gl
 
 - **LinkedIn:** [linkedin.com/in/cedricmoudze](https://www.linkedin.com/in/cedricmoudze/)
 - **Email:** cedtats@outlook.com
-- **Location:** Douala, Cameroon. Open to relocation to Ottawa, ON
+- **Location:** Douala, Cameroon. Open to remote work and relocation worldwide
 - **Languages:** English and French
 
-Open to senior cloud, infrastructure, network security and IT management roles in Canada, and to Microsoft training engagements.
+Open to senior cloud, infrastructure, network security and IT management roles, remote or with relocation worldwide, and to Microsoft training engagements.
 
 ---
 

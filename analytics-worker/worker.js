@@ -9,6 +9,7 @@
 //   GITHUB_TOKEN   fine-grained token, "Contents: Read and write" on the log repo only
 //   LOG_REPO       e.g. cedricmoudze/portfolio-visits   (private repository)
 //   ALLOWED_ORIGIN https://cedricmoudze.github.io
+//   GEO_COUNTRIES, GEO_LOCATION, GEO_PHONE, GEO_ROLES  see geo() below
 
 const HEADER = "utc_time,local_time,country,region,city,timezone,asn,network_or_company,device,os,browser,screen_width,language,referrer,page";
 
@@ -21,6 +22,7 @@ export default {
       "Access-Control-Allow-Headers": "Content-Type",
     };
     if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: cors });
+    if (req.method === "GET" && new URL(req.url).pathname === "/geo") return geo(req, env, cors);
     if (req.method !== "POST") return new Response("ok", { headers: cors });
     if ((req.headers.get("Origin") || "") !== allowed) return new Response(null, { status: 403 });
 
@@ -49,6 +51,20 @@ export default {
     return new Response(null, { status: 204, headers: cors });
   },
 };
+
+// Region-specific contact details. The text lives in Worker variables, not in the public site:
+//   GEO_COUNTRIES  comma-separated ISO codes that see it, e.g. "CA,US,LU"
+//   GEO_LOCATION, GEO_PHONE, GEO_ROLES  the strings to show
+function geo(req, env, cors) {
+  const country = (req.cf && req.cf.country) || "";
+  const list = (env.GEO_COUNTRIES || "").split(",").map((s) => s.trim().toUpperCase()).filter(Boolean);
+  const body = list.includes(country)
+    ? { show: true, location: env.GEO_LOCATION || "", phone: env.GEO_PHONE || "", roles: env.GEO_ROLES || "" }
+    : { show: false };
+  return new Response(JSON.stringify(body), {
+    headers: { ...cors, "Content-Type": "application/json", "Cache-Control": "private, no-store", Vary: "Origin" },
+  });
+}
 
 function str(v, n) { return typeof v === "string" ? v.slice(0, n) : ""; }
 function num(v) { return Number.isFinite(v) ? Math.round(v) : ""; }
