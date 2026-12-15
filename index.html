@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cedric Moudze Tatsum portfolio</title>
+<meta name="claude:search" content="An interactive professional portfolio for a senior cloud, systems and network engineer. Visitors browse a career timeline, open each role's project case studies laid out as problem, evaluation, deployment and result, and filter by skill or keyword. Clean, light layout like an online resume with case studies.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbfbf2,#0d1c24);--ink:light-dark(#13242e,#e8eef0);--soft:light-dark(#4a5a63,#a9b8bf);--sea:light-dark(#bfe3ee,#16384a);--line:light-dark(#d9dccd,#25404d);--card:light-dark(#ffffff,#12262f);--acc:#d6127e;--brn:light-dark(#a8551b,#e0955c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Overpass,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.05;margin:0}h2{font-size:clamp(28px,4vw,40px);font-weight:800;margin-bottom:20px}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:20px;align-items:center;padding:12px max(5vw,16px);flex-wrap:wrap}
+nav b{font-weight:800;margin-right:auto}
+nav a{text-decoration:none;color:var(--soft);font-weight:600;padding:8px 0}
+nav a:hover{color:var(--acc)}
+</style>
+<nav><div class="wrap"><b><a href="#top" style="text-decoration:none;color:var(--ink)">Cedric Moudze Tatsum</a></b><a href="#experience">Experience</a><a href="#cases">Case studies</a><a href="#skills">Skills</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a></div></nav>
+
+<main id="home">
+<style>
+.hero{background:var(--sea)}
+.hero .wrap{display:grid;gap:32px;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);align-items:center}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.hero h1{font-size:clamp(36px,5vw,52px);font-weight:800}
+.hero .role{font-size:19px;font-weight:600;margin:14px 0 12px}
+.hero p{margin:0 0 14px;max-width:62ch}
+.meta{color:var(--soft);font-size:15px}
+.tl{background:var(--card);border-radius:14px;padding:18px 18px 12px;box-shadow:0 10px 30px rgb(0 0 0/.08)}
+.tl h3{font-size:16px;font-weight:800;margin-bottom:10px}
+.tlrow{display:grid;grid-template-columns:118px minmax(0,1fr);gap:10px;align-items:center;margin:5px 0;cursor:pointer;background:none;border:0;padding:0;width:100%;text-align:left}
+.tlrow span{font-size:13px;color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.track{position:relative;height:20px;border-left:1px solid var(--line)}
+.bar{position:absolute;top:2px;height:16px;border-radius:4px;background:var(--ink)}
+.bar.now{background:var(--acc)}.bar.pt{background:repeating-linear-gradient(45deg,var(--brn) 0 4px,transparent 4px 8px);border:1px solid var(--brn)}
+.tlrow:hover .bar{opacity:.8}
+.axis{display:grid;grid-template-columns:118px minmax(0,1fr);gap:10px;font-size:13px;color:var(--soft)}
+.axis div{display:flex;justify-content:space-between}
+.tlnote{font-size:13px;color:var(--soft);margin-top:6px}
+</style>
+<header class="band hero" id="top"><div class="wrap">
+<div>
+<style>.who{display:flex;gap:18px;align-items:center;flex-wrap:wrap}.ph{width:96px;height:96px;border-radius:50%;flex:none;display:grid;place-items:center;background:var(--ink);color:var(--bg);font-weight:800;font-size:34px;overflow:hidden;border:4px solid var(--card)}.ph img{width:100%;height:100%;object-fit:cover}</style>
+<div class="who"><div class="ph" id="photo" aria-label="Photo of Cedric Moudze Tatsum">CM</div><h1>Cedric Moudze Tatsum</h1></div>
+<div class="role">Senior Cloud &amp; DevOps Engineer · Deputy IT Manager · Microsoft Certified Trainer</div>
+<p>Senior cloud and systems engineer with 12 years in IT, from network administration to Microsoft Azure, network security and DevOps. Deputy IT Manager at CFAO Consumer (Carrefour Cameroon), running the infrastructure of 8 sites and appointed acting IT Manager three times.</p>
+<p class="meta">Douala, Cameroon · Open to relocation: Ottawa, ON · Bilingual English / French</p>
+</div>
+<div class="tl" aria-label="Career timeline">
+<h3>Career timeline, 2014 to today</h3>
+<div id="tl"></div>
+<div class="axis"><span></span><div><span>2014</span><span>2017</span><span>2020</span><span>2023</span><span>2026</span></div></div>
+<div class="tlnote">Select a bar to jump to the role. Hatched: part-time co-founded company.</div>
+</div>
+</div></header>
+
+<style>
+.figs .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px}
+.fig b{display:block;font-size:clamp(32px,4vw,44px);font-weight:800;line-height:1;color:var(--acc)}
+.fig span{color:var(--soft);font-size:15px}
+</style>
+<section class="band figs" aria-label="Key figures"><div class="wrap" id="figs"></div></section>
+
+<style>
+#experience{border-top:1px solid var(--line)}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:24px}
+.chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:0 16px;min-height:44px;cursor:pointer;font-weight:600}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#q{flex:1 1 220px;min-height:44px;border:1px solid var(--line);border-radius:10px;padding:0 14px;background:var(--card);font-size:16px}
+#count{color:var(--soft);font-size:15px;width:100%}
+.job{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:16px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:24px}
+@media(max-width:760px){.job{grid-template-columns:minmax(0,1fr)}}
+.job.dim{display:none}
+.job h3{font-size:20px;font-weight:800}
+.job .co{font-weight:600;margin:6px 0 2px}
+.job .when{color:var(--soft);font-size:15px}
+.job .lead{margin:12px 0 0}
+.clist{display:grid;gap:10px;align-content:start}
+.clist small{color:var(--soft);font-size:14px}
+.cbtn{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;text-align:left;border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:12px 14px;min-height:44px;cursor:pointer;text-decoration:none}
+.cbtn:hover{border-color:var(--acc)}
+.cbtn b{font-weight:700}
+.cbtn em{font-style:normal;color:var(--acc);font-weight:800;white-space:nowrap}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.tags span{font-size:13px;border-radius:6px;padding:2px 8px;background:var(--bg);border:1px solid var(--line);color:var(--soft)}
+</style>
+<section class="band" id="experience"><div class="wrap">
+<h2>Experience</h2>
+<div class="ctrl" role="group" aria-label="Filter experience">
+<div id="chips" style="display:flex;flex-wrap:wrap;gap:10px"></div>
+<input id="q" type="search" placeholder="Search a keyword, e.g. Terraform, FortiGate, Intune" aria-label="Search experience">
+<div id="count" aria-live="polite"></div>
+</div>
+<div id="jobs"></div>
+</div></section>
+
+<style>
+#cases{background:var(--ink);color:var(--bg)}
+#cases h2{color:var(--bg)}
+#cases p.hint{opacity:.8;margin:-8px 0 22px}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.ccard{display:grid;gap:8px;align-content:start;text-align:left;background:transparent;border:1px solid rgb(255 255 255/.25);border-radius:12px;padding:18px;cursor:pointer;color:var(--bg);min-height:44px}
+:root[data-theme=dark] .ccard,.ccard{border-color:color-mix(in srgb,var(--bg) 30%,transparent)}
+.ccard:hover{border-color:var(--acc)}
+.ccard b{font-size:17px;font-weight:800;line-height:1.2}
+.ccard span{font-size:14px;opacity:.75}
+.ccard em{font-style:normal;color:var(--acc);font-weight:800;font-size:22px}
+</style>
+<section class="band" id="cases"><div class="wrap">
+<h2>Case studies</h2>
+<p class="hint">Each project laid out as problem, evaluation, deployment and result.</p>
+<div class="cgrid" id="cgrid"></div>
+</div></section>
+
+<style>
+#skills{background:var(--card);border-bottom:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.sk h3{font-size:17px;font-weight:800;margin-bottom:10px}
+.kw{display:flex;flex-wrap:wrap;gap:6px}
+.kw button{border:1px solid var(--line);background:var(--bg);border-radius:6px;padding:6px 10px;min-height:36px;cursor:pointer;font-size:14px}
+.kw button:hover{border-color:var(--acc);color:var(--acc)}
+.hint{color:var(--soft);font-size:15px;margin:-8px 0 22px}
+</style>
+<section class="band" id="skills"><div class="wrap">
+<h2>Skills and keywords</h2>
+<p class="hint">Select a keyword to find the roles and projects where it was used.</p>
+<div class="grid" id="sk"></div>
+</div></section>
+
+<style>
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:40px}
+.cert{display:grid;grid-template-columns:62px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.cert b{font-weight:800;color:var(--acc)}
+.cert.ip b{color:var(--soft)}
+.cert small{display:block;color:var(--soft);font-size:14px}
+</style>
+<section class="band" id="certifications"><div class="wrap two">
+<div>
+<h2>Certifications</h2>
+<div id="certs"></div>
+</div>
+<div>
+<h2>Education and community</h2>
+<div class="cert"><b>2015</b><div>Ingénieur de Travaux Informatiques, Systems &amp; Networks<small>Institut Africain d'Informatique (IAI Cameroon) · Canadian equivalency (WES ECA): Bachelor's degree, three years</small></div></div>
+<div id="comm"></div>
+<div class="cert"><b>Lang.</b><div>English, professional working proficiency · French, native</div></div>
+</div>
+</div></section>
+</main>
+
+<style>
+#case{min-height:70vh}
+.back{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:0 16px;min-height:44px;cursor:pointer;font-weight:600}
+.chead{background:var(--sea)}
+.chead .crumb{color:var(--soft);font-size:15px;margin:18px 0 10px}
+.chead h1{font-size:clamp(32px,4.6vw,48px);font-weight:800;max-width:24ch}
+.chead .sum{font-size:18px;max-width:64ch;margin:16px 0 0}
+.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:18px;margin-top:28px}
+.res b{display:block;font-size:clamp(30px,4vw,42px);font-weight:800;line-height:1;color:var(--acc)}
+.res span{font-size:15px;color:var(--soft)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:4px solid var(--ink)}
+@media(max-width:900px){.steps{grid-template-columns:minmax(0,1fr)}}
+.step{padding:22px 22px 26px 0;border-right:1px solid var(--line);padding-left:22px}
+.step:first-child{padding-left:0}
+.step:last-child{border-right:0}
+@media(max-width:900px){.step{border-right:0;border-bottom:1px solid var(--line);padding-left:0}}
+.step h3{font-size:22px;font-weight:800;margin-bottom:12px}
+.step.r h3{color:var(--acc)}
+.step ul{margin:0;padding-left:18px}.step li{margin:6px 0}
+.step p{margin:0 0 8px}
+.cnav{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;margin-top:30px}
+.status{display:inline-block;margin-top:14px;font-weight:700;border:1px solid var(--acc);color:var(--acc);border-radius:6px;padding:2px 10px;font-size:14px}
+</style>
+<section id="case" hidden>
+<div class="band chead"><div class="wrap">
+<button class="back" type="button" id="back">Back to portfolio</button>
+<div class="crumb" id="c-crumb"></div>
+<h1 id="c-title"></h1>
+<p class="sum" id="c-sum"></p>
+<div id="c-status"></div>
+<div class="res" id="c-res"></div>
+</div></div>
+<div class="band"><div class="wrap">
+<style>
+.fig2{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:28px}
+.fig2 h3{font-size:18px;font-weight:800;margin-bottom:12px}
+.fig2 .scroll{overflow-x:auto}
+.fig2 svg{display:block;width:100%;min-width:720px;height:auto}
+.dg .z rect{fill:var(--sea);opacity:.45;stroke:var(--line)}
+.dg .z text{fill:var(--soft);font-size:13px;font-weight:700}
+.dg .n rect{fill:var(--bg);stroke:var(--ink);stroke-width:1.5}
+.dg .n text{fill:var(--ink)}
+.dg .n.a rect{fill:var(--acc);stroke:var(--acc)}.dg .n.a text{fill:#fff}
+.dg .n.s rect{stroke-dasharray:5 4;stroke:var(--soft)}
+.dg .e{fill:none;stroke:var(--soft);stroke-width:1.6}
+.dg .el{fill:var(--soft);font-size:12px}
+.dg marker path{fill:var(--soft)}
+.ba{display:grid;gap:10px;margin-top:6px}
+.ba div{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;align-items:center;font-size:15px}
+.ba i{display:block;height:26px;border-radius:5px;background:var(--line)}
+.ba .af i{background:var(--acc)}
+.ba small{color:var(--soft);font-size:13px}
+.vlist{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.vlist span{border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:14px}
+.vlist span.lead{border-color:var(--acc);color:var(--acc);font-weight:700}
+</style>
+<div id="c-figs"></div>
+<div class="steps" id="c-steps"></div>
+<div class="tags" id="c-tags"></div>
+<div class="cnav"><button class="back" type="button" id="prev"></button><button class="back" type="button" id="next"></button></div>
+</div></div>
+</section>
+
+<style>
+#contact{background:var(--ink);color:var(--bg);border-top:1px solid var(--line)}
+#contact h2{color:var(--bg)}
+#contact .wrap{display:grid;gap:18px}
+.ct{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;font-size:18px}
+.ct a{color:var(--bg)}
+#copy{border:1px solid var(--bg);background:transparent;color:var(--bg);border-radius:10px;padding:0 16px;min-height:44px;cursor:pointer;font-weight:600}
+#contact p{margin:0;opacity:.8;font-size:15px}
+</style>
+<footer class="band" id="contact"><div class="wrap">
+<h2>Contact</h2>
+<div class="ct"><span>cedtats@outlook.com</span><button id="copy" type="button">Copy email</button><span>+1 (613) 209-0827</span><span>+237 698 38 97 84</span><a href="https://www.linkedin.com/in/cedricmoudze/">linkedin.com/in/cedricmoudze</a></div>
+<p>Open to senior cloud, infrastructure, network security and IT management roles in Canada, and to Microsoft training engagements.</p>
+</div></footer>
+
+<script>
+{
+const F={c:'Cloud & Azure',s:'Systems & endpoint',n:'Network & security',d:'DevOps',l:'Leadership',a:'Data'};
+const J=[
+{id:'cfao',sh:'CFAO Consumer',t:'Systems & Network Engineer, Deputy IT Manager (Acting IT Manager, 3 interim terms)',co:'ADIALEA Cameroun SA (CFAO Consumer, Carrefour Cameroon)',w:'Apr 2025 – Present · Douala',s:2025.25,e:2026.95,now:1,
+lead:'Runs the infrastructure of 8 sites and leads the 5-person IT team during the IT Manager\'s absences: operational calendar, store revenue reporting processes, budget, vendors, contracts and executive reporting.'},
+{id:'namsoft',sh:'NAMSOFT',t:'Co-founder & IT Consultant (part-time)',co:'NAMSOFT',w:'Oct 2016 – Present · Douala',s:2016.75,e:2026.95,pt:1,
+lead:'IT consulting and integration company co-founded with partners, active part-time. Holds the Microsoft partnership (CSP Indirect Reseller).'},
+{id:'phoenix',sh:'Phoenix-Services',t:'Cloud Infrastructure & Systems Engineer',co:'Phoenix-Services (Autonomous Port of Douala)',w:'Mar 2023 – Mar 2025 · Douala',s:2023.17,e:2025.17,
+lead:'Cloud adoption, endpoint management, identity and network security for port infrastructure, plus the Veeam and Kaspersky partnerships.'},
+{id:'nylstech',sh:'NYLSTECH',t:'DevOps Engineer (contract)',co:'NYLSTECH Digital',w:'Oct 2022 – Mar 2023 · Douala',s:2022.75,e:2023.25,
+lead:'Kubernetes platform, CI/CD and infrastructure as code for internal and client projects.'},
+{id:'rtc',sh:'RTC',t:'Senior Network Security Consultant (contract)',co:'Régie du Terminal à Conteneurs (RTC)',w:'Jul 2022 – Feb 2023 · Douala',s:2022.5,e:2023.1,
+lead:'Network security upgrade and SD-WAN for a container terminal operator.'},
+{id:'bia',sh:'BIA',t:'Systems & DevOps Engineer',co:'Business Intelligence Agency SAS',w:'Sep 2021 – Feb 2022 · Yaoundé',s:2021.67,e:2022.1,
+lead:'Systems, network security and the DevOps test environment behind a fintech proof of concept.'},
+{id:'house',sh:'House Innovation',t:'Pre-sales Solutions Engineer, Microsoft & VMware · previously Systems & Network Administrator',co:'House Innovation SARL',w:'Jan 2018 – May 2021 · Douala · promoted internally in Jan 2019',s:2018,e:2021.4,
+lead:'One year administering Windows Server, System Center, VMware and the network, then two years as the technical pre-sales engineer for Microsoft and VMware solutions.'},
+{id:'paness',sh:'PANESS',t:'Information Technology Support Specialist',co:'PANESS Conseil',w:'Jan 2016 – Feb 2017 · Douala',s:2016,e:2017.1,
+lead:'Level 2 support and Microsoft pre-sales for a portfolio of client companies.'},
+{id:'acms',sh:'ACMS',t:'System Network Administrator (Academic Internship)',co:'Association Camerounaise pour le Marketing Social (ACMS)',w:'Jun 2014 – Nov 2014 · Yaoundé',s:2014.42,e:2014.9,
+lead:'Network administration, alerting and security policies.'}];
+
+/* Case studies: j = role id, f = skill family */
+const K=[
+{id:'cfao-modernization',j:'cfao',f:'s',t:'Modernizing a multi-site retail estate with zero downtime',
+sum:'Moved the workstation fleet to Windows 11 and the server estate to VMware vSphere 8 across 8 sites that the stores depend on every day.',
+m:[['500+','workstations on Windows 11'],['200+','servers on vSphere 8'],['0','downtime']],
+p:['Stores rely on IT every day, including the daily revenue reporting chain.','The workstation fleet and the VMware vSphere 7 layer had to move to current, supported versions.'],
+e:['Inventoried the fleet (mainly HP ProDesk and ProBook models) and the virtual servers.','Planned the migration around the stores\' business calendar to avoid any impact on sales.'],
+d:['Phased Windows 11 rollout with Microsoft Intune and MECM.','Upgrade of 200+ servers from VMware vSphere 7 to 8.','Coordinated with the 5-person IT team.'],
+r:['500+ workstations on Windows 11.','200+ servers on vSphere 8.','Zero downtime for the stores.'],
+k:['Windows 11','Intune','MECM','VMware vSphere','Multi-site','Change Management']},
+{id:'cfao-backup',j:'cfao',f:'s',t:'Cutting recovery time with a Veeam backup strategy',
+sum:'Designed and deployed a company-wide backup strategy so every site can recover faster.',
+m:[['−40%','recovery time objective (RTO)'],['8','sites covered']],
+p:['Store and central services needed a recovery plan matched to their business importance.'],
+e:['Reviewed critical services and their recovery objectives across all sites.'],
+d:['Designed the backup strategy.','Deployed it with Veeam across all sites.'],
+r:['RTO reduced by 40%.','Business continuity ensured across all sites.'],
+k:['Veeam','Backup and Recovery','Disaster Recovery','Business Continuity']},
+{id:'cfao-monitoring',j:'cfao',f:'n',t:'Seeing incidents before the stores do',
+sum:'Real-time monitoring and unified IT management to move from reactive to proactive support.',
+m:[['99.9%','infrastructure availability'],['8','sites monitored']],
+p:['Incidents across 8 sites needed to be detected before users reported them.'],
+e:['Selected Zabbix for real-time network and server monitoring and GLPI for unified asset and ticket management.'],
+d:['Deployed Zabbix monitoring of network devices and servers.','Deployed GLPI, connected to Active Directory through a read-only service account.'],
+r:['99.9% infrastructure availability.','Proactive issue detection across all sites.'],
+k:['Zabbix','GLPI','Monitoring','ITSM','Active Directory']},
+{id:'cfao-wifi',j:'cfao',f:'n',t:'Enterprise Wi-Fi: from shared passwords to identity-based access',
+sum:'Designing the renewal of the stores\' Wi-Fi with certificate-based, per-user authentication.',status:'In progress: tender in preparation',
+m:[['4','vendors compared'],['802.1X','per-user access with Active Directory']],
+p:['Cisco Aironet 1832i access points installed in 2017 were never renewed.','Users report congestion and unexpected disconnections, which create recurring tickets.','Access relied on one shared SSID password.'],
+e:['Compared Cisco, Grandstream (GWN7660E, GWN7660ELR), MikroTik (cAP XL ac with CAPsMAN) and TP-Link Omada (EAP650).','Hard requirement: 802.1X authentication with individual Active Directory accounts.','Criteria: durability and ease of configuration.'],
+d:['Designed the enterprise Wi-Fi architecture with PKI certificate-based authentication and Zero Trust principles.','Wrote the analysis that will serve as the basis of a formal tender.'],
+r:['Target architecture and vendor shortlist ready.','Next: tender, then multi-site rollout.'],
+k:['Enterprise Wi-Fi','802.1X','PKI','Zero Trust','Active Directory','Grandstream','MikroTik']},
+{id:'cfao-audit',j:'cfao',f:'a',t:'Turning 30,000 POS files into audit-ready data',
+sum:'Built the data pipeline and dashboard a retail store needed to answer a fiscal audit.',
+m:[['~30,000','XML transaction files'],['6','months of sales covered'],['4','clean datasets']],
+p:['A store faced a fiscal audit covering January to June 2022.','The evidence sat in about 30,000 XML files from the Wincor/GK point-of-sale system.','A third-party Excel report had critical defects: one day of data labelled as annual, and formula-only cells with no raw values.'],
+e:['Mapped what the XML data could prove against each question of the auditors\' questionnaire.'],
+d:['Iterative Python extraction scripts with streaming writes, deduplication and error logging.','Four datasets: transactions, item lines, payment authorizations and VAT per ticket.','Power BI star schema with DAX measures, a French calendar table and a multi-page dashboard.'],
+r:['About 30,000 files processed into four clean datasets.','Defects in the third-party report identified and documented.'],
+k:['Python','Power BI','DAX','Data Engineering','POS','ETL']},
+{id:'phoenix-azure',j:'phoenix',f:'c',t:'Azure adoption with infrastructure as code',
+sum:'Made critical infrastructure fast to redeploy and connected it to Azure.',
+m:[['−70%','provisioning time']],
+p:['Critical infrastructure had to be redeployable quickly if a service became unavailable.','The organization was starting its Microsoft Azure journey.'],
+e:['Defined the Azure cloud adoption strategy and the hybrid connectivity model between on-premises and Azure.'],
+d:['Hybrid connectivity through Azure ExpressRoute.','Deployments automated with PowerShell, ARM templates and Terraform.'],
+r:['Provisioning time reduced by 70%.','Repeatable, highly available deployments.'],
+k:['Microsoft Azure','Infrastructure as Code (IaC)','Terraform','ARM templates','ExpressRoute','PowerShell']},
+{id:'phoenix-waas',j:'phoenix',f:'s',t:'Windows as a Service for 500+ endpoints',
+sum:'Brought every endpoint under controlled, ring-based servicing.',
+m:[['500+','managed endpoints']],
+p:['500+ endpoints on Windows 10/11 and Microsoft 365 needed consistent, controlled updates.'],
+e:['Designed deployment rings in MECM and Intune.'],
+d:['Architected and deployed the Windows as a Service infrastructure.','Deployed Windows 10/11 and Office / Microsoft 365 through MECM.'],
+r:['500+ endpoints under managed servicing.'],
+k:['MECM','Intune','Windows as a Service','Microsoft 365','Endpoint Management']},
+{id:'phoenix-security',j:'phoenix',f:'n',t:'Hardening identity, the perimeter and recovery',
+sum:'Reduced the attack surface and secured backup and endpoint protection through vendor partnerships.',
+m:[['500+','endpoints protected'],['2','vendor partnerships']],
+p:['Active Directory and network access were the main attack surface.','Backup and endpoint protection needed solid vendor support.'],
+e:['Audited the Active Directory environment.','Negotiated partnership, licensing and support agreements with Veeam and Kaspersky.'],
+d:['Tiered administration model with privileged access workstations (PAW).','FortiGate Layer-7 rules and FortiNAC access policies.','Disaster recovery and business continuity plans built and tested on Veeam.'],
+r:['Smaller Active Directory attack surface.','Granular network access policies.','Backup and endpoint protection for 500+ endpoints.'],
+k:['Active Directory','PAW','FortiGate','FortiNAC','Veeam','Kaspersky','Vendor Management']},
+{id:'rtc-network',j:'rtc',f:'n',t:'Segmenting a container terminal network',
+sum:'Isolated critical terminal systems and stabilized the WAN across sites.',
+m:[['95%','unauthorized access blocked'],['−30%','WAN latency'],['98%','incidents within SLA']],
+p:['Critical systems (terminal operating system, CCTV, access control) shared the corporate network.','WAN performance across sites needed improving.'],
+e:['Assessed segmentation, routing, ACLs and WAN anomalies.'],
+d:['VLAN and ACL segmentation isolating critical systems.','Fortinet firewalls with application control, web filtering and IPS/IDS.','SD-WAN with site-to-site VPNs.','Full documentation: diagrams, IP addressing and configuration baselines.'],
+r:['95% of unauthorized access attempts blocked.','WAN latency reduced by 30%.','98% of Level 3 incidents resolved within SLA.'],
+k:['SD-WAN','VLAN','ACL','IPS','Fortinet','Site-to-site VPN','SLA']},
+{id:'devops-platform',j:'nylstech',f:'d',t:'From a proof of concept to production DevOps',
+sum:'A Kubernetes proof of concept built at BIA won the NYLSTECH contract, where it became a production platform.',
+m:[['Days → hours','deployment time'],['1','contract won from the POC']],
+p:['A fintech application needed a platform that proved it could scale.','NYLSTECH then needed faster, safer releases for its projects.'],
+e:['At BIA, built a Kubernetes/Docker test environment with MetalLB, Nginx, Prometheus/Grafana and GitLab/Jenkins to prove scalability.','That proof of concept won the NYLSTECH contract.'],
+d:['Linux Kubernetes clusters with Docker, Helm, MetalLB and Nginx Ingress.','CI/CD on Azure DevOps (Pipelines, Repos, Git) with SonarQube quality gates.','Terraform provisioning; Prometheus and Grafana alerting.'],
+r:['Deployment time cut from days to hours.','Security scanning built into the pipeline (DevSecOps).'],
+k:['Kubernetes','Docker','Helm','Azure DevOps','CI/CD','SonarQube','Terraform','Prometheus','Grafana']},
+{id:'bia-security',j:'bia',f:'n',t:'Securing a fintech office network',
+sum:'Cut internet-borne threats and controlled bandwidth for 200+ users.',
+m:[['−60%','internet-borne threats'],['200+','users']],
+p:['200+ users shared internet access with little filtering or bandwidth control.'],
+e:['Reviewed traffic and security policies on the existing FortiGate and MikroTik equipment.'],
+d:['FortiGate application control and web filtering.','MikroTik bandwidth management and QoS.','Patching and hardening of Windows and Linux servers.'],
+r:['Internet-borne threats reduced by 60%.','Controlled bandwidth for 200+ users.'],
+k:['FortiGate','MikroTik','QoS','Web Filtering','Linux']},
+{id:'house-presales',j:'house',f:'l',t:'Pre-sales engineering for Microsoft and VMware',
+sum:'From systems administrator to the technical voice of the sales team.',
+m:[['1 year','to internal promotion'],['2+ years','as pre-sales engineer']],
+p:['Client companies needed help choosing and sizing Microsoft and VMware solutions.'],
+e:['Assessed client environments with the hands-on knowledge gained administering Windows Server, System Center and VMware.'],
+d:['Pre-sales demos, solution sizing and technical proposals.','Microsoft licensing support (Office 365, Windows Server).'],
+r:['Promoted internally after one year.','Technical link between sales teams and client IT departments for over two years.'],
+k:['Pre-sales','Solution Sizing','VMware','Windows Server','Microsoft Licensing']},
+{id:'namsoft-cloud',j:'namsoft',f:'c',t:'Moving client workloads to Microsoft Azure',
+sum:'Consulting missions that bring client companies to the cloud.',
+m:[['CSP','Microsoft partner'],['2016','founded']],
+p:['Client companies wanted to adopt the cloud without disrupting their business.'],
+e:['Used cloud adoption frameworks to plan each move.'],
+d:['SQL Server migrations to Azure.','Azure DevOps projects.','Microsoft 365 and Azure licensing as a CSP Indirect Reseller.'],
+r:['Ongoing consulting missions as a Microsoft partner.'],
+k:['Microsoft Azure','SQL Server','Cloud Migration','Azure DevOps','CSP','Microsoft 365']},
+{id:'paness-support',j:'paness',f:'l',t:'Client-first support for 50+ companies',
+sum:'Level 2 support and pre-sales that kept clients satisfied and grew revenue.',
+m:[['95%','customer satisfaction'],['50+','client companies'],['+30%','revenue growth contribution']],
+p:['50+ client companies relied on fast resolution of hardware, software and network issues.'],
+e:['Diagnosed issues on site and remotely.'],
+d:['Windows Server 2008/2012 R2 environments: Active Directory, DNS, DHCP and file services.','Knowledge base of documented solutions.','Pre-sales for Office 365, Windows Server and Surface.'],
+r:['95% customer satisfaction.','Contribution to 30% revenue growth.'],
+k:['Technical Support','Active Directory','Windows Server','Office 365','Pre-sales']},
+{id:'acms-alerting',j:'acms',f:'n',t:'Real-time network alerting',
+sum:'The first step of a career in infrastructure: faster reaction to network incidents.',
+m:[['99.5%','network availability'],['−50%','response time to critical incidents'],['100+','workstations and servers']],
+p:['Network incidents needed to be detected and handled faster.'],
+e:['Administered routers, switches and firewalls to understand the failure points.'],
+d:['Real-time email and SMS alerting with custom scripts.','Security policies and bandwidth management rules.','Network documentation for the IT team.'],
+r:['99.5% network availability.','Response time to critical incidents cut by 50%.'],
+k:['Network Administration','Monitoring','Alerting','Security Policies']}];
+
+const SK=[
+['Cloud & Azure',['Microsoft Azure','IaaS','PaaS','Infrastructure as Code (IaC)','Terraform','ARM templates','ExpressRoute','Microsoft Entra ID','Microsoft 365','PowerShell','Cloud Migration']],
+['Systems & endpoint',['Windows Server','Linux','Active Directory','VMware vSphere','Hyper-V','Veeam','Intune','MECM','Windows 11','GLPI','Disaster Recovery']],
+['Network & security',['Fortinet','FortiGate','FortiNAC','SD-WAN','Site-to-site VPN','VLAN','ACL','IPS','PKI','802.1X','Zero Trust','Zabbix','MikroTik']],
+['DevOps',['Azure DevOps','CI/CD','Git','Jenkins','Docker','Kubernetes','Helm','SonarQube','Prometheus','Grafana','DevSecOps']],
+['Leadership & data',['IT Management','Team Leadership','Budget Management','Vendor Management','Executive Reporting','ITIL','Pre-sales','Technical Training (MCT)','Python','Power BI']]];
+const C=[['2026','Microsoft Certified Trainer (MCT)',''],['2026','Microsoft Certified: AI Business Professional',''],['2024','Microsoft Certified: Azure Solutions Architect Expert','AZ-305'],['2024','Microsoft Certified: Azure Administrator Associate','AZ-104']];
+const IP=[['Microsoft Certified: Cloud & AI Security Engineer','SC-500'],['Microsoft Certified: Identity and Access Administrator Associate','SC-300'],['Microsoft Certified: DevOps Engineer Expert','AZ-400']];
+const CM=[['2026','Speaker, MCT Africa Tech Summit','Yaoundé'],['2020–23','Chapter Lead, Government Blockchain Association','Douala chapter (volunteer)'],['2019–23','Operations Manager, Blockchain Association of Cameroon','Volunteer'],['2013–16','Microsoft Student Partner','Workshops and coding sessions on Microsoft cloud']];
+const FG=[['12','years in IT'],['8','sites run at CFAO'],['500+','endpoints managed'],['200+','servers moved to VMware 8'],['3','terms as acting IT Manager']];
+
+/* Diagrams: H = height (width 960); z = zones [x,y,w,h,label]; n = nodes [id,x,y,w,title,sub,kind]; e = edges [from,to,label] */
+const G={
+'cfao-modernization':{h:280,cap:'Migration flow across the 8 sites',z:[],n:[
+['ws',20,30,210,'500+ workstations','HP ProDesk / ProBook'],['mg',265,30,210,'Intune + MECM','Phased deployment waves'],['w11',510,30,210,'Windows 11','500+ workstations','a'],
+['v7',20,170,210,'200+ servers','VMware vSphere 7'],['pl',265,170,210,'Upgrade plan','Aligned with store calendar'],['v8',510,170,210,'VMware vSphere 8','200+ servers','a'],
+['ok',760,100,180,'Zero downtime','for the stores','a']],
+e:[['ws','mg'],['mg','w11'],['v7','pl'],['pl','v8'],['w11','ok'],['v8','ok']]},
+'cfao-backup':{h:250,cap:'Backup and recovery chain',z:[],n:[
+['st',20,30,230,'Store servers','SQL Server, daily revenue data'],['ce',20,160,230,'Central services','Virtual servers'],
+['ve',300,95,240,'Veeam Backup & Replication','Company-wide strategy'],['re',580,95,170,'Backup repository','Restore points'],['ok',790,95,150,'RTO −40%','faster recovery','a']],
+e:[['st','ve'],['ce','ve'],['ve','re'],['re','ok','restore']]},
+'cfao-monitoring':{h:300,cap:'Monitoring and IT service management',z:[],n:[
+['nd',20,30,200,'Network devices','8 sites'],['sv',20,180,200,'Servers','Store and central'],
+['zb',270,30,200,'Zabbix','Real-time monitoring'],['gl',270,180,200,'GLPI','Assets and tickets'],
+['tm',520,30,200,'IT team (5)','Proactive response'],['ad',520,180,200,'Active Directory','Read-only LDAP account'],['ok',770,100,170,'99.9%','availability','a']],
+e:[['nd','zb'],['sv','zb'],['sv','gl','inventory'],['zb','tm','alerts'],['ad','gl','LDAP'],['tm','ok']]},
+'cfao-wifi':{h:310,cap:'Current state and target design',z:[[10,10,290,290,'Before'],[320,10,630,290,'Target design']],n:[
+['ap1',30,50,250,'Cisco Aironet 1832i','Installed 2017, never renewed','s'],['psk',30,180,250,'One shared SSID password','Congestion and disconnections','s'],
+['ap2',350,50,250,'New access points','Grandstream leading option'],['pki',350,180,250,'PKI','Certificate-based trust'],
+['dx',680,50,250,'802.1X authentication','Per-user access','a'],['ad',680,180,250,'Active Directory','Individual user accounts']],
+e:[['ap1','ap2','renewal'],['ap2','dx'],['pki','dx'],['dx','ad']]},
+'cfao-audit':{h:260,cap:'Data pipeline built for the audit',z:[],n:[
+['x',20,40,210,'~30,000 XML files','Wincor/GK POS, Jan–Jun 2022'],['py',255,40,210,'Python extraction','Streaming, dedup, error log'],
+['csv',490,40,210,'4 datasets','Transactions, lines, payments, VAT'],['bi',725,40,215,'Power BI','Star schema, DAX, dashboard','a'],
+['q',725,170,215,'Audit questionnaire','Coverage mapped'],['xl',255,170,210,'Third-party Excel report','Defects identified','s']],
+e:[['x','py'],['py','csv'],['csv','bi'],['bi','q','answers'],['csv','xl','checked']]},
+'phoenix-azure':{h:280,cap:'Hybrid architecture and automation',z:[[10,10,270,260,'On-premises'],[620,10,330,260,'Microsoft Azure']],n:[
+['dc',30,60,230,'Port infrastructure','Critical services'],['er',320,60,260,'ExpressRoute','Private hybrid link','a'],['iac',320,180,260,'Infrastructure as code','PowerShell · ARM · Terraform'],
+['az',650,60,280,'Azure resources','Highly available'],['ok',650,180,280,'−70% provisioning time','repeatable deployments','a']],
+e:[['dc','er'],['er','az'],['iac','az','deploys'],['az','ok']]},
+'phoenix-waas':{h:200,cap:'Ring-based servicing',z:[],n:[
+['src',20,70,210,'MECM + Intune','Deployment rings'],['p',255,70,210,'Pilot ring','Validate updates'],['b',490,70,210,'Broad rings','Progressive rollout'],['all',725,70,215,'500+ endpoints','Windows 10/11, Microsoft 365','a']],
+e:[['src','p'],['p','b'],['b','all']]},
+'phoenix-security':{h:320,cap:'Identity tiering, perimeter and recovery',z:[[10,10,560,300,'Active Directory tiering'],[590,10,360,300,'Perimeter and recovery']],n:[
+['t0',30,40,250,'Tier 0','Domain controllers, identity'],['t1',30,140,250,'Tier 1','Servers and applications'],['t2',30,240,250,'Tier 2','Workstations'],
+['paw',330,40,220,'PAW','Privileged access workstations','a'],
+['fg',610,40,320,'FortiGate','Layer-7 rules'],['nac',610,140,320,'FortiNAC','Network access control'],['vk',610,240,320,'Veeam + Kaspersky','Backup, DR, 500+ endpoints protected']],
+e:[['paw','t0','admin only']]},
+'rtc-network':{h:320,cap:'Segmented terminal network',z:[[700,10,250,300,'Isolated VLANs']],n:[
+['rs',20,120,200,'Remote sites','Multiple locations'],['sd',255,120,200,'SD-WAN','Site-to-site VPN','a'],['fw',490,120,190,'Fortinet firewall','App control, IPS/IDS'],
+['v1',720,30,210,'Terminal operating system',''],['v2',720,100,210,'CCTV',''],['v3',720,170,210,'Access control',''],['v4',720,240,210,'Corporate network','']],
+e:[['rs','sd'],['sd','fw'],['fw','v1'],['fw','v2'],['fw','v3'],['fw','v4']]},
+'devops-platform':{h:330,cap:'From proof of concept to delivery pipeline',z:[],n:[
+['poc',20,30,210,'BIA proof of concept','Kubernetes/Docker test env'],['ct',255,30,210,'NYLSTECH contract','Won from the POC','a'],
+['git',20,160,210,'Git','Azure Repos'],['pi',255,160,210,'Azure Pipelines','Build, SonarQube gate'],['tf',490,160,210,'Terraform','Provisioning'],
+['k8',725,160,215,'Kubernetes','Helm, MetalLB, Nginx Ingress','a'],['mo',725,265,215,'Prometheus + Grafana','Alerting']],
+e:[['poc','ct'],['ct','pi'],['git','pi'],['pi','tf'],['tf','k8'],['k8','mo']]},
+'bia-security':{h:200,cap:'Traffic path for 200+ users',z:[],n:[
+['in',20,70,210,'Internet',''],['fg',255,70,210,'FortiGate','App control, web filtering'],['mk',490,70,210,'MikroTik','Bandwidth, QoS'],['us',725,70,215,'200+ users','−60% threats','a']],
+e:[['in','fg'],['fg','mk'],['mk','us']]},
+'house-presales':{h:200,cap:'Career path inside House Innovation',z:[],n:[
+['ad',20,70,210,'Systems & Network Admin','2018'],['pr',255,70,210,'Internal promotion','January 2019','a'],['dm',490,70,210,'Demos and sizing','Microsoft · VMware'],['pp',725,70,215,'Technical proposals','With the sales team']],
+e:[['ad','pr'],['pr','dm'],['dm','pp']]},
+'namsoft-cloud':{h:250,cap:'Client migration path',z:[[10,10,270,230,'Client on-premises']],n:[
+['sql',30,70,230,'SQL Server databases','Client workloads'],['caf',320,70,260,'Cloud adoption framework','Assess, plan, migrate'],
+['csp',320,170,260,'CSP licensing','Microsoft 365 and Azure'],['az',630,70,300,'Microsoft Azure','Migrated workloads','a']],
+e:[['sql','caf'],['caf','az'],['csp','az']]},
+'paness-support':{h:200,cap:'Support flow',z:[],n:[
+['cl',20,70,210,'50+ client companies','Hardware, software, network'],['dg',255,70,210,'Level 2 diagnosis','On site and remote'],['fx',490,70,210,'Resolution','AD, DNS, DHCP, file services'],['kb',725,70,215,'Knowledge base','95% satisfaction','a']],
+e:[['cl','dg'],['dg','fx'],['fx','kb']]},
+'acms-alerting':{h:200,cap:'Alerting chain',z:[],n:[
+['dv',20,70,210,'Network devices','Routers, switches, firewalls'],['sc',255,70,210,'Monitoring scripts','Custom checks'],['al',490,70,210,'Email + SMS alerts','Real time','a'],['ad',725,70,215,'Network admin','−50% response time']],
+e:[['dv','sc'],['sc','al'],['al','ad']]}};
+/* Before / after, relative to a starting point of 100 */
+const BA={'cfao-backup':['Recovery time objective',40],'phoenix-azure':['Provisioning time',70],'rtc-network':['WAN latency',30],'bia-security':['Internet-borne threats',60],'acms-alerting':['Response time to critical incidents',50]};
+const VEND=['Cisco (incumbent)','Grandstream GWN7660E / GWN7660ELR','MikroTik cAP XL ac + CAPsMAN','TP-Link Omada EAP650'];
+function dg(g){
+const N={};g.n.forEach(n=>N[n[0]]={x:n[1],y:n[2],w:n[3],h:n[5]?64:52});
+const tx=(s,w,base)=>Math.min(base,(w-18)/(Math.max(s.length,1)*(base===15?0.6:0.54)));
+const zones=g.z.map(z=>`<g class="z"><rect x="${z[0]}" y="${z[1]}" width="${z[2]}" height="${z[3]}" rx="12"/><text x="${z[0]+12}" y="${z[1]+22}">${esc(z[4])}</text></g>`).join('');
+const edges=g.e.map(([a,b,l])=>{const s=N[a],t=N[b];let d,lx,ly;
+if(t.x>=s.x+s.w-2){const sx=s.x+s.w,sy=s.y+s.h/2,ex=t.x,ey=t.y+t.h/2,mx=(sx+ex)/2;d=`M${sx} ${sy}H${mx}V${ey}H${ex-4}`;lx=mx;ly=Math.min(sy,ey)+(sy===ey?-8:(Math.abs(ey-sy)/2))}
+else if(t.x+t.w<=s.x+2){const sx=s.x,sy=s.y+s.h/2,ex=t.x+t.w,ey=t.y+t.h/2,mx=(sx+ex)/2;d=`M${sx} ${sy}H${mx}V${ey}H${ex+4}`;lx=mx;ly=Math.min(sy,ey)-8}
+else if(t.y>s.y){const sx=s.x+s.w/2,sy=s.y+s.h,ex=t.x+t.w/2,ey=t.y;d=`M${sx} ${sy}V${(sy+ey)/2}H${ex}V${ey-4}`;lx=ex+8;ly=(sy+ey)/2-4}
+else{const sx=s.x+s.w/2,sy=s.y,ex=t.x+t.w/2,ey=t.y+t.h;d=`M${sx} ${sy}V${(sy+ey)/2}H${ex}V${ey+4}`;lx=ex+8;ly=(sy+ey)/2-4}
+return `<path class="e" d="${d}" marker-end="url(#ar)"/>${l?`<text class="el" x="${lx+4}" y="${ly}">${esc(l)}</text>`:''}`}).join('');
+const nodes=g.n.map(n=>{const o=N[n[0]],k=n[6]||'',f1=tx(n[4],o.w,15),f2=n[5]?tx(n[5],o.w,13):0;
+return `<g class="n ${k}"><rect x="${o.x}" y="${o.y}" width="${o.w}" height="${o.h}" rx="9"/><text x="${o.x+o.w/2}" y="${o.y+(n[5]?27:31)}" text-anchor="middle" font-size="${f1.toFixed(1)}" font-weight="800">${esc(n[4])}</text>${n[5]?`<text x="${o.x+o.w/2}" y="${o.y+48}" text-anchor="middle" font-size="${f2.toFixed(1)}">${esc(n[5])}</text>`:''}</g>`}).join('');
+return `<svg class="dg" viewBox="0 0 960 ${g.h}" role="img" aria-label="${esc(g.cap)}"><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z"/></marker></defs>${zones}${edges}${nodes}</svg>`}
+function figs(k){
+const g=G[k.id];let h='';
+if(g)h+=`<div class="fig2"><h3>${esc(g.cap)}</h3><div class="scroll">${dg(g)}</div>${k.id==='cfao-wifi'?`<div class="vlist">${VEND.map((v,i)=>`<span class="${i===1?'lead':''}">${esc(v)}</span>`).join('')}</div>`:''}</div>`;
+const b=BA[k.id];
+if(b)h+=`<div class="fig2"><h3>${esc(b[0])}: before and after</h3><div class="ba"><div><span>Before</span><i style="width:100%"></i></div><div class="af"><span>After</span><i style="width:${100-b[1]}%"></i></div></div><small>Relative to the starting point (100). Reduction: ${b[1]}%.</small></div>`;
+return h}
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const x0=2014,x1=2027,pc=v=>((v-x0)/(x1-x0)*100).toFixed(2);
+const casesOf=j=>K.filter(k=>k.j===j);
+const text=j=>(j.t+' '+j.co+' '+j.lead+' '+casesOf(j.id).map(k=>[k.t,k.sum,...k.p,...k.e,...k.d,...k.r,...k.k].join(' ')).join(' ')).toLowerCase();
+
+$('figs').innerHTML=FG.map(f=>`<div class="fig"><b>${f[0]}</b><span>${f[1]}</span></div>`).join('');
+$('tl').innerHTML=J.map(j=>`<button class="tlrow" type="button" data-go="${j.id}"><span>${esc(j.sh)}</span><div class="track"><div class="bar${j.now?' now':''}${j.pt?' pt':''}" style="left:${pc(j.s)}%;width:${pc(x0+j.e-j.s)}%"></div></div></button>`).join('');
+const cbtn=k=>`<a class="cbtn" href="#case-${k.id}"><span><b>${esc(k.t)}</b></span><em>${esc(k.m[0][0])}</em></a>`;
+$('jobs').innerHTML=J.map(j=>`<article class="job" id="${j.id}"><div><h3>${esc(j.t)}</h3><div class="co">${esc(j.co)}</div><div class="when">${esc(j.w)}</div><p class="lead">${esc(j.lead)}</p><div class="tags">${[...new Set(casesOf(j.id).flatMap(k=>k.k))].map(t=>`<span>${esc(t)}</span>`).join('')}</div></div><div class="clist"><small>Case studies</small>${casesOf(j.id).map(cbtn).join('')}</div></article>`).join('');
+$('cgrid').innerHTML=K.map(k=>`<a class="ccard" href="#case-${k.id}"><span>${esc(J.find(j=>j.id===k.j).sh)}</span><b>${esc(k.t)}</b><em>${esc(k.m[0][0])}</em><span>${esc(k.m[0][1])}</span></a>`).join('');
+$('sk').innerHTML=SK.map(s=>`<div class="sk"><h3>${s[0]}</h3><div class="kw">${s[1].map(k=>`<button type="button" data-k="${esc(k)}">${esc(k)}</button>`).join('')}</div></div>`).join('');
+$('certs').innerHTML=C.map(c=>`<div class="cert"><b>${c[0]}</b><div>${esc(c[1])}${c[2]?`<small>${c[2]}</small>`:''}</div></div>`).join('')+IP.map(c=>`<div class="cert ip"><b>Next</b><div>${esc(c[0])}<small>${c[1]}, in progress</small></div></div>`).join('');
+$('comm').innerHTML=CM.map(c=>`<div class="cert"><b>${c[0]}</b><div>${esc(c[1])}<small>${esc(c[2])}</small></div></div>`).join('');
+
+const chips=$('chips');
+chips.innerHTML=`<button class="chip" type="button" data-f="" aria-pressed="true">All</button>`+Object.entries(F).map(([k,v])=>`<button class="chip" type="button" data-f="${k}" aria-pressed="false">${v}</button>`).join('');
+let f='',q='';
+const q$=$('q'),cnt=$('count');
+function apply(){
+const ql=q.trim().toLowerCase();let n=0;
+J.forEach(j=>{const ok=(!f||casesOf(j.id).some(k=>k.f===f))&&(!ql||text(j).includes(ql));$(j.id).classList.toggle('dim',!ok);if(ok)n++});
+cnt.textContent=(f||ql)?`${n} matching role${n===1?'':'s'}`:''}
+chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;f=b.dataset.f;chips.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c===b));apply()});
+q$.addEventListener('input',()=>{q=q$.value;apply()});
+$('sk').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;q=q$.value=b.dataset.k.replace(/ \(.*\)/,'');f='';chips.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.f===''));apply();location.hash='experience'});
+$('tl').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)location.hash=b.dataset.go});
+
+const li=a=>`<ul>${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
+function showCase(id){
+const i=K.findIndex(k=>k.id===id);if(i<0)return false;const k=K[i],j=J.find(x=>x.id===k.j);
+$('c-crumb').textContent=`${j.co} · ${j.w}`;
+$('c-title').textContent=k.t;$('c-sum').textContent=k.sum;
+$('c-status').innerHTML=k.status?`<span class="status">${esc(k.status)}</span>`:'';
+$('c-res').innerHTML=k.m.map(m=>`<div><b>${esc(m[0])}</b><span>${esc(m[1])}</span></div>`).join('');
+$('c-figs').innerHTML=figs(k);
+$('c-steps').innerHTML=[['Problem',k.p],['Evaluation',k.e],['Deployment',k.d],['Result',k.r]].map((s,x)=>`<div class="step${x===3?' r':''}"><h3>${s[0]}</h3>${li(s[1])}</div>`).join('');
+$('c-tags').innerHTML=k.k.map(t=>`<span>${esc(t)}</span>`).join('');
+const pv=K[(i-1+K.length)%K.length],nx=K[(i+1)%K.length];
+$('prev').textContent='Previous: '+pv.t;$('prev').dataset.go=pv.id;
+$('next').textContent='Next: '+nx.t;$('next').dataset.go=nx.id;
+$('home').hidden=true;$('case').hidden=false;document.title=k.t+' · Cedric Moudze Tatsum';window.scrollTo(0,0);return true}
+function route(){
+const h=decodeURIComponent(location.hash.slice(1));
+if(h.startsWith('case-')&&showCase(h.slice(5)))return;
+$('case').hidden=true;$('home').hidden=false;document.title='Cedric Moudze Tatsum portfolio';
+const t=h&&document.getElementById(h);if(t)t.scrollIntoView();else if(!h)window.scrollTo(0,0)}
+window.addEventListener('hashchange',route);
+$('back').addEventListener('click',()=>{location.hash='cases'});
+$('prev').addEventListener('click',e=>{location.hash='case-'+e.currentTarget.dataset.go});
+$('next').addEventListener('click',e=>{location.hash='case-'+e.currentTarget.dataset.go});
+$('copy').addEventListener('click',async e=>{try{await navigator.clipboard.writeText('cedtats@outlook.com');e.target.textContent='Copied'}catch(err){e.target.textContent='Copy failed'}});
+apply();route();
+}
+</script>
+</body>
+</html>
