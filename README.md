@@ -3,7 +3,7 @@
 **Senior Cloud & DevOps Engineer · Deputy IT Manager · Microsoft Certified Trainer (MCT)**
 Microsoft Azure (AZ-305, AZ-104) · Fortinet network security · VMware · Modern Workplace · DevOps
 
-🔗 **Live site: [cedricmoudze.github.io](https://cedricmoudze.github.io)**
+🔗 **Live site: [cedricmoudze.github.io/portfolio](https://cedricmoudze.github.io/portfolio/)**
 
 ---
 
@@ -28,21 +28,21 @@ Every case study includes an architecture or flow diagram. Where a percentage re
 
 | Project | Key result | Stack |
 | --- | --- | --- |
-| [Modernizing a multi-site retail estate](https://cedricmoudze.github.io/#case-cfao-modernization) | 500+ workstations to Windows 11, 200+ servers to vSphere 8, zero downtime | Intune, MECM, VMware vSphere |
-| [Veeam backup strategy](https://cedricmoudze.github.io/#case-cfao-backup) | RTO reduced by 40% | Veeam, disaster recovery |
-| [Proactive monitoring](https://cedricmoudze.github.io/#case-cfao-monitoring) | 99.9% infrastructure availability | Zabbix, GLPI, Active Directory |
-| [Enterprise Wi-Fi with 802.1X](https://cedricmoudze.github.io/#case-cfao-wifi) | Per-user access design, 4 vendors compared (in progress) | 802.1X, PKI, Zero Trust |
-| [POS data for a fiscal audit](https://cedricmoudze.github.io/#case-cfao-audit) | ~30,000 XML files turned into audit-ready datasets | Python, Power BI, DAX |
-| [Azure adoption with IaC](https://cedricmoudze.github.io/#case-phoenix-azure) | Provisioning time reduced by 70% | Azure, Terraform, ARM, ExpressRoute |
-| [Windows as a Service](https://cedricmoudze.github.io/#case-phoenix-waas) | 500+ endpoints under managed servicing | MECM, Intune, Microsoft 365 |
-| [Identity and perimeter hardening](https://cedricmoudze.github.io/#case-phoenix-security) | Tiered AD with PAW, 500+ endpoints protected | Active Directory, FortiGate, FortiNAC |
-| [Container terminal network segmentation](https://cedricmoudze.github.io/#case-rtc-network) | 95% unauthorized access blocked, WAN latency −30% | SD-WAN, VLAN, Fortinet IPS |
-| [From POC to production DevOps](https://cedricmoudze.github.io/#case-devops-platform) | Deployment time cut from days to hours | Kubernetes, Azure DevOps, SonarQube |
-| [Fintech office network security](https://cedricmoudze.github.io/#case-bia-security) | Internet-borne threats reduced by 60% | FortiGate, MikroTik QoS |
-| [Microsoft & VMware pre-sales](https://cedricmoudze.github.io/#case-house-presales) | Internal promotion after one year | Pre-sales, solution sizing |
-| [Client migrations to Azure](https://cedricmoudze.github.io/#case-namsoft-cloud) | Ongoing missions as a Microsoft CSP partner | Azure, SQL Server, CSP |
-| [Client-first support](https://cedricmoudze.github.io/#case-paness-support) | 95% customer satisfaction across 50+ clients | Windows Server, Active Directory |
-| [Real-time network alerting](https://cedricmoudze.github.io/#case-acms-alerting) | 99.5% availability, response time −50% | Monitoring, alerting |
+| [Modernizing a multi-site retail estate](https://cedricmoudze.github.io/portfolio/#case-cfao-modernization) | 500+ workstations to Windows 11, 200+ servers to vSphere 8, zero downtime | Intune, MECM, VMware vSphere |
+| [Veeam backup strategy](https://cedricmoudze.github.io/portfolio/#case-cfao-backup) | RTO reduced by 40% | Veeam, disaster recovery |
+| [Proactive monitoring](https://cedricmoudze.github.io/portfolio/#case-cfao-monitoring) | 99.9% infrastructure availability | Zabbix, GLPI, Active Directory |
+| [Enterprise Wi-Fi with 802.1X](https://cedricmoudze.github.io/portfolio/#case-cfao-wifi) | Per-user access design, 4 vendors compared (in progress) | 802.1X, PKI, Zero Trust |
+| [POS data for a fiscal audit](https://cedricmoudze.github.io/portfolio/#case-cfao-audit) | ~30,000 XML files turned into audit-ready datasets | Python, Power BI, DAX |
+| [Azure adoption with IaC](https://cedricmoudze.github.io/portfolio/#case-phoenix-azure) | Provisioning time reduced by 70% | Azure, Terraform, ARM, ExpressRoute |
+| [Windows as a Service](https://cedricmoudze.github.io/portfolio/#case-phoenix-waas) | 500+ endpoints under managed servicing | MECM, Intune, Microsoft 365 |
+| [Identity and perimeter hardening](https://cedricmoudze.github.io/portfolio/#case-phoenix-security) | Tiered AD with PAW, 500+ endpoints protected | Active Directory, FortiGate, FortiNAC |
+| [Container terminal network segmentation](https://cedricmoudze.github.io/portfolio/#case-rtc-network) | 95% unauthorized access blocked, WAN latency −30% | SD-WAN, VLAN, Fortinet IPS |
+| [From POC to production DevOps](https://cedricmoudze.github.io/portfolio/#case-devops-platform) | Deployment time cut from days to hours | Kubernetes, Azure DevOps, SonarQube |
+| [Fintech office network security](https://cedricmoudze.github.io/portfolio/#case-bia-security) | Internet-borne threats reduced by 60% | FortiGate, MikroTik QoS |
+| [Microsoft & VMware pre-sales](https://cedricmoudze.github.io/portfolio/#case-house-presales) | Internal promotion after one year | Pre-sales, solution sizing |
+| [Client migrations to Azure](https://cedricmoudze.github.io/portfolio/#case-namsoft-cloud) | Ongoing missions as a Microsoft CSP partner | Azure, SQL Server, CSP |
+| [Client-first support](https://cedricmoudze.github.io/portfolio/#case-paness-support) | 95% customer satisfaction across 50+ clients | Windows Server, Active Directory |
+| [Real-time network alerting](https://cedricmoudze.github.io/portfolio/#case-acms-alerting) | 99.5% availability, response time −50% | Monitoring, alerting |
 
 ## Certifications
 
@@ -81,7 +81,7 @@ python -m http.server 8080
 
 ## Deployment
 
-The site is deployed with **GitHub Pages** from the `main` branch, root folder, at `https://cedricmoudze.github.io`.
+The site is deployed with **GitHub Pages** from the `main` branch, root folder, at `https://cedricmoudze.github.io/portfolio/`.
 
 It also runs unchanged on **Azure Static Web Apps** (Free plan), which adds a global CDN, automatic TLS and custom domains.
 
