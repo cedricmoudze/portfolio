@@ -753,7 +753,7 @@ $('ntabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)
 draw();if(d.updated)$('nupd').textContent='Last refreshed '+new Date(d.updated).toLocaleString();$('news').hidden=false;
 })();
 /* Anonymous visit counter: sends no cookie and no personal data. The endpoint adds coarse location and network from the request, then writes one line to a private log. */
-(()=>{const EP='';if(!EP||navigator.webdriver)return;
+(()=>{const EP='portfolio-visits.royal-disk-3ef7.workers.dev';if(!EP||navigator.webdriver)return;
 let k='v';try{if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,'1')}catch(e){}
 const w=innerWidth,ua=navigator.userAgent,dev=/iPad|Tablet/i.test(ua)||(/Android/i.test(ua)&&!/Mobi/i.test(ua))?'tablet':/Mobi|iPhone|Android/i.test(ua)?'phone':'desktop';
 const body=JSON.stringify({p:location.pathname+location.hash.slice(0,40),r:document.referrer?new URL(document.referrer).hostname:'',d:dev,w,l:navigator.language,tz:Intl.DateTimeFormat().resolvedOptions().timeZone});
