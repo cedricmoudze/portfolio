@@ -22,13 +22,16 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
+      # Plain git clone: this repository uses SHA-256 object IDs, which actions/checkout cannot fetch.
+      - name: Clone
+        env:
+          TOKEN: ${{ github.token }}
+        run: git clone --depth 1 "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" repo
       - name: Fetch feeds
-        run: python tools/fetch_news.py
+        working-directory: repo
+        run: python3 tools/fetch_news.py
       - name: Commit news.json if it changed
+        working-directory: repo
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
