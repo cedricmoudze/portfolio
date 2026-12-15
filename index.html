@@ -33,7 +33,7 @@ nav a{text-decoration:none;color:var(--soft);font-weight:600;padding:8px 0}
 nav a:hover{color:var(--acc)}
 @media(max-width:600px){nav .wrap{flex-wrap:nowrap;overflow-x:auto;gap:16px}nav b{flex:none}nav a{flex:none;font-size:15px}}
 </style>
-<nav><div class="wrap"><b><a href="#top" style="text-decoration:none;color:var(--ink)">Cedric Moudze Tatsum</a></b><a href="#experience">Experience</a><a href="#cases">Case studies</a><a href="#skills">Skills</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a></div></nav>
+<nav><div class="wrap"><b><a href="#top" style="text-decoration:none;color:var(--ink)">Cedric Moudze Tatsum</a></b><a href="#what">What I do</a><a href="#experience">Experience</a><a href="#cases">Case studies</a><a href="#skills">Skills</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a></div></nav>
 
 <main id="home">
 <style>
@@ -73,6 +73,28 @@ nav a:hover{color:var(--acc)}
 <div class="role">Senior Cloud &amp; DevOps Engineer · Deputy IT Manager · Microsoft Certified Trainer</div>
 <p>Senior cloud and systems engineer with 12 years in IT, from network administration to Microsoft Azure, network security and DevOps. Deputy IT Manager at CFAO Consumer (Carrefour Cameroon), running the infrastructure of 8 sites and appointed acting IT Manager three times.</p>
 <p class="meta">Douala, Cameroon · Open to relocation: Ottawa, ON · Bilingual English / French</p>
+<style>
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;position:relative;z-index:3}
+.cta a,.cta summary{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--ink);color:var(--ink);background:var(--card);cursor:pointer;list-style:none;font-size:15px}
+.cta summary::-webkit-details-marker{display:none}
+.cta a.pri{background:var(--acc);border-color:var(--acc);color:#fff}
+.cta a.wa{border-color:#1f8f4e;color:#1f8f4e}
+.cta svg{width:18px;height:18px;flex:none}
+.book{position:relative}
+.book[open] summary{background:var(--ink);color:var(--bg)}
+.book .menu{position:absolute;top:calc(100% + 8px);left:0;min-width:250px;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 12px 30px rgba(0,0,0,.12);padding:6px;z-index:5}
+.book .menu a,.book .menu span{display:flex;flex-direction:column;align-items:flex-start;border:0;border-radius:10px;padding:10px 12px;min-height:0;background:none;font-weight:700}
+.book .menu a:hover{background:var(--s1)}
+.book .menu small{font-weight:400;color:var(--soft);font-size:13px}
+.book .menu span{opacity:.55;cursor:not-allowed}
+</style>
+<div class="cta">
+<a class="pri" href="Cedric-Moudze-Tatsum-CV.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>Download CV</a>
+<details class="book"><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Book a call ▾</summary>
+<div class="menu" id="bookmenu"></div></details>
+<a class="wa" href="https://wa.me/237698389784" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>WhatsApp</a>
+<a href="#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6 8.5 7 8.5-7"/></svg>Contact</a>
+</div>
 </div>
 <div class="tl" aria-label="Career timeline">
 <h3>Career timeline, 2014 to today</h3>
@@ -88,6 +110,22 @@ nav a:hover{color:var(--acc)}
 .fig span{color:var(--soft);font-size:15px}
 </style>
 <section class="band figs" aria-label="Key figures"><div class="wrap" id="figs"></div></section>
+
+<style>
+.wid h2{margin-bottom:6px}
+.wid .grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:22px}
+.wcard{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;position:relative;overflow:hidden}
+.wcard .ic{display:block;margin:-22px -22px 16px;height:120px;overflow:hidden}
+.wcard .ic svg{width:100%;height:100%;display:block}
+.wcard h3{margin:0 0 8px;font-size:19px}
+.wcard p{margin:0 0 12px;color:var(--soft);font-size:15px}
+.wcard .tags span{font-size:13px}
+</style>
+<section class="band wid" id="what"><div class="wrap">
+<h2>What I do</h2>
+<p class="hint">Four areas where I design, run and improve IT for organisations.</p>
+<div class="grid4" id="wid"></div>
+</div></section>
 
 <style>
 .jr{background:var(--s1);position:relative;overflow:hidden}
@@ -181,17 +219,32 @@ nav a:hover{color:var(--acc)}
 .cert b{font-weight:800;color:var(--acc)}
 .cert.ip b{color:var(--soft)}
 .cert small{display:block;color:var(--soft);font-size:14px}
+.badge{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.badge .bi{width:64px;height:64px;display:grid;place-items:center;border-radius:12px;background:var(--s1);font-weight:800;font-size:13px;color:var(--ink);overflow:hidden}
+.badge .bi{position:relative}.badge .bi img{position:absolute;inset:0;width:64px;height:64px;object-fit:contain;background:var(--s1)}
+.badge small{display:block;color:var(--soft);font-size:14px}
+.badge a.v{display:inline-block;margin-top:4px;font-size:14px;font-weight:700;color:var(--acc)}
+.mini{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.mini a{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:12px;padding:6px 10px 6px 6px;background:var(--card);font-size:13px;color:var(--ink);text-decoration:none;max-width:250px}
+.mini img{width:38px;height:38px;object-fit:contain;flex:none}
+.morelink{display:inline-block;margin-top:14px;font-weight:700;color:var(--acc)}
 </style>
 <section class="band" id="certifications"><div class="wrap two">
 <div>
 <h2>Certifications</h2>
+<p class="hint">Each badge links to the issuer's verification page.</p>
 <div id="certs"></div>
+<h3 style="margin:26px 0 0;font-size:17px">Training badges</h3>
+<div class="mini" id="mini"></div>
+<a class="morelink" href="https://www.credly.com/users/moudze-tatsum-cedric" target="_blank" rel="noopener">See all 31 badges on Credly →</a>
 </div>
 <div>
-<h2>Education and community</h2>
-<div class="cert"><b>2015</b><div>Ingénieur de Travaux Informatiques, Systems &amp; Networks<small>Institut Africain d'Informatique (IAI Cameroon) · Canadian equivalency (WES ECA): Bachelor's degree, three years</small></div></div>
-<div id="comm"></div>
+<h2>Education</h2>
+<div class="cert"><b>2015</b><div>Ingénieur de Travaux Informatiques, Systems &amp; Networks<small>Institut Africain d'Informatique (IAI Cameroon) · Canadian equivalency (WES ECA): Bachelor's degree, three years · <a href="https://www.credly.com/badges/19e79aa2-ac14-4458-a104-d77961fc91df" target="_blank" rel="noopener">Verify WES credential</a></small></div></div>
 <div class="cert"><b>Lang.</b><div>English, professional working proficiency · French, native</div></div>
+<h2 id="community" style="margin-top:34px">Community</h2>
+<div id="comm"></div>
+<a class="morelink" href="https://www.linkedin.com/in/cedricmoudze/recent-activity/all/" target="_blank" rel="noopener">Read my posts on LinkedIn →</a>
 </div>
 </div></section>
 </main>
@@ -273,7 +326,7 @@ nav a:hover{color:var(--acc)}
 </style>
 <footer class="band" id="contact"><div class="wrap">
 <h2>Contact</h2>
-<div class="ct"><span>cedtats@outlook.com</span><button id="copy" type="button">Copy email</button><span>+1 (613) 209-0827</span><span>+237 698 38 97 84</span><a href="https://www.linkedin.com/in/cedricmoudze/">linkedin.com/in/cedricmoudze</a></div>
+<div class="ct"><span>cedtats@outlook.com</span><button id="copy" type="button">Copy email</button><span>+1 (613) 209-0827</span><span>+237 698 38 97 84</span><a href="https://wa.me/237698389784" target="_blank" rel="noopener">WhatsApp</a><a href="https://calendly.com/cedtats/30min" target="_blank" rel="noopener">Book a 30-min call</a><a href="Cedric-Moudze-Tatsum-CV.pdf" download>Download CV</a><a href="https://www.linkedin.com/in/cedricmoudze/">linkedin.com/in/cedricmoudze</a></div>
 <p>Open to senior cloud, infrastructure, network security and IT management roles in Canada, and to Microsoft training engagements.</p>
 </div></footer>
 
@@ -429,9 +482,12 @@ const SK=[
 ['Network & security',['Fortinet','FortiGate','FortiNAC','SD-WAN','Site-to-site VPN','VLAN','ACL','IPS','PKI','802.1X','Zero Trust','Zabbix','MikroTik']],
 ['DevOps',['Azure DevOps','CI/CD','Git','Jenkins','Docker','Kubernetes','Helm','SonarQube','Prometheus','Grafana','DevSecOps']],
 ['Leadership & data',['IT Management','Team Leadership','Budget Management','Vendor Management','Executive Reporting','ITIL','Pre-sales','Technical Training (MCT)','Python','Power BI']]];
-const C=[['2026','Microsoft Certified Trainer (MCT)',''],['2026','Microsoft Certified: AI Business Professional',''],['2024','Microsoft Certified: Azure Solutions Architect Expert','AZ-305'],['2024','Microsoft Certified: Azure Administrator Associate','AZ-104']];
+const C=[['Microsoft Certified: Azure Solutions Architect Expert','AZ-305 · Earned Sep 2024 · Microsoft Learn','https://learn.microsoft.com/api/credentials/share/en-us/cedric-moudze/67EBDDA6612D871A?sharingId=8248F18918F9B1D0','https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-expert-badge.svg','AZ-305'],['Microsoft Certified: Azure Administrator Associate','AZ-104 · Earned Mar 2024 · Microsoft Learn','https://learn.microsoft.com/api/credentials/share/en-us/cedric-moudze/D03FB07A49564457?sharingId=8248F18918F9B1D0','https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-associate-badge.svg','AZ-104'],['Microsoft Certified Trainer (MCT) 2026','Microsoft · Issued Oct 2026 · Credly','https://www.credly.com/badges/6d3ff087-1fe6-49ec-8bc3-44e6b413ef0a','https://images.credly.com/images/0e03b9cb-3742-424d-83f4-d268411d2e98/blob','MCT'],['Microsoft Certified: AI Business Professional','Earned Sep 2026 · Microsoft Learn','https://learn.microsoft.com/api/credentials/share/en-us/cedric-moudze/8FA9903D4A3EF4BB?sharingId=8248F18918F9B1D0','https://learn.microsoft.com/media/learn/certification/badges/ai-business-professional.svg','AI'],['Microsoft Applied Skills: Implement identity and access management with Microsoft Entra','Issued Nov 2025 · Credly','https://www.credly.com/badges/ebd9c8b5-e074-4d3b-baa1-71ec0a393801','https://images.credly.com/images/f95ed9b1-7fb1-4b51-9001-9040d192dc16/blob','Entra']];
+const MB=[['IBM Kubernetes Architecture Essentials','https://www.credly.com/badges/b424086a-f741-4ef7-bf69-ae01553252bd','https://images.credly.com/images/e5e478bc-4e80-47da-81f9-48b336ff6772/IDN_Kubernetes_Architecture_Essentials.png'],['IBM Containers & Kubernetes Essentials','https://www.credly.com/badges/7765bdc1-f810-4b75-abb4-adeb27fc068f','https://images.credly.com/images/e40eccb6-bb43-4102-b902-d6f253010982/IDN_New_Collar_-_Containers_-_Kubernetes.png'],['IBM Kubernetes','https://www.credly.com/badges/057f5b66-2797-47f3-8d03-95a3114f1cd1','https://images.credly.com/images/535676d7-14b1-4752-9214-29e6b8378b06/IDN_New_Collar_-_Kubernetes.png'],['IBM Docker Essentials','https://www.credly.com/badges/600df8a8-7722-4101-9a17-49137f731089','https://images.credly.com/images/b0c5445a-72a2-46ce-a599-96147e210efb/blob'],['IBM Cloud Computing','https://www.credly.com/badges/c937703b-4447-43ff-856e-95c9b283a871','https://images.credly.com/images/3c1cfce3-fd65-4608-85fc-b295c4645532/IDN_New_Collar_-_Cloud_Comput_V2.png'],['IBM Hybrid Cloud','https://www.credly.com/badges/50e5d481-1627-475f-87f5-c02c9ef2bcbd','https://images.credly.com/images/3c163a99-e37a-4535-92d4-1557ad3d50bf/IDN_-_Hybrid_Cloud_Intro_-_Explorer.png']];
+const BK=[['Calendly','30-minute call on Microsoft Teams','https://calendly.com/cedtats/30min'],['Microsoft Bookings','Coming soon','']];
+const WD=[['Azure Cloud Architecture','Landing zones, hybrid connectivity and automated deployments on Microsoft Azure.',['Azure','ExpressRoute','Terraform','ARM','Azure Backup'],'c'],['Network & Security (Fortinet)','Segmented, monitored networks protected by next-generation firewalls and NAC.',['FortiGate','FortiNAC','SD-WAN','802.1X','Zero Trust'],'n'],['Modern Workplace (Intune/MECM)','Large Windows 11 rollouts and endpoint management with no downtime.',['Intune','MECM','Windows 11','Microsoft 365','Entra ID'],'s'],['IT Leadership & Microsoft Training','Running multi-site IT teams, budgets and vendors, and teaching as an MCT.',['IT Management','Vendors','ITIL','MCT','Mentoring'],'l']];
 const IP=[['Microsoft Certified: Cloud & AI Security Engineer','SC-500'],['Microsoft Certified: Identity and Access Administrator Associate','SC-300'],['Microsoft Certified: DevOps Engineer Expert','AZ-400']];
-const CM=[['2026','Speaker, MCT Africa Tech Summit','Yaoundé'],['2020–23','Chapter Lead, Government Blockchain Association','Douala chapter (volunteer)'],['2019–23','Operations Manager, Blockchain Association of Cameroon','Volunteer'],['2013–16','Microsoft Student Partner','Workshops and coding sessions on Microsoft cloud']];
+const CM=[['2026','Microsoft Certified Trainer','Delivering Microsoft cloud and security training'],['2026','Speaker, MCT Africa Tech Summit','Yaoundé'],['2020–23','Chapter Lead, Government Blockchain Association','Douala chapter (volunteer)'],['2019–23','Operations Manager, Blockchain Association of Cameroon','Volunteer'],['2013–16','Microsoft Student Partner','Workshops and coding sessions on Microsoft cloud']];
 const FG=[['12','years in IT'],['8','sites run at CFAO'],['500+','endpoints managed'],['200+','servers moved to VMware 8'],['3','terms as acting IT Manager']];
 
 /* Diagrams: H = height (width 960); z = zones [x,y,w,h,label]; n = nodes [id,x,y,w,title,sub,kind]; e = edges [from,to,label] */
@@ -531,7 +587,11 @@ const cbtn=k=>`<a class="cbtn" href="#case-${k.id}"><span><b>${esc(k.t)}</b></sp
 $('jobs').innerHTML=J.map(j=>`<article class="job" id="${j.id}"><div><h3>${esc(j.t)}</h3><div class="co">${esc(j.co)}</div><div class="when">${esc(j.w)}</div><p class="lead">${esc(j.lead)}</p><div class="tags">${[...new Set(casesOf(j.id).flatMap(k=>k.k))].map(t=>`<span>${esc(t)}</span>`).join('')}</div></div><div class="clist"><small>Case studies</small>${casesOf(j.id).map(cbtn).join('')}</div></article>`).join('');
 $('cgrid').innerHTML=K.map((k,i)=>`<a class="ccard" href="#case-${k.id}"><span class="th">${ill(k.ic||k.f,'c'+i)}</span><span>${esc(J.find(j=>j.id===k.j).sh)}</span><b>${esc(k.t)}</b><em>${esc(k.m[0][0])}</em><span>${esc(k.m[0][1])}</span></a>`).join('');
 $('sk').innerHTML=SK.map(s=>`<div class="sk"><h3>${s[0]}</h3><div class="kw">${s[1].map(k=>`<button type="button" data-k="${esc(k)}">${esc(k)}</button>`).join('')}</div></div>`).join('');
-$('certs').innerHTML=C.map(c=>`<div class="cert"><b>${c[0]}</b><div>${esc(c[1])}${c[2]?`<small>${c[2]}</small>`:''}</div></div>`).join('')+IP.map(c=>`<div class="cert ip"><b>Next</b><div>${esc(c[0])}<small>${c[1]}, in progress</small></div></div>`).join('');
+$('certs').innerHTML=C.map(c=>`<div class="badge"><span class="bi">${c[4]}<img src="${c[3]}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"></span><div><b>${esc(c[0])}</b><small>${esc(c[1])}</small><a class="v" href="${c[2]}" target="_blank" rel="noopener">Verify credential →</a></div></div>`).join('')+IP.map(c=>`<div class="cert ip"><b>Next</b><div>${esc(c[0])}<small>${c[1]}, in progress</small></div></div>`).join('');
+$('mini').innerHTML=MB.map(b=>`<a href="${b[1]}" target="_blank" rel="noopener"><img src="${b[2]}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">${esc(b[0])}</a>`).join('');
+$('bookmenu').innerHTML=BK.map(b=>b[2]?`<a href="${b[2]}" target="_blank" rel="noopener">${b[0]}<small>${b[1]}</small></a>`:`<span aria-disabled="true">${b[0]}<small>${b[1]}</small></span>`).join('');
+$('wid').innerHTML=WD.map(w=>`<div class="wcard"><span class="ic">${ill(w[3],'w'+w[3])}</span><h3>${esc(w[0])}</h3><p>${esc(w[1])}</p><div class="tags">${w[2].map(t=>`<span>${esc(t)}</span>`).join('')}</div></div>`).join('');
+document.addEventListener('click',e=>{const d=document.querySelector('.book');if(d&&d.open&&!d.contains(e.target))d.open=false});
 $('comm').innerHTML=CM.map(c=>`<div class="cert"><b>${c[0]}</b><div>${esc(c[1])}<small>${esc(c[2])}</small></div></div>`).join('');
 
 const chips=$('chips');

@@ -46,10 +46,14 @@ Every case study includes an architecture or flow diagram. Where a percentage re
 
 ## Certifications
 
-- Microsoft Certified Trainer (MCT), 2026
-- Microsoft Certified: AI Business Professional, 2026
-- Microsoft Certified: Azure Solutions Architect Expert (AZ-305), 2024
-- Microsoft Certified: Azure Administrator Associate (AZ-104), 2024
+- [Microsoft Certified: Azure Solutions Architect Expert (AZ-305), 2024](https://learn.microsoft.com/api/credentials/share/en-us/cedric-moudze/67EBDDA6612D871A?sharingId=8248F18918F9B1D0)
+- [Microsoft Certified: Azure Administrator Associate (AZ-104), 2024](https://learn.microsoft.com/api/credentials/share/en-us/cedric-moudze/D03FB07A49564457?sharingId=8248F18918F9B1D0)
+- [Microsoft Certified Trainer (MCT), 2026](https://www.credly.com/badges/6d3ff087-1fe6-49ec-8bc3-44e6b413ef0a)
+- [Microsoft Certified: AI Business Professional, 2026](https://learn.microsoft.com/api/credentials/share/en-us/cedric-moudze/8FA9903D4A3EF4BB?sharingId=8248F18918F9B1D0)
+- [Microsoft Applied Skills: Implement identity and access management with Microsoft Entra, 2025](https://www.credly.com/badges/ebd9c8b5-e074-4d3b-baa1-71ec0a393801)
+- All badges: [credly.com/users/moudze-tatsum-cedric](https://www.credly.com/users/moudze-tatsum-cedric)
+
+**CV (PDF):** [Cedric-Moudze-Tatsum-CV.pdf](Cedric-Moudze-Tatsum-CV.pdf) · **Book a call:** [Calendly](https://calendly.com/cedtats/30min) · **WhatsApp:** [wa.me/237698389784](https://wa.me/237698389784)
 - In progress: SC-500 (Cloud & AI Security Engineer), SC-300 (Identity and Access Administrator), AZ-400 (DevOps Engineer Expert)
 
 ## How the site is built
