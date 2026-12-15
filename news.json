@@ -1,0 +1,243 @@
+{
+ "updated": "2026-12-15T13:34:31+00:00",
+ "items": [
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+   "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+   "date": "2026-12-15T12:40:00+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+   "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+   "date": "2026-12-15T12:35:00+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "BleepingComputer",
+   "title": "Woolworths reports $180 million sales loss after cyberattacks",
+   "link": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+   "date": "2026-12-15T11:14:19+00:00"
+  },
+  {
+   "topic": "Digital transformation",
+   "source": "CIO",
+   "title": "Siemens Mendix goes headless",
+   "link": "https://www.cio.com/article/4260812/siemens-mendix-goes-headless.html",
+   "date": "2026-12-15T11:02:08+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+   "link": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+   "date": "2026-12-15T11:00:00+00:00"
+  },
+  {
+   "topic": "Digital transformation",
+   "source": "CIO",
+   "title": "AI agents in 2027: Major growth, scrutiny, and outages ahead",
+   "link": "https://www.cio.com/article/4258856/ai-agents-in-2027-major-growth-scrutiny-and-outages-ahead.html",
+   "date": "2026-12-15T10:03:53+00:00"
+  },
+  {
+   "topic": "Digital transformation",
+   "source": "CIO",
+   "title": "AI is not a writing tool. It’s a workforce",
+   "link": "https://www.cio.com/article/4260525/ai-is-not-a-writing-tool-its-a-workforce.html",
+   "date": "2026-12-15T10:01:53+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "BleepingComputer",
+   "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+   "date": "2026-12-15T09:54:27+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+   "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+   "date": "2026-12-15T09:27:30+00:00"
+  },
+  {
+   "topic": "Digital transformation",
+   "source": "CIO",
+   "title": "Your AI business case is missing a liability: human debt",
+   "link": "https://www.cio.com/article/4260516/your-ai-business-case-is-missing-a-liability-human-debt.html",
+   "date": "2026-12-15T09:00:00+00:00"
+  },
+  {
+   "topic": "AI",
+   "source": "MIT Technology Review",
+   "title": "AI taught robots to think. Now they need to learn to move.",
+   "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+   "date": "2026-12-15T08:24:23+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "DevOps.com",
+   "title": "Attackers Use a Critical Vite Flaw to Steal Claude Code and Codex Logins",
+   "link": "https://devops.com/attackers-use-a-critical-vite-flaw-to-steal-claude-code-and-codex-logins",
+   "date": "2026-12-15T06:06:27+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "DevOps.com",
+   "title": "Google Antigravity Bug Reportedly Burns Through SSD Endurance",
+   "link": "https://devops.com/google-antigravity-bug-reportedly-burns-through-ssd-endurance",
+   "date": "2026-12-15T05:58:14+00:00"
+  },
+  {
+   "topic": "Education",
+   "source": "EdSurge",
+   "title": "Phone Bans Bring New Edtech Challenge for Administrators: What’s the Best Way to Enforce the Rules?",
+   "link": "https://www.edsurge.com/news/phone-bans-bring-new-edtech-challenge-for-administrators-whats-the-best-way-to-enforce-the-rules",
+   "date": "2026-12-15T00:00:00+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "DevOps.com",
+   "title": "What Candidate Data Shows About Software Engineer Interviews at AI Companies",
+   "link": "https://devops.com/what-candidate-data-shows-about-software-engineer-interviews-at-ai-companies",
+   "date": "2026-12-14T21:57:19+00:00"
+  },
+  {
+   "topic": "Microsoft",
+   "source": "Microsoft Security",
+   "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+   "date": "2026-12-14T18:45:07+00:00"
+  },
+  {
+   "topic": "AI",
+   "source": "MIT Technology Review",
+   "title": "We might be easier to clone than we think",
+   "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+   "date": "2026-12-14T18:07:49+00:00"
+  },
+  {
+   "topic": "Microsoft",
+   "source": "Azure Blog",
+   "title": "The path from AI spend to AI value runs through your infrastructure",
+   "link": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
+   "date": "2026-12-14T17:00:00+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "DevOps.com",
+   "title": "Ten Great DevOps Job Opportunities",
+   "link": "https://devops.com/ten-great-devops-job-opportunities-36",
+   "date": "2026-12-14T15:13:33+00:00"
+  },
+  {
+   "topic": "AI",
+   "source": "MIT Technology Review",
+   "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+   "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+   "date": "2026-12-14T10:00:00+00:00"
+  },
+  {
+   "topic": "Education",
+   "source": "EdSurge",
+   "title": "Parents Who Distrust AI in Classrooms Have a Point. Here’s the Bar Edtech Should Clear.",
+   "link": "https://www.edsurge.com/news/parents-who-distrust-ai-in-classrooms-have-a-point-heres-the-bar-edtech-should-clear",
+   "date": "2026-12-14T00:00:00+00:00"
+  },
+  {
+   "topic": "Education",
+   "source": "EdSurge",
+   "title": "Pressure Mounts on Google to Allow Schools to Opt Out of AI Features",
+   "link": "https://www.edsurge.com/news/pressure-mounts-on-google-to-allow-schools-to-opt-out-of-ai-features",
+   "date": "2026-12-14T00:00:00+00:00"
+  },
+  {
+   "topic": "Microsoft",
+   "source": "Microsoft Security",
+   "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+   "date": "2026-12-12T03:20:24+00:00"
+  },
+  {
+   "topic": "Microsoft",
+   "source": "Microsoft Security",
+   "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+   "date": "2026-12-11T21:40:18+00:00"
+  },
+  {
+   "topic": "AI",
+   "source": "MIT Technology Review",
+   "title": "Why dim software factories are the way forward",
+   "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+   "date": "2026-12-11T18:23:07+00:00"
+  },
+  {
+   "topic": "Microsoft",
+   "source": "Microsoft Security",
+   "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
+   "date": "2026-12-11T17:00:00+00:00"
+  },
+  {
+   "topic": "Education",
+   "source": "EdSurge",
+   "title": "AI Can Explain the Framework. What Can Your PD Provider Add?",
+   "link": "https://www.edsurge.com/news/ai-can-explain-the-framework-what-can-your-pd-provider-add",
+   "date": "2026-12-11T00:00:00+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "GitHub Blog",
+   "title": "Update on the May 2026 GitHub security incident",
+   "link": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+   "date": "2026-12-10T22:01:44+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "GitHub Blog",
+   "title": "GitHub availability report: November 2026",
+   "link": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+   "date": "2026-12-10T01:36:41+00:00"
+  },
+  {
+   "topic": "Microsoft",
+   "source": "Azure Blog",
+   "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
+   "link": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
+   "date": "2026-12-09T18:00:00+00:00"
+  },
+  {
+   "topic": "Education",
+   "source": "Microsoft Education",
+   "title": "AI for schools: What families and schools can expect from Microsoft",
+   "link": "https://blogs.microsoft.com/on-the-issues/2026/12/02/ai-for-schools-what-families-and-schools-can-expect-from-microsoft/",
+   "date": "2026-12-09T16:45:29+00:00"
+  },
+  {
+   "topic": "Education",
+   "source": "Microsoft Education",
+   "title": "Empowering active learning and creative thinking this Computer Science Education Week",
+   "link": "https://www.microsoft.com/en-us/education/blog/2026/12/empowering-active-learning-and-creative-thinking-this-computer-science-education-week/",
+   "date": "2026-12-07T16:00:00+00:00"
+  },
+  {
+   "topic": "Digital transformation",
+   "source": "The Enterprisers Project",
+   "title": "Thank you, Enterprisers!",
+   "link": "https://enterprisersproject.com/article/2023/5/thank-you-enterprisers",
+   "date": "2023-05-15T07:00:00+00:00"
+  },
+  {
+   "topic": "Digital transformation",
+   "source": "The Enterprisers Project",
+   "title": "Automation: 3 ways it boosts productivity and reduces burnout",
+   "link": "https://enterprisersproject.com/article/2023/5/automation-3-ways-it-boosts-productivity-reduces-burnout",
+   "date": "2023-05-11T07:00:00+00:00"
+  }
+ ]
+}
