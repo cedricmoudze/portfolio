@@ -19,6 +19,6 @@ CSV columns: `utc_time, local_time, country, region, city, timezone, asn, networ
    - `LOG_REPO` = `cedricmoudze/portfolio-visits` (text)
    - `ALLOWED_ORIGIN` = `https://cedricmoudze.github.io` (text)
    - `GITHUB_TOKEN` = the token from step 2 (**Secret**)
-5. Copy the Worker URL (`https://portfolio-visits.<your-subdomain>.workers.dev`) and put it in `const EP=''` at the bottom of `index.html`.
+5. The Worker URL is set in `const EP` at the bottom of `index.html`. The Worker is deployed by uploading `worker.js` directly (Cloudflare cannot clone this repository, which uses SHA-256 commit IDs).
 
 The token lives only in Cloudflare as an encrypted secret; it never appears in this public repository or in the page.
