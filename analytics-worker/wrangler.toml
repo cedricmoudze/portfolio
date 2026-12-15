@@ -1,6 +1,6 @@
 name = "portfolio-visits"
 main = "worker.js"
-compatibility_date = "2026-12-01"
+compatibility_date = "2025-09-01"
 
 [vars]
 ALLOWED_ORIGIN = "https://cedricmoudze.github.io"
