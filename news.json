@@ -1,26 +1,82 @@
 {
- "updated": "2026-12-15T13:34:31+00:00",
+ "updated": "2026-12-16T08:40:17+00:00",
  "items": [
   {
    "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-   "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-   "date": "2026-12-15T12:40:00+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-   "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-   "date": "2026-12-15T12:35:00+00:00"
+   "source": "BleepingComputer",
+   "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+   "link": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+   "date": "2026-12-16T08:29:14+00:00"
   },
   {
    "topic": "Cybersecurity",
    "source": "BleepingComputer",
-   "title": "Woolworths reports $180 million sales loss after cyberattacks",
-   "link": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
-   "date": "2026-12-15T11:14:19+00:00"
+   "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+   "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+   "date": "2026-12-16T07:19:18+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+   "link": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+   "date": "2026-12-16T07:14:09+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+   "link": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+   "date": "2026-12-16T06:26:32+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+   "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+   "date": "2026-12-16T05:46:48+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "BleepingComputer",
+   "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+   "date": "2026-12-15T20:53:52+00:00"
+  },
+  {
+   "topic": "Microsoft",
+   "source": "Microsoft Security",
+   "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
+   "date": "2026-12-15T19:15:00+00:00"
+  },
+  {
+   "topic": "Digital transformation",
+   "source": "CIO",
+   "title": "Industrial cyber risk: The growing CIO accountability gap",
+   "link": "https://www.cio.com/article/4261088/industrial-cyber-risk-the-growing-cio-accountability-gap.html",
+   "date": "2026-12-15T17:25:31+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "DevOps.com",
+   "title": "Now It Works on Everyone’s Workspace Thanks to Coder",
+   "link": "https://devops.com/now-it-works-on-everyones-workspace-thanks-to-coder",
+   "date": "2026-12-15T16:12:58+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "GitHub Blog",
+   "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+   "link": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+   "date": "2026-12-15T16:00:00+00:00"
+  },
+  {
+   "topic": "Digital transformation",
+   "source": "CIO",
+   "title": "6 reasons CIOs accept security risks they’d never tolerate elsewhere",
+   "link": "https://www.cio.com/article/4260995/6-reasons-cios-accept-security-risks-theyd-never-tolerate-elsewhere.html",
+   "date": "2026-12-15T14:15:17+00:00"
   },
   {
    "topic": "Digital transformation",
@@ -30,46 +86,11 @@
    "date": "2026-12-15T11:02:08+00:00"
   },
   {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
-   "link": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
-   "date": "2026-12-15T11:00:00+00:00"
-  },
-  {
    "topic": "Digital transformation",
    "source": "CIO",
    "title": "AI agents in 2027: Major growth, scrutiny, and outages ahead",
    "link": "https://www.cio.com/article/4258856/ai-agents-in-2027-major-growth-scrutiny-and-outages-ahead.html",
    "date": "2026-12-15T10:03:53+00:00"
-  },
-  {
-   "topic": "Digital transformation",
-   "source": "CIO",
-   "title": "AI is not a writing tool. It’s a workforce",
-   "link": "https://www.cio.com/article/4260525/ai-is-not-a-writing-tool-its-a-workforce.html",
-   "date": "2026-12-15T10:01:53+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "BleepingComputer",
-   "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
-   "date": "2026-12-15T09:54:27+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
-   "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
-   "date": "2026-12-15T09:27:30+00:00"
-  },
-  {
-   "topic": "Digital transformation",
-   "source": "CIO",
-   "title": "Your AI business case is missing a liability: human debt",
-   "link": "https://www.cio.com/article/4260516/your-ai-business-case-is-missing-a-liability-human-debt.html",
-   "date": "2026-12-15T09:00:00+00:00"
   },
   {
    "topic": "AI",
@@ -91,6 +112,13 @@
    "title": "Google Antigravity Bug Reportedly Burns Through SSD Endurance",
    "link": "https://devops.com/google-antigravity-bug-reportedly-burns-through-ssd-endurance",
    "date": "2026-12-15T05:58:14+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "Kubernetes",
+   "title": "Joint Statement on sorona.xyz and Vulnerability Disclosures",
+   "link": "https://kubernetes.io/blog/2026/12/15/sorona-statement/",
+   "date": "2026-12-15T00:00:00+00:00"
   },
   {
    "topic": "Education",
@@ -126,13 +154,6 @@
    "title": "The path from AI spend to AI value runs through your infrastructure",
    "link": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
    "date": "2026-12-14T17:00:00+00:00"
-  },
-  {
-   "topic": "DevOps",
-   "source": "DevOps.com",
-   "title": "Ten Great DevOps Job Opportunities",
-   "link": "https://devops.com/ten-great-devops-job-opportunities-36",
-   "date": "2026-12-14T15:13:33+00:00"
   },
   {
    "topic": "AI",
@@ -177,32 +198,11 @@
    "date": "2026-12-11T18:23:07+00:00"
   },
   {
-   "topic": "Microsoft",
-   "source": "Microsoft Security",
-   "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
-   "date": "2026-12-11T17:00:00+00:00"
-  },
-  {
    "topic": "Education",
    "source": "EdSurge",
    "title": "AI Can Explain the Framework. What Can Your PD Provider Add?",
    "link": "https://www.edsurge.com/news/ai-can-explain-the-framework-what-can-your-pd-provider-add",
    "date": "2026-12-11T00:00:00+00:00"
-  },
-  {
-   "topic": "DevOps",
-   "source": "GitHub Blog",
-   "title": "Update on the May 2026 GitHub security incident",
-   "link": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-   "date": "2026-12-10T22:01:44+00:00"
-  },
-  {
-   "topic": "DevOps",
-   "source": "GitHub Blog",
-   "title": "GitHub availability report: November 2026",
-   "link": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
-   "date": "2026-12-10T01:36:41+00:00"
   },
   {
    "topic": "Microsoft",
