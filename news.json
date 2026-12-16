@@ -1,47 +1,159 @@
 {
- "updated": "2026-12-16T08:40:17+00:00",
+ "updated": "2026-12-16T21:11:04+00:00",
  "items": [
   {
-   "topic": "Cybersecurity",
-   "source": "BleepingComputer",
-   "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-   "date": "2026-12-16T08:29:14+00:00"
+   "topic": "Digital transformation",
+   "source": "CIO",
+   "title": "Bridging the foundation: Why legacy data is your strongest agentic advantage",
+   "link": "https://www.cio.com/article/4262061/bridging-the-foundation-why-legacy-data-is-your-strongest-agentic-advantage.html",
+   "date": "2026-12-16T20:58:37+00:00"
   },
   {
    "topic": "Cybersecurity",
    "source": "BleepingComputer",
-   "title": "Insurance giant MetLife discloses breach of groups benefits portals",
-   "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
-   "date": "2026-12-16T07:19:18+00:00"
+   "title": "Resy dining reservation service taken offline after security incident",
+   "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+   "date": "2026-12-16T20:46:03+00:00"
   },
   {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
-   "link": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
-   "date": "2026-12-16T07:14:09+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
-   "link": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
-   "date": "2026-12-16T06:26:32+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-   "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-   "date": "2026-12-16T05:46:48+00:00"
+   "topic": "Digital transformation",
+   "source": "CIO",
+   "title": "The architecture of handoffs: Where autonomous workflows actually pay off",
+   "link": "https://www.cio.com/article/4262047/the-architecture-of-handoffs-where-autonomous-workflows-actually-pay-off.html",
+   "date": "2026-12-16T20:43:34+00:00"
   },
   {
    "topic": "Cybersecurity",
    "source": "BleepingComputer",
-   "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-   "date": "2026-12-15T20:53:52+00:00"
+   "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+   "date": "2026-12-16T20:42:34+00:00"
+  },
+  {
+   "topic": "Digital transformation",
+   "source": "CIO",
+   "title": "AI isn’t replacing enterprise software. It’s giving it a new front door.",
+   "link": "https://www.cio.com/article/4262038/ai-isnt-replacing-enterprise-software-its-giving-it-a-new-front-door.html",
+   "date": "2026-12-16T20:29:30+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "DevOps.com",
+   "title": "Treat Playbooks Like Code: Versioning and CI for Production Agents",
+   "link": "https://devops.com/treat-playbooks-like-code-versioning-and-ci-for-production-agents",
+   "date": "2026-12-16T20:13:50+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+   "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+   "date": "2026-12-16T19:26:51+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "BleepingComputer",
+   "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+   "date": "2026-12-16T19:04:36+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+   "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+   "date": "2026-12-16T18:49:03+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "BleepingComputer",
+   "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+   "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+   "date": "2026-12-16T18:15:05+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "GitHub Blog",
+   "title": "How to use evals to make GitHub Copilot more effective",
+   "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+   "date": "2026-12-16T17:31:44+00:00"
+  },
+  {
+   "topic": "Digital transformation",
+   "source": "CIO",
+   "title": "Why AI agents need a new kind of database architecture",
+   "link": "https://www.cio.com/article/4261062/why-ai-agents-need-a-new-kind-of-database-architecture.html",
+   "date": "2026-12-16T16:57:24+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "DevOps.com",
+   "title": "Broadcom Extends Curated Remediation Service to Additional Open Source Platforms",
+   "link": "https://devops.com/broadcom-extends-curated-remediation-service-to-additional-open-source-platforms",
+   "date": "2026-12-16T14:31:03+00:00"
+  },
+  {
+   "topic": "AI",
+   "source": "MIT Technology Review",
+   "title": "Bots have taken over the internet. The data confirms it",
+   "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+   "date": "2026-12-16T14:00:00+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "DevOps.com",
+   "title": "We Used to Cover Tech for Geeks. Then It Became Everybody’s Beat",
+   "link": "https://devops.com/we-used-to-cover-tech-for-geeks-then-it-became-everybodys-beat",
+   "date": "2026-12-16T13:45:14+00:00"
+  },
+  {
+   "topic": "AI",
+   "source": "MIT Technology Review",
+   "title": "Modernizing enterprise infrastructure for AI",
+   "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+   "date": "2026-12-16T13:30:00+00:00"
+  },
+  {
+   "topic": "AI",
+   "source": "MIT Technology Review",
+   "title": "Making data security an advantage in the AI era",
+   "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+   "date": "2026-12-16T13:00:00+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "DevOps.com",
+   "title": "Your Login System is the Last Thing You Still Configure by Hand",
+   "link": "https://devops.com/your-login-system-is-the-last-thing-you-still-configure-by-hand",
+   "date": "2026-12-16T12:34:20+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "Kubernetes",
+   "title": "Kubernetes v1.38: The Lotus of the Heart",
+   "link": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
+   "date": "2026-12-16T00:00:00+00:00"
+  },
+  {
+   "topic": "Education",
+   "source": "EdSurge",
+   "title": "What AI Can’t Measure: Building Belonging in a New Kind of School",
+   "link": "https://www.edsurge.com/news/what-ai-cant-measure-building-belonging-in-a-new-kind-of-school",
+   "date": "2026-12-16T00:00:00+00:00"
+  },
+  {
+   "topic": "Education",
+   "source": "EdSurge",
+   "title": "New Research Reveals What It Really Takes to Reach Students and Families",
+   "link": "https://www.edsurge.com/news/new-research-reveals-what-it-really-takes-to-reach-students-and-families",
+   "date": "2026-12-16T00:00:00+00:00"
+  },
+  {
+   "topic": "Education",
+   "source": "EdSurge",
+   "title": "Google Reverses Course and Will Allow Schools to Separate AI from Search",
+   "link": "https://www.edsurge.com/news/google-reverses-course-and-will-allow-schools-to-separate-ai-from-search",
+   "date": "2026-12-16T00:00:00+00:00"
   },
   {
    "topic": "Microsoft",
@@ -51,74 +163,11 @@
    "date": "2026-12-15T19:15:00+00:00"
   },
   {
-   "topic": "Digital transformation",
-   "source": "CIO",
-   "title": "Industrial cyber risk: The growing CIO accountability gap",
-   "link": "https://www.cio.com/article/4261088/industrial-cyber-risk-the-growing-cio-accountability-gap.html",
-   "date": "2026-12-15T17:25:31+00:00"
-  },
-  {
-   "topic": "DevOps",
-   "source": "DevOps.com",
-   "title": "Now It Works on Everyone’s Workspace Thanks to Coder",
-   "link": "https://devops.com/now-it-works-on-everyones-workspace-thanks-to-coder",
-   "date": "2026-12-15T16:12:58+00:00"
-  },
-  {
-   "topic": "DevOps",
-   "source": "GitHub Blog",
-   "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-   "link": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-   "date": "2026-12-15T16:00:00+00:00"
-  },
-  {
-   "topic": "Digital transformation",
-   "source": "CIO",
-   "title": "6 reasons CIOs accept security risks they’d never tolerate elsewhere",
-   "link": "https://www.cio.com/article/4260995/6-reasons-cios-accept-security-risks-theyd-never-tolerate-elsewhere.html",
-   "date": "2026-12-15T14:15:17+00:00"
-  },
-  {
-   "topic": "Digital transformation",
-   "source": "CIO",
-   "title": "Siemens Mendix goes headless",
-   "link": "https://www.cio.com/article/4260812/siemens-mendix-goes-headless.html",
-   "date": "2026-12-15T11:02:08+00:00"
-  },
-  {
-   "topic": "Digital transformation",
-   "source": "CIO",
-   "title": "AI agents in 2027: Major growth, scrutiny, and outages ahead",
-   "link": "https://www.cio.com/article/4258856/ai-agents-in-2027-major-growth-scrutiny-and-outages-ahead.html",
-   "date": "2026-12-15T10:03:53+00:00"
-  },
-  {
    "topic": "AI",
    "source": "MIT Technology Review",
    "title": "AI taught robots to think. Now they need to learn to move.",
    "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
    "date": "2026-12-15T08:24:23+00:00"
-  },
-  {
-   "topic": "DevOps",
-   "source": "DevOps.com",
-   "title": "Attackers Use a Critical Vite Flaw to Steal Claude Code and Codex Logins",
-   "link": "https://devops.com/attackers-use-a-critical-vite-flaw-to-steal-claude-code-and-codex-logins",
-   "date": "2026-12-15T06:06:27+00:00"
-  },
-  {
-   "topic": "DevOps",
-   "source": "DevOps.com",
-   "title": "Google Antigravity Bug Reportedly Burns Through SSD Endurance",
-   "link": "https://devops.com/google-antigravity-bug-reportedly-burns-through-ssd-endurance",
-   "date": "2026-12-15T05:58:14+00:00"
-  },
-  {
-   "topic": "DevOps",
-   "source": "Kubernetes",
-   "title": "Joint Statement on sorona.xyz and Vulnerability Disclosures",
-   "link": "https://kubernetes.io/blog/2026/12/15/sorona-statement/",
-   "date": "2026-12-15T00:00:00+00:00"
   },
   {
    "topic": "Education",
@@ -128,13 +177,6 @@
    "date": "2026-12-15T00:00:00+00:00"
   },
   {
-   "topic": "DevOps",
-   "source": "DevOps.com",
-   "title": "What Candidate Data Shows About Software Engineer Interviews at AI Companies",
-   "link": "https://devops.com/what-candidate-data-shows-about-software-engineer-interviews-at-ai-companies",
-   "date": "2026-12-14T21:57:19+00:00"
-  },
-  {
    "topic": "Microsoft",
    "source": "Microsoft Security",
    "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
@@ -142,39 +184,11 @@
    "date": "2026-12-14T18:45:07+00:00"
   },
   {
-   "topic": "AI",
-   "source": "MIT Technology Review",
-   "title": "We might be easier to clone than we think",
-   "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-   "date": "2026-12-14T18:07:49+00:00"
-  },
-  {
    "topic": "Microsoft",
    "source": "Azure Blog",
    "title": "The path from AI spend to AI value runs through your infrastructure",
    "link": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
    "date": "2026-12-14T17:00:00+00:00"
-  },
-  {
-   "topic": "AI",
-   "source": "MIT Technology Review",
-   "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-   "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-   "date": "2026-12-14T10:00:00+00:00"
-  },
-  {
-   "topic": "Education",
-   "source": "EdSurge",
-   "title": "Parents Who Distrust AI in Classrooms Have a Point. Here’s the Bar Edtech Should Clear.",
-   "link": "https://www.edsurge.com/news/parents-who-distrust-ai-in-classrooms-have-a-point-heres-the-bar-edtech-should-clear",
-   "date": "2026-12-14T00:00:00+00:00"
-  },
-  {
-   "topic": "Education",
-   "source": "EdSurge",
-   "title": "Pressure Mounts on Google to Allow Schools to Opt Out of AI Features",
-   "link": "https://www.edsurge.com/news/pressure-mounts-on-google-to-allow-schools-to-opt-out-of-ai-features",
-   "date": "2026-12-14T00:00:00+00:00"
   },
   {
    "topic": "Microsoft",
@@ -189,20 +203,6 @@
    "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
    "date": "2026-12-11T21:40:18+00:00"
-  },
-  {
-   "topic": "AI",
-   "source": "MIT Technology Review",
-   "title": "Why dim software factories are the way forward",
-   "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-   "date": "2026-12-11T18:23:07+00:00"
-  },
-  {
-   "topic": "Education",
-   "source": "EdSurge",
-   "title": "AI Can Explain the Framework. What Can Your PD Provider Add?",
-   "link": "https://www.edsurge.com/news/ai-can-explain-the-framework-what-can-your-pd-provider-add",
-   "date": "2026-12-11T00:00:00+00:00"
   },
   {
    "topic": "Microsoft",
