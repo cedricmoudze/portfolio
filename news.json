@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-16T21:11:04+00:00",
+ "updated": "2026-12-17T06:01:45+00:00",
  "items": [
+  {
+   "topic": "Cybersecurity",
+   "source": "BleepingComputer",
+   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+   "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+   "date": "2026-12-17T01:34:34+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "BleepingComputer",
+   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+   "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+   "date": "2026-12-16T22:32:21+00:00"
+  },
+  {
+   "topic": "Digital transformation",
+   "source": "CIO",
+   "title": "AI advantage is architected, not acquired",
+   "link": "https://www.cio.com/article/4262091/ai-advantage-is-architected-not-acquired.html",
+   "date": "2026-12-16T22:08:57+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "BleepingComputer",
+   "title": "Hostelworld data breach exposes guest bookings, contact details",
+   "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+   "date": "2026-12-16T21:37:40+00:00"
+  },
   {
    "topic": "Digital transformation",
    "source": "CIO",
@@ -21,13 +49,6 @@
    "title": "The architecture of handoffs: Where autonomous workflows actually pay off",
    "link": "https://www.cio.com/article/4262047/the-architecture-of-handoffs-where-autonomous-workflows-actually-pay-off.html",
    "date": "2026-12-16T20:43:34+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "BleepingComputer",
-   "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-   "date": "2026-12-16T20:42:34+00:00"
   },
   {
    "topic": "Digital transformation",
@@ -52,24 +73,10 @@
   },
   {
    "topic": "Cybersecurity",
-   "source": "BleepingComputer",
-   "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-   "date": "2026-12-16T19:04:36+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
    "source": "The Hacker News",
    "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
    "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
    "date": "2026-12-16T18:49:03+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "BleepingComputer",
-   "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-   "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-   "date": "2026-12-16T18:15:05+00:00"
   },
   {
    "topic": "DevOps",
@@ -77,13 +84,6 @@
    "title": "How to use evals to make GitHub Copilot more effective",
    "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
    "date": "2026-12-16T17:31:44+00:00"
-  },
-  {
-   "topic": "Digital transformation",
-   "source": "CIO",
-   "title": "Why AI agents need a new kind of database architecture",
-   "link": "https://www.cio.com/article/4261062/why-ai-agents-need-a-new-kind-of-database-architecture.html",
-   "date": "2026-12-16T16:57:24+00:00"
   },
   {
    "topic": "DevOps",
@@ -214,16 +214,16 @@
   {
    "topic": "Education",
    "source": "Microsoft Education",
-   "title": "AI for schools: What families and schools can expect from Microsoft",
-   "link": "https://blogs.microsoft.com/on-the-issues/2026/12/02/ai-for-schools-what-families-and-schools-can-expect-from-microsoft/",
-   "date": "2026-12-09T16:45:29+00:00"
+   "title": "Empowering active learning and creative thinking this Computer Science Education Week",
+   "link": "https://www.microsoft.com/en-us/education/blog/2026/12/empowering-active-learning-and-creative-thinking-this-computer-science-education-week/",
+   "date": "2026-12-07T16:00:00+00:00"
   },
   {
    "topic": "Education",
    "source": "Microsoft Education",
-   "title": "Empowering active learning and creative thinking this Computer Science Education Week",
-   "link": "https://www.microsoft.com/en-us/education/blog/2026/12/empowering-active-learning-and-creative-thinking-this-computer-science-education-week/",
-   "date": "2026-12-07T16:00:00+00:00"
+   "title": "Expanding the impact of AI in K12 education",
+   "link": "https://www.microsoft.com/en-us/education/blog/2026/12/expanding-the-impact-of-ai-in-k12-education/",
+   "date": "2026-12-02T17:00:00+00:00"
   },
   {
    "topic": "Digital transformation",
