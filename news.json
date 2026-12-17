@@ -1,61 +1,103 @@
 {
- "updated": "2026-12-17T06:01:45+00:00",
+ "updated": "2026-12-17T13:20:16+00:00",
  "items": [
   {
-   "topic": "Cybersecurity",
-   "source": "BleepingComputer",
-   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-   "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-   "date": "2026-12-17T01:34:34+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "BleepingComputer",
-   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-   "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-   "date": "2026-12-16T22:32:21+00:00"
-  },
-  {
    "topic": "Digital transformation",
    "source": "CIO",
-   "title": "AI advantage is architected, not acquired",
-   "link": "https://www.cio.com/article/4262091/ai-advantage-is-architected-not-acquired.html",
-   "date": "2026-12-16T22:08:57+00:00"
+   "title": "Before connecting AI to ERP systems, answer these 5 questions",
+   "link": "https://www.cio.com/article/4261801/before-connecting-ai-to-erp-systems-answer-these-5-questions.html",
+   "date": "2026-12-17T13:02:00+00:00"
   },
   {
    "topic": "Cybersecurity",
    "source": "BleepingComputer",
-   "title": "Hostelworld data breach exposes guest bookings, contact details",
-   "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-   "date": "2026-12-16T21:37:40+00:00"
+   "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+   "date": "2026-12-17T12:21:42+00:00"
   },
   {
    "topic": "Digital transformation",
    "source": "CIO",
-   "title": "Bridging the foundation: Why legacy data is your strongest agentic advantage",
-   "link": "https://www.cio.com/article/4262061/bridging-the-foundation-why-legacy-data-is-your-strongest-agentic-advantage.html",
-   "date": "2026-12-16T20:58:37+00:00"
+   "title": "Your AI strategy has an accountability problem",
+   "link": "https://www.cio.com/article/4261735/your-ai-strategy-has-an-accountability-problem.html",
+   "date": "2026-12-17T12:02:01+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "DevOps.com",
+   "title": "AI Agents in Database Operations: Automating Known Fixes and Escalating New Failures",
+   "link": "https://devops.com/ai-agents-in-database-operations-automating-known-fixes-and-escalating-new-failures",
+   "date": "2026-12-17T11:42:49+00:00"
   },
   {
    "topic": "Cybersecurity",
    "source": "BleepingComputer",
-   "title": "Resy dining reservation service taken offline after security incident",
-   "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-   "date": "2026-12-16T20:46:03+00:00"
+   "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+   "date": "2026-12-17T11:19:46+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "DevOps.com",
+   "title": "Rethinking Infrastructure Security Via Zero-Trust Networking",
+   "link": "https://devops.com/rethinking-infrastructure-security-via-zero-trust-networking",
+   "date": "2026-12-17T11:18:04+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "DevOps.com",
+   "title": "AI Agents Are Getting Production Access. Who Is Watching Them?",
+   "link": "https://devops.com/ai-agents-are-getting-production-access-who-is-watching-them",
+   "date": "2026-12-17T11:05:20+00:00"
   },
   {
    "topic": "Digital transformation",
    "source": "CIO",
-   "title": "The architecture of handoffs: Where autonomous workflows actually pay off",
-   "link": "https://www.cio.com/article/4262047/the-architecture-of-handoffs-where-autonomous-workflows-actually-pay-off.html",
-   "date": "2026-12-16T20:43:34+00:00"
+   "title": "The AI-native CIO: 5 moves that will define your 2027",
+   "link": "https://www.cio.com/article/4261728/the-ai-native-cio-5-moves-that-will-define-your-2027.html",
+   "date": "2026-12-17T11:01:53+00:00"
   },
   {
    "topic": "Digital transformation",
    "source": "CIO",
-   "title": "AI isn’t replacing enterprise software. It’s giving it a new front door.",
-   "link": "https://www.cio.com/article/4262038/ai-isnt-replacing-enterprise-software-its-giving-it-a-new-front-door.html",
-   "date": "2026-12-16T20:29:30+00:00"
+   "title": "Are you rethinking your AI roadmap often enough?",
+   "link": "https://www.cio.com/article/4261487/are-you-rethinking-your-ai-roadmap-often-enough.html",
+   "date": "2026-12-17T10:03:59+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "BleepingComputer",
+   "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+   "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+   "date": "2026-12-17T10:00:00+00:00"
+  },
+  {
+   "topic": "AI",
+   "source": "MIT Technology Review",
+   "title": "These 10 charts show what changed in AI in 2026",
+   "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+   "date": "2026-12-17T09:40:09+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+   "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+   "date": "2026-12-17T08:47:35+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+   "date": "2026-12-17T08:36:28+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+   "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+   "date": "2026-12-17T08:30:11+00:00"
   },
   {
    "topic": "DevOps",
@@ -65,20 +107,6 @@
    "date": "2026-12-16T20:13:50+00:00"
   },
   {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-   "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-   "date": "2026-12-16T19:26:51+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-   "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-   "date": "2026-12-16T18:49:03+00:00"
-  },
-  {
    "topic": "DevOps",
    "source": "GitHub Blog",
    "title": "How to use evals to make GitHub Copilot more effective",
@@ -86,25 +114,11 @@
    "date": "2026-12-16T17:31:44+00:00"
   },
   {
-   "topic": "DevOps",
-   "source": "DevOps.com",
-   "title": "Broadcom Extends Curated Remediation Service to Additional Open Source Platforms",
-   "link": "https://devops.com/broadcom-extends-curated-remediation-service-to-additional-open-source-platforms",
-   "date": "2026-12-16T14:31:03+00:00"
-  },
-  {
    "topic": "AI",
    "source": "MIT Technology Review",
    "title": "Bots have taken over the internet. The data confirms it",
    "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
    "date": "2026-12-16T14:00:00+00:00"
-  },
-  {
-   "topic": "DevOps",
-   "source": "DevOps.com",
-   "title": "We Used to Cover Tech for Geeks. Then It Became Everybody’s Beat",
-   "link": "https://devops.com/we-used-to-cover-tech-for-geeks-then-it-became-everybodys-beat",
-   "date": "2026-12-16T13:45:14+00:00"
   },
   {
    "topic": "AI",
@@ -119,13 +133,6 @@
    "title": "Making data security an advantage in the AI era",
    "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
    "date": "2026-12-16T13:00:00+00:00"
-  },
-  {
-   "topic": "DevOps",
-   "source": "DevOps.com",
-   "title": "Your Login System is the Last Thing You Still Configure by Hand",
-   "link": "https://devops.com/your-login-system-is-the-last-thing-you-still-configure-by-hand",
-   "date": "2026-12-16T12:34:20+00:00"
   },
   {
    "topic": "DevOps",
@@ -161,13 +168,6 @@
    "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
    "date": "2026-12-15T19:15:00+00:00"
-  },
-  {
-   "topic": "AI",
-   "source": "MIT Technology Review",
-   "title": "AI taught robots to think. Now they need to learn to move.",
-   "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-   "date": "2026-12-15T08:24:23+00:00"
   },
   {
    "topic": "Education",
