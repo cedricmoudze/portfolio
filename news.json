@@ -1,12 +1,82 @@
 {
- "updated": "2026-12-18T12:56:13+00:00",
+ "updated": "2026-12-18T22:07:48+00:00",
  "items": [
   {
    "topic": "Cybersecurity",
+   "source": "BleepingComputer",
+   "title": "FreshBooks takes accounting platform offline after security threat",
+   "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+   "date": "2026-12-18T21:11:31+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "BleepingComputer",
+   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+   "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+   "date": "2026-12-18T20:12:09+00:00"
+  },
+  {
+   "topic": "Digital transformation",
+   "source": "CIO",
+   "title": "The ‘data decision gap’: Today’s data decisions determine tomorrow’s business opportunities",
+   "link": "https://www.cio.com/article/4263269/the-data-decision-gap-todays-data-decisions-determine-tomorrows-business-opportunities.html",
+   "date": "2026-12-18T20:02:28+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "BleepingComputer",
+   "title": "Side-channel attack could leak 1Password vault data to any site",
+   "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+   "date": "2026-12-18T19:54:51+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
    "source": "The Hacker News",
-   "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-   "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-   "date": "2026-12-18T12:02:23+00:00"
+   "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+   "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+   "date": "2026-12-18T17:45:31+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+   "date": "2026-12-18T17:44:35+00:00"
+  },
+  {
+   "topic": "Microsoft",
+   "source": "Microsoft Security",
+   "title": "Accelerating the transition to stronger cryptography",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+   "date": "2026-12-18T17:00:00+00:00"
+  },
+  {
+   "topic": "Microsoft",
+   "source": "Microsoft Security",
+   "title": "MDASH helps teams strengthen cryptography in source code",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
+   "date": "2026-12-18T17:00:00+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "GitHub Blog",
+   "title": "Adding custom CodeQL queries to Code Scanning",
+   "link": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+   "date": "2026-12-18T16:00:00+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "DevOps.com",
+   "title": "AI Is Rewriting the Financial Services Modernization Playbook",
+   "link": "https://devops.com/ai-is-rewriting-the-financial-services-modernization-playbook",
+   "date": "2026-12-18T15:16:45+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "BleepingComputer",
+   "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+   "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+   "date": "2026-12-18T15:00:10+00:00"
   },
   {
    "topic": "Digital transformation",
@@ -16,34 +86,6 @@
    "date": "2026-12-18T12:02:04+00:00"
   },
   {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-   "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
-   "date": "2026-12-18T11:37:38+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-   "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-   "date": "2026-12-18T11:25:19+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "BleepingComputer",
-   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-   "date": "2026-12-18T11:24:48+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-   "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-   "date": "2026-12-18T11:13:35+00:00"
-  },
-  {
    "topic": "Digital transformation",
    "source": "CIO",
    "title": "The AI accountability gap: The hidden sustainability cost of missing context",
@@ -51,25 +93,11 @@
    "date": "2026-12-18T11:00:00+00:00"
   },
   {
-   "topic": "Cybersecurity",
-   "source": "BleepingComputer",
-   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-   "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-   "date": "2026-12-18T10:20:40+00:00"
-  },
-  {
    "topic": "Digital transformation",
    "source": "CIO",
    "title": "IT leaders have a new AI cost problem: What a token buys",
    "link": "https://www.cio.com/article/4262195/it-leaders-have-a-new-ai-cost-problem-what-a-token-buys.html",
    "date": "2026-12-18T10:03:54+00:00"
-  },
-  {
-   "topic": "Digital transformation",
-   "source": "CIO",
-   "title": "Rent the AI. Own the Decisions",
-   "link": "https://www.cio.com/article/4262647/rent-the-ai-own-the-decisions.html",
-   "date": "2026-12-18T10:01:56+00:00"
   },
   {
    "topic": "DevOps",
@@ -93,13 +121,6 @@
    "date": "2026-12-18T08:26:57+00:00"
   },
   {
-   "topic": "DevOps",
-   "source": "DevOps.com",
-   "title": "Stop Reinventing the Wheel: Throwaway Demos vs. Software That Lasts",
-   "link": "https://devops.com/stop-reinventing-the-wheel-throwaway-demos-vs-software-that-lasts",
-   "date": "2026-12-18T08:19:44+00:00"
-  },
-  {
    "topic": "Education",
    "source": "EdSurge",
    "title": "The Lesson I Didn’t Know I Was Teaching Future Teachers: The Hidden Curriculum of Instructional Decisions",
@@ -121,11 +142,11 @@
    "date": "2026-12-17T21:07:16+00:00"
   },
   {
-   "topic": "DevOps",
-   "source": "Kubernetes",
-   "title": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta",
-   "link": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/",
-   "date": "2026-12-17T18:30:00+00:00"
+   "topic": "Microsoft",
+   "source": "Azure Blog",
+   "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
+   "link": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
+   "date": "2026-12-17T17:00:00+00:00"
   },
   {
    "topic": "AI",
@@ -189,27 +210,6 @@
    "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
    "date": "2026-12-15T19:15:00+00:00"
-  },
-  {
-   "topic": "Microsoft",
-   "source": "Microsoft Security",
-   "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
-   "date": "2026-12-14T18:45:07+00:00"
-  },
-  {
-   "topic": "Microsoft",
-   "source": "Azure Blog",
-   "title": "The path from AI spend to AI value runs through your infrastructure",
-   "link": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
-   "date": "2026-12-14T17:00:00+00:00"
-  },
-  {
-   "topic": "Microsoft",
-   "source": "Microsoft Security",
-   "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
-   "date": "2026-12-12T03:20:24+00:00"
   },
   {
    "topic": "Education",
