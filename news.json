@@ -1,40 +1,110 @@
 {
- "updated": "2026-12-18T05:32:27+00:00",
+ "updated": "2026-12-18T12:56:13+00:00",
  "items": [
   {
    "topic": "Cybersecurity",
    "source": "The Hacker News",
-   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-   "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-   "date": "2026-12-18T05:21:43+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-   "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-   "date": "2026-12-18T05:21:26+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-   "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-   "date": "2026-12-18T05:18:19+00:00"
-  },
-  {
-   "topic": "DevOps",
-   "source": "DevOps.com",
-   "title": "Your CI/CD Pipeline Is the New Perimeter — And Most Teams Leave It Unlocked",
-   "link": "https://devops.com/your-ci-cd-pipeline-is-the-new-perimeter-and-most-teams-leave-it-unlocked",
-   "date": "2026-12-18T02:26:10+00:00"
+   "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+   "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+   "date": "2026-12-18T12:02:23+00:00"
   },
   {
    "topic": "Digital transformation",
    "source": "CIO",
-   "title": "Scaling AI agents for the enterprise",
-   "link": "https://www.cio.com/article/4262827/scaling-ai-agents-for-the-enterprise.html",
-   "date": "2026-12-17T23:50:51+00:00"
+   "title": "When is an AI incident really resolved?",
+   "link": "https://www.cio.com/article/4262685/when-is-an-ai-incident-really-resolved.html",
+   "date": "2026-12-18T12:02:04+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+   "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+   "date": "2026-12-18T11:37:38+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+   "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+   "date": "2026-12-18T11:25:19+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "BleepingComputer",
+   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+   "date": "2026-12-18T11:24:48+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+   "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+   "date": "2026-12-18T11:13:35+00:00"
+  },
+  {
+   "topic": "Digital transformation",
+   "source": "CIO",
+   "title": "The AI accountability gap: The hidden sustainability cost of missing context",
+   "link": "https://www.cio.com/article/4262668/the-ai-accountability-gap-the-hidden-sustainability-cost-of-missing-context.html",
+   "date": "2026-12-18T11:00:00+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "BleepingComputer",
+   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+   "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+   "date": "2026-12-18T10:20:40+00:00"
+  },
+  {
+   "topic": "Digital transformation",
+   "source": "CIO",
+   "title": "IT leaders have a new AI cost problem: What a token buys",
+   "link": "https://www.cio.com/article/4262195/it-leaders-have-a-new-ai-cost-problem-what-a-token-buys.html",
+   "date": "2026-12-18T10:03:54+00:00"
+  },
+  {
+   "topic": "Digital transformation",
+   "source": "CIO",
+   "title": "Rent the AI. Own the Decisions",
+   "link": "https://www.cio.com/article/4262647/rent-the-ai-own-the-decisions.html",
+   "date": "2026-12-18T10:01:56+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "DevOps.com",
+   "title": "The Hidden Cost of Open Vulnerabilities: What Unfixed Flaws Really Cost Engineering Teams",
+   "link": "https://devops.com/the-hidden-cost-of-open-vulnerabilities-what-unfixed-flaws-really-cost-engineering-teams",
+   "date": "2026-12-18T09:29:07+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "DevOps.com",
+   "title": "Continuous Integration Needs Layered API Testing: What Each Layer Catches and Which Should Block a Merge",
+   "link": "https://devops.com/continuous-integration-needs-layered-api-testing-what-each-layer-catches-and-which-should-block-a-merge",
+   "date": "2026-12-18T08:35:34+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "DevOps.com",
+   "title": "Attestation-Aware Deployment: Bringing Confidential Computing Into Your CI/CD Pipeline",
+   "link": "https://devops.com/attestation-aware-deployment-bringing-confidential-computing-into-your-ci-cd-pipeline",
+   "date": "2026-12-18T08:26:57+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "DevOps.com",
+   "title": "Stop Reinventing the Wheel: Throwaway Demos vs. Software That Lasts",
+   "link": "https://devops.com/stop-reinventing-the-wheel-throwaway-demos-vs-software-that-lasts",
+   "date": "2026-12-18T08:19:44+00:00"
+  },
+  {
+   "topic": "Education",
+   "source": "EdSurge",
+   "title": "The Lesson I Didn’t Know I Was Teaching Future Teachers: The Hidden Curriculum of Instructional Decisions",
+   "link": "https://www.edsurge.com/news/the-lesson-i-didnt-know-i-was-teaching-future-teachers-the-hidden-curriculum-of-instructional-decisions",
+   "date": "2026-12-18T00:00:00+00:00"
   },
   {
    "topic": "DevOps",
@@ -51,81 +121,11 @@
    "date": "2026-12-17T21:07:16+00:00"
   },
   {
-   "topic": "Digital transformation",
-   "source": "CIO",
-   "title": "Governing AI agents comes down to these three questions",
-   "link": "https://www.cio.com/article/4262770/governing-ai-agents-comes-down-to-these-three-questions.html",
-   "date": "2026-12-17T20:35:06+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "BleepingComputer",
-   "title": "Booking.com warns of third-party breach exposing ID verification data",
-   "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-   "date": "2026-12-17T20:19:23+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-   "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-   "date": "2026-12-17T19:48:21+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "BleepingComputer",
-   "title": "Redis suffers security breach exposing customer database backups",
-   "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-   "date": "2026-12-17T19:24:00+00:00"
-  },
-  {
-   "topic": "DevOps",
-   "source": "DevOps.com",
-   "title": "Kargo and Argo CD Take Software Delivery to Fleet Scale in the AI Era",
-   "link": "https://devops.com/kargo-and-argo-cd-take-software-delivery-to-fleet-scale-in-the-ai-era",
-   "date": "2026-12-17T19:02:59+00:00"
-  },
-  {
-   "topic": "DevOps",
-   "source": "DevOps.com",
-   "title": "The AI Software Factory Needs More Than Two Robots in a Desert",
-   "link": "https://devops.com/the-ai-software-factory-needs-more-than-two-robots-in-a-desert",
-   "date": "2026-12-17T19:02:51+00:00"
-  },
-  {
    "topic": "DevOps",
    "source": "Kubernetes",
    "title": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta",
    "link": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/",
    "date": "2026-12-17T18:30:00+00:00"
-  },
-  {
-   "topic": "Microsoft",
-   "source": "Azure Blog",
-   "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
-   "link": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
-   "date": "2026-12-17T17:00:00+00:00"
-  },
-  {
-   "topic": "Digital transformation",
-   "source": "CIO",
-   "title": "Resetting the limits of enterprise IT",
-   "link": "https://www.cio.com/article/4262656/resetting-the-limits-of-enterprise-it.html",
-   "date": "2026-12-17T15:50:26+00:00"
-  },
-  {
-   "topic": "DevOps",
-   "source": "DevOps.com",
-   "title": "Azul Adds Self-Managed Edition of Platform for Assessing Java Security Risks",
-   "link": "https://devops.com/azul-adds-self-managed-edition-of-platform-for-assessing-java-security-risks",
-   "date": "2026-12-17T14:34:28+00:00"
-  },
-  {
-   "topic": "Digital transformation",
-   "source": "CIO",
-   "title": "The chief strategy officer: The person in the middle",
-   "link": "https://www.cio.com/article/4261830/the-chief-strategy-officer-the-person-in-the-middle.html",
-   "date": "2026-12-17T14:02:14+00:00"
   },
   {
    "topic": "AI",
@@ -172,8 +172,8 @@
   {
    "topic": "Education",
    "source": "EdSurge",
-   "title": "New Research Reveals What It Really Takes to Reach Students and Families",
-   "link": "https://www.edsurge.com/news/new-research-reveals-what-it-really-takes-to-reach-students-and-families",
+   "title": "What AI Can’t Measure: Building Belonging in a New Kind of School",
+   "link": "https://www.edsurge.com/news/what-ai-cant-measure-building-belonging-in-a-new-kind-of-school",
    "date": "2026-12-16T00:00:00+00:00"
   },
   {
@@ -181,13 +181,6 @@
    "source": "EdSurge",
    "title": "Google Reverses Course and Will Allow Schools to Separate AI from Search",
    "link": "https://www.edsurge.com/news/google-reverses-course-and-will-allow-schools-to-separate-ai-from-search",
-   "date": "2026-12-16T00:00:00+00:00"
-  },
-  {
-   "topic": "Education",
-   "source": "EdSurge",
-   "title": "What AI Can’t Measure: Building Belonging in a New Kind of School",
-   "link": "https://www.edsurge.com/news/what-ai-cant-measure-building-belonging-in-a-new-kind-of-school",
    "date": "2026-12-16T00:00:00+00:00"
   },
   {
@@ -210,6 +203,13 @@
    "title": "The path from AI spend to AI value runs through your infrastructure",
    "link": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
    "date": "2026-12-14T17:00:00+00:00"
+  },
+  {
+   "topic": "Microsoft",
+   "source": "Microsoft Security",
+   "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+   "date": "2026-12-12T03:20:24+00:00"
   },
   {
    "topic": "Education",
