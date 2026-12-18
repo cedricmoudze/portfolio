@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-17T22:12:57+00:00",
+ "updated": "2026-12-18T05:32:27+00:00",
  "items": [
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+   "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+   "date": "2026-12-18T05:21:43+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+   "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+   "date": "2026-12-18T05:21:26+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+   "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+   "date": "2026-12-18T05:18:19+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "DevOps.com",
+   "title": "Your CI/CD Pipeline Is the New Perimeter — And Most Teams Leave It Unlocked",
+   "link": "https://devops.com/your-ci-cd-pipeline-is-the-new-perimeter-and-most-teams-leave-it-unlocked",
+   "date": "2026-12-18T02:26:10+00:00"
+  },
+  {
+   "topic": "Digital transformation",
+   "source": "CIO",
+   "title": "Scaling AI agents for the enterprise",
+   "link": "https://www.cio.com/article/4262827/scaling-ai-agents-for-the-enterprise.html",
+   "date": "2026-12-17T23:50:51+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "GitHub Blog",
+   "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+   "link": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+   "date": "2026-12-17T23:34:10+00:00"
+  },
   {
    "topic": "Microsoft",
    "source": "Microsoft Security",
@@ -51,18 +93,11 @@
    "date": "2026-12-17T19:02:51+00:00"
   },
   {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-   "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-   "date": "2026-12-17T18:55:47+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "BleepingComputer",
-   "title": "Germany sends Android device alerts to Keenadu malware victims",
-   "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-   "date": "2026-12-17T17:32:37+00:00"
+   "topic": "DevOps",
+   "source": "Kubernetes",
+   "title": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta",
+   "link": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/",
+   "date": "2026-12-17T18:30:00+00:00"
   },
   {
    "topic": "Microsoft",
@@ -70,13 +105,6 @@
    "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
    "link": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
    "date": "2026-12-17T17:00:00+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "BleepingComputer",
-   "title": "PHP fixes two critical RCE flaws in Apache mod_php",
-   "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-   "date": "2026-12-17T16:38:25+00:00"
   },
   {
    "topic": "Digital transformation",
@@ -93,25 +121,11 @@
    "date": "2026-12-17T14:34:28+00:00"
   },
   {
-   "topic": "DevOps",
-   "source": "DevOps.com",
-   "title": "Red Hat and IBM Remediate More Than 1,000 Java Vulnerabilities Through Lightwell",
-   "link": "https://devops.com/red-hat-and-ibm-remediate-more-than-1000-java-vulnerabilities-through-lightwell",
-   "date": "2026-12-17T14:29:46+00:00"
-  },
-  {
    "topic": "Digital transformation",
    "source": "CIO",
    "title": "The chief strategy officer: The person in the middle",
    "link": "https://www.cio.com/article/4261830/the-chief-strategy-officer-the-person-in-the-middle.html",
    "date": "2026-12-17T14:02:14+00:00"
-  },
-  {
-   "topic": "Digital transformation",
-   "source": "CIO",
-   "title": "Before connecting AI to ERP systems, answer these 5 questions",
-   "link": "https://www.cio.com/article/4261801/before-connecting-ai-to-erp-systems-answer-these-5-questions.html",
-   "date": "2026-12-17T13:02:00+00:00"
   },
   {
    "topic": "AI",
@@ -135,13 +149,6 @@
    "date": "2026-12-16T21:00:00+00:00"
   },
   {
-   "topic": "DevOps",
-   "source": "GitHub Blog",
-   "title": "How to use evals to make GitHub Copilot more effective",
-   "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
-   "date": "2026-12-16T17:31:44+00:00"
-  },
-  {
    "topic": "AI",
    "source": "MIT Technology Review",
    "title": "Bots have taken over the internet. The data confirms it",
@@ -161,13 +168,6 @@
    "title": "Making data security an advantage in the AI era",
    "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
    "date": "2026-12-16T13:00:00+00:00"
-  },
-  {
-   "topic": "DevOps",
-   "source": "Kubernetes",
-   "title": "Kubernetes v1.38: The Lotus of the Heart",
-   "link": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
-   "date": "2026-12-16T00:00:00+00:00"
   },
   {
    "topic": "Education",
