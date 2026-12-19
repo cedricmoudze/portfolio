@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-18T22:07:48+00:00",
+ "updated": "2026-12-19T05:23:55+00:00",
  "items": [
+  {
+   "topic": "Cybersecurity",
+   "source": "BleepingComputer",
+   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+   "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+   "date": "2026-12-18T22:41:27+00:00"
+  },
   {
    "topic": "Cybersecurity",
    "source": "BleepingComputer",
@@ -30,6 +37,13 @@
    "date": "2026-12-18T19:54:51+00:00"
   },
   {
+   "topic": "DevOps",
+   "source": "Kubernetes",
+   "title": "Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files",
+   "link": "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/",
+   "date": "2026-12-18T18:30:00+00:00"
+  },
+  {
    "topic": "Cybersecurity",
    "source": "The Hacker News",
    "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
@@ -42,6 +56,13 @@
    "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
    "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
    "date": "2026-12-18T17:44:35+00:00"
+  },
+  {
+   "topic": "Microsoft",
+   "source": "Azure Blog",
+   "title": "Strengthening security through modernization",
+   "link": "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/",
+   "date": "2026-12-18T17:00:25+00:00"
   },
   {
    "topic": "Microsoft",
@@ -70,13 +91,6 @@
    "title": "AI Is Rewriting the Financial Services Modernization Playbook",
    "link": "https://devops.com/ai-is-rewriting-the-financial-services-modernization-playbook",
    "date": "2026-12-18T15:16:45+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "BleepingComputer",
-   "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-   "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-   "date": "2026-12-18T15:00:10+00:00"
   },
   {
    "topic": "Digital transformation",
@@ -126,13 +140,6 @@
    "title": "The Lesson I Didn’t Know I Was Teaching Future Teachers: The Hidden Curriculum of Instructional Decisions",
    "link": "https://www.edsurge.com/news/the-lesson-i-didnt-know-i-was-teaching-future-teachers-the-hidden-curriculum-of-instructional-decisions",
    "date": "2026-12-18T00:00:00+00:00"
-  },
-  {
-   "topic": "DevOps",
-   "source": "GitHub Blog",
-   "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-   "link": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
-   "date": "2026-12-17T23:34:10+00:00"
   },
   {
    "topic": "Microsoft",
@@ -203,13 +210,6 @@
    "title": "Google Reverses Course and Will Allow Schools to Separate AI from Search",
    "link": "https://www.edsurge.com/news/google-reverses-course-and-will-allow-schools-to-separate-ai-from-search",
    "date": "2026-12-16T00:00:00+00:00"
-  },
-  {
-   "topic": "Microsoft",
-   "source": "Microsoft Security",
-   "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
-   "date": "2026-12-15T19:15:00+00:00"
   },
   {
    "topic": "Education",
