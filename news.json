@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-20T12:31:17+00:00",
+ "updated": "2026-12-20T21:44:12+00:00",
  "items": [
+  {
+   "topic": "Cybersecurity",
+   "source": "BleepingComputer",
+   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+   "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+   "date": "2026-12-20T15:26:44+00:00"
+  },
   {
    "topic": "Cybersecurity",
    "source": "BleepingComputer",
@@ -35,13 +42,6 @@
    "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
    "date": "2026-12-19T06:49:06+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "BleepingComputer",
-   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-   "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-   "date": "2026-12-18T22:41:27+00:00"
   },
   {
    "topic": "Digital transformation",
