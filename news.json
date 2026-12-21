@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-20T21:44:12+00:00",
+ "updated": "2026-12-21T05:50:09+00:00",
  "items": [
+  {
+   "topic": "Digital transformation",
+   "source": "CIO",
+   "title": "Why enterprise AI can’t scale without connecting the front and back office",
+   "link": "https://www.cio.com/article/4263594/why-enterprise-ai-cant-scale-without-connecting-the-front-and-back-office.html",
+   "date": "2026-12-21T05:05:41+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "BleepingComputer",
+   "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+   "date": "2026-12-21T03:53:54+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "DevOps.com",
+   "title": "Grok Build Adds Windows and macOS VMs for Cloud Coding Agents",
+   "link": "https://devops.com/grok-build-adds-windows-and-macos-vms-for-cloud-coding-agents",
+   "date": "2026-12-20T23:47:41+00:00"
+  },
+  {
+   "topic": "Digital transformation",
+   "source": "CIO",
+   "title": "How CIOs can rescue ‘stranded’ agentic ROI",
+   "link": "https://www.cio.com/article/4263530/how-cios-can-rescue-stranded-agentic-roi.html",
+   "date": "2026-12-20T21:52:20+00:00"
+  },
   {
    "topic": "Cybersecurity",
    "source": "BleepingComputer",
@@ -35,13 +63,6 @@
    "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
    "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
    "date": "2026-12-19T06:57:04+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-   "date": "2026-12-19T06:49:06+00:00"
   },
   {
    "topic": "Digital transformation",
@@ -100,20 +121,6 @@
    "date": "2026-12-18T12:02:04+00:00"
   },
   {
-   "topic": "Digital transformation",
-   "source": "CIO",
-   "title": "The AI accountability gap: The hidden sustainability cost of missing context",
-   "link": "https://www.cio.com/article/4262668/the-ai-accountability-gap-the-hidden-sustainability-cost-of-missing-context.html",
-   "date": "2026-12-18T11:00:00+00:00"
-  },
-  {
-   "topic": "Digital transformation",
-   "source": "CIO",
-   "title": "IT leaders have a new AI cost problem: What a token buys",
-   "link": "https://www.cio.com/article/4262195/it-leaders-have-a-new-ai-cost-problem-what-a-token-buys.html",
-   "date": "2026-12-18T10:03:54+00:00"
-  },
-  {
    "topic": "DevOps",
    "source": "DevOps.com",
    "title": "The Hidden Cost of Open Vulnerabilities: What Unfixed Flaws Really Cost Engineering Teams",
@@ -126,13 +133,6 @@
    "title": "Continuous Integration Needs Layered API Testing: What Each Layer Catches and Which Should Block a Merge",
    "link": "https://devops.com/continuous-integration-needs-layered-api-testing-what-each-layer-catches-and-which-should-block-a-merge",
    "date": "2026-12-18T08:35:34+00:00"
-  },
-  {
-   "topic": "DevOps",
-   "source": "DevOps.com",
-   "title": "Attestation-Aware Deployment: Bringing Confidential Computing Into Your CI/CD Pipeline",
-   "link": "https://devops.com/attestation-aware-deployment-bringing-confidential-computing-into-your-ci-cd-pipeline",
-   "date": "2026-12-18T08:26:57+00:00"
   },
   {
    "topic": "Education",
