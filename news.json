@@ -1,6 +1,97 @@
 {
- "updated": "2026-12-21T05:50:09+00:00",
+ "updated": "2026-12-21T15:40:12+00:00",
  "items": [
+  {
+   "topic": "Cybersecurity",
+   "source": "BleepingComputer",
+   "title": "Coinbase data breach exposes customer KYC verification information",
+   "link": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+   "date": "2026-12-21T15:26:55+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+   "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+   "date": "2026-12-21T15:10:41+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "BleepingComputer",
+   "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+   "link": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+   "date": "2026-12-21T15:01:11+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "DevOps.com",
+   "title": "Ten Great DevOps Job Opportunities",
+   "link": "https://devops.com/ten-great-devops-job-opportunities-37",
+   "date": "2026-12-21T14:35:13+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "BleepingComputer",
+   "title": "Nestlé data breach exposed information of 1 million accounts",
+   "link": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+   "date": "2026-12-21T12:56:24+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+   "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+   "date": "2026-12-21T12:29:54+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+   "link": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+   "date": "2026-12-21T12:21:36+00:00"
+  },
+  {
+   "topic": "Digital transformation",
+   "source": "CIO",
+   "title": "10 reasons IT teams fail to exceed expectations",
+   "link": "https://www.cio.com/article/4262203/10-reasons-it-teams-fail-to-exceed-expectations.html",
+   "date": "2026-12-21T10:04:11+00:00"
+  },
+  {
+   "topic": "Digital transformation",
+   "source": "CIO",
+   "title": "8 famous AI disasters",
+   "link": "https://www.cio.com/article/190888/5-famous-analytics-and-ai-disasters.html",
+   "date": "2026-12-21T10:00:00+00:00"
+  },
+  {
+   "topic": "Digital transformation",
+   "source": "CIO",
+   "title": "The economic dark matter of the AI-powered enterprise",
+   "link": "https://www.cio.com/article/4263165/the-economic-dark-matter-of-the-ai-powered-enterprise.html",
+   "date": "2026-12-21T09:00:00+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "DevOps.com",
+   "title": "NVIDIA’s Nemotron Cascade 3 Puts Agentic Coding in a 3B-Active Open Model",
+   "link": "https://devops.com/nvidias-nemotron-cascade-3-puts-agentic-coding-in-a-3b-active-open-model",
+   "date": "2026-12-21T06:21:19+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "DevOps.com",
+   "title": "Anthropic Releases Rattle, a Rust-Like Language That Proves Code Correct Down to the Machine",
+   "link": "https://devops.com/anthropic-releases-rattle-a-rust-like-language-that-proves-code-correct-down-to-the-machine",
+   "date": "2026-12-21T06:13:38+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "DevOps.com",
+   "title": "Gemini Helium Elevates Developer Coding Tasks & Cuts Reversals",
+   "link": "https://devops.com/gemini-helium-elevates-developer-coding-tasks-cuts-reversals",
+   "date": "2026-12-21T06:04:00+00:00"
+  },
   {
    "topic": "Digital transformation",
    "source": "CIO",
@@ -9,67 +100,11 @@
    "date": "2026-12-21T05:05:41+00:00"
   },
   {
-   "topic": "Cybersecurity",
-   "source": "BleepingComputer",
-   "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
-   "date": "2026-12-21T03:53:54+00:00"
-  },
-  {
-   "topic": "DevOps",
-   "source": "DevOps.com",
-   "title": "Grok Build Adds Windows and macOS VMs for Cloud Coding Agents",
-   "link": "https://devops.com/grok-build-adds-windows-and-macos-vms-for-cloud-coding-agents",
-   "date": "2026-12-20T23:47:41+00:00"
-  },
-  {
-   "topic": "Digital transformation",
-   "source": "CIO",
-   "title": "How CIOs can rescue ‘stranded’ agentic ROI",
-   "link": "https://www.cio.com/article/4263530/how-cios-can-rescue-stranded-agentic-roi.html",
-   "date": "2026-12-20T21:52:20+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "BleepingComputer",
-   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-   "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-   "date": "2026-12-20T15:26:44+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "BleepingComputer",
-   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-   "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-   "date": "2026-12-19T15:26:32+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "BleepingComputer",
-   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-   "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-   "date": "2026-12-19T15:17:34+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-   "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
-   "date": "2026-12-19T07:23:54+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
-   "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-   "date": "2026-12-19T06:57:04+00:00"
-  },
-  {
-   "topic": "Digital transformation",
-   "source": "CIO",
-   "title": "The ‘data decision gap’: Today’s data decisions determine tomorrow’s business opportunities",
-   "link": "https://www.cio.com/article/4263269/the-data-decision-gap-todays-data-decisions-determine-tomorrows-business-opportunities.html",
-   "date": "2026-12-18T20:02:28+00:00"
+   "topic": "Education",
+   "source": "EdSurge",
+   "title": "I Never Sent Students to the Office. Now, I Am the Office.",
+   "link": "https://www.edsurge.com/news/i-never-sent-students-to-the-office-now-i-am-the-office",
+   "date": "2026-12-21T00:00:00+00:00"
   },
   {
    "topic": "DevOps",
@@ -105,34 +140,6 @@
    "title": "Adding custom CodeQL queries to Code Scanning",
    "link": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
    "date": "2026-12-18T16:00:00+00:00"
-  },
-  {
-   "topic": "DevOps",
-   "source": "DevOps.com",
-   "title": "AI Is Rewriting the Financial Services Modernization Playbook",
-   "link": "https://devops.com/ai-is-rewriting-the-financial-services-modernization-playbook",
-   "date": "2026-12-18T15:16:45+00:00"
-  },
-  {
-   "topic": "Digital transformation",
-   "source": "CIO",
-   "title": "When is an AI incident really resolved?",
-   "link": "https://www.cio.com/article/4262685/when-is-an-ai-incident-really-resolved.html",
-   "date": "2026-12-18T12:02:04+00:00"
-  },
-  {
-   "topic": "DevOps",
-   "source": "DevOps.com",
-   "title": "The Hidden Cost of Open Vulnerabilities: What Unfixed Flaws Really Cost Engineering Teams",
-   "link": "https://devops.com/the-hidden-cost-of-open-vulnerabilities-what-unfixed-flaws-really-cost-engineering-teams",
-   "date": "2026-12-18T09:29:07+00:00"
-  },
-  {
-   "topic": "DevOps",
-   "source": "DevOps.com",
-   "title": "Continuous Integration Needs Layered API Testing: What Each Layer Catches and Which Should Block a Merge",
-   "link": "https://devops.com/continuous-integration-needs-layered-api-testing-what-each-layer-catches-and-which-should-block-a-merge",
-   "date": "2026-12-18T08:35:34+00:00"
   },
   {
    "topic": "Education",
@@ -202,13 +209,6 @@
    "source": "EdSurge",
    "title": "What AI Can’t Measure: Building Belonging in a New Kind of School",
    "link": "https://www.edsurge.com/news/what-ai-cant-measure-building-belonging-in-a-new-kind-of-school",
-   "date": "2026-12-16T00:00:00+00:00"
-  },
-  {
-   "topic": "Education",
-   "source": "EdSurge",
-   "title": "Google Reverses Course and Will Allow Schools to Separate AI from Search",
-   "link": "https://www.edsurge.com/news/google-reverses-course-and-will-allow-schools-to-separate-ai-from-search",
    "date": "2026-12-16T00:00:00+00:00"
   },
   {
