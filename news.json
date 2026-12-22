@@ -1,26 +1,96 @@
 {
- "updated": "2026-12-21T15:40:12+00:00",
+ "updated": "2026-12-22T00:45:17+00:00",
  "items": [
   {
    "topic": "Cybersecurity",
    "source": "BleepingComputer",
-   "title": "Coinbase data breach exposes customer KYC verification information",
-   "link": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
-   "date": "2026-12-21T15:26:55+00:00"
+   "title": "Yazio data breach exposes personal data of 26.5 million users",
+   "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+   "date": "2026-12-21T23:00:16+00:00"
   },
   {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-   "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-   "date": "2026-12-21T15:10:41+00:00"
+   "topic": "DevOps",
+   "source": "DevOps.com",
+   "title": "The Hero Engineer Problem: Spotting Lead Burnout Before the Exit",
+   "link": "https://devops.com/the-hero-engineer-problem-spotting-lead-burnout-before-the-exit",
+   "date": "2026-12-21T22:20:26+00:00"
   },
   {
    "topic": "Cybersecurity",
    "source": "BleepingComputer",
-   "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
-   "link": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
-   "date": "2026-12-21T15:01:11+00:00"
+   "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+   "link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+   "date": "2026-12-21T21:02:55+00:00"
+  },
+  {
+   "topic": "Digital transformation",
+   "source": "CIO",
+   "title": "Third-party access is a first-line cybersecurity priority",
+   "link": "https://www.cio.com/article/4264098/third-party-access-is-a-first-line-cybersecurity-priority.html",
+   "date": "2026-12-21T19:57:08+00:00"
+  },
+  {
+   "topic": "AI",
+   "source": "MIT Technology Review",
+   "title": "Why biologists sense an AI reckoning ahead",
+   "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+   "date": "2026-12-21T19:26:41+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "BleepingComputer",
+   "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+   "date": "2026-12-21T19:02:59+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+   "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+   "date": "2026-12-21T18:53:31+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+   "link": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+   "date": "2026-12-21T18:33:29+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "Kubernetes",
+   "title": "Kubernetes v1.38: kubectl user preferences (kuberc) are now stable",
+   "link": "https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/",
+   "date": "2026-12-21T18:30:00+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+   "link": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+   "date": "2026-12-21T18:09:44+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "GitHub Blog",
+   "title": "Highlights from Git 2.98",
+   "link": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+   "date": "2026-12-21T17:30:16+00:00"
+  },
+  {
+   "topic": "Microsoft",
+   "source": "Microsoft Security",
+   "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
+   "date": "2026-12-21T16:48:41+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "GitHub Blog",
+   "title": "These are the Copilot skills GitHub employees use every day",
+   "link": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+   "date": "2026-12-21T16:00:00+00:00"
   },
   {
    "topic": "DevOps",
@@ -28,27 +98,6 @@
    "title": "Ten Great DevOps Job Opportunities",
    "link": "https://devops.com/ten-great-devops-job-opportunities-37",
    "date": "2026-12-21T14:35:13+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "BleepingComputer",
-   "title": "Nestlé data breach exposed information of 1 million accounts",
-   "link": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
-   "date": "2026-12-21T12:56:24+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
-   "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-   "date": "2026-12-21T12:29:54+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
-   "link": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-   "date": "2026-12-21T12:21:36+00:00"
   },
   {
    "topic": "Digital transformation",
@@ -79,39 +128,11 @@
    "date": "2026-12-21T06:21:19+00:00"
   },
   {
-   "topic": "DevOps",
-   "source": "DevOps.com",
-   "title": "Anthropic Releases Rattle, a Rust-Like Language That Proves Code Correct Down to the Machine",
-   "link": "https://devops.com/anthropic-releases-rattle-a-rust-like-language-that-proves-code-correct-down-to-the-machine",
-   "date": "2026-12-21T06:13:38+00:00"
-  },
-  {
-   "topic": "DevOps",
-   "source": "DevOps.com",
-   "title": "Gemini Helium Elevates Developer Coding Tasks & Cuts Reversals",
-   "link": "https://devops.com/gemini-helium-elevates-developer-coding-tasks-cuts-reversals",
-   "date": "2026-12-21T06:04:00+00:00"
-  },
-  {
-   "topic": "Digital transformation",
-   "source": "CIO",
-   "title": "Why enterprise AI can’t scale without connecting the front and back office",
-   "link": "https://www.cio.com/article/4263594/why-enterprise-ai-cant-scale-without-connecting-the-front-and-back-office.html",
-   "date": "2026-12-21T05:05:41+00:00"
-  },
-  {
    "topic": "Education",
    "source": "EdSurge",
    "title": "I Never Sent Students to the Office. Now, I Am the Office.",
    "link": "https://www.edsurge.com/news/i-never-sent-students-to-the-office-now-i-am-the-office",
    "date": "2026-12-21T00:00:00+00:00"
-  },
-  {
-   "topic": "DevOps",
-   "source": "Kubernetes",
-   "title": "Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files",
-   "link": "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/",
-   "date": "2026-12-18T18:30:00+00:00"
   },
   {
    "topic": "Microsoft",
@@ -133,13 +154,6 @@
    "title": "MDASH helps teams strengthen cryptography in source code",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
    "date": "2026-12-18T17:00:00+00:00"
-  },
-  {
-   "topic": "DevOps",
-   "source": "GitHub Blog",
-   "title": "Adding custom CodeQL queries to Code Scanning",
-   "link": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
-   "date": "2026-12-18T16:00:00+00:00"
   },
   {
    "topic": "Education",
@@ -177,13 +191,6 @@
    "date": "2026-12-17T00:00:00+00:00"
   },
   {
-   "topic": "Microsoft",
-   "source": "Azure Blog",
-   "title": "Sovereignty you can verify: How Microsoft and Intel® build trust into every layer",
-   "link": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/",
-   "date": "2026-12-16T21:00:00+00:00"
-  },
-  {
    "topic": "AI",
    "source": "MIT Technology Review",
    "title": "Bots have taken over the internet. The data confirms it",
@@ -196,13 +203,6 @@
    "title": "Modernizing enterprise infrastructure for AI",
    "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
    "date": "2026-12-16T13:30:00+00:00"
-  },
-  {
-   "topic": "AI",
-   "source": "MIT Technology Review",
-   "title": "Making data security an advantage in the AI era",
-   "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-   "date": "2026-12-16T13:00:00+00:00"
   },
   {
    "topic": "Education",
