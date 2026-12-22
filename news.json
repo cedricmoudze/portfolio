@@ -1,12 +1,96 @@
 {
- "updated": "2026-12-22T00:45:17+00:00",
+ "updated": "2026-12-22T14:15:48+00:00",
  "items": [
   {
    "topic": "Cybersecurity",
    "source": "BleepingComputer",
-   "title": "Yazio data breach exposes personal data of 26.5 million users",
-   "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
-   "date": "2026-12-21T23:00:16+00:00"
+   "title": "Archetyp dark web marketplace admin gets nine years in prison",
+   "link": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+   "date": "2026-12-22T12:17:34+00:00"
+  },
+  {
+   "topic": "Digital transformation",
+   "source": "CIO",
+   "title": "The AI bill comes due in 2027, and changes everything",
+   "link": "https://www.cio.com/article/4264045/the-ai-bill-comes-due-in-2027-and-changes-everything.html",
+   "date": "2026-12-22T12:02:11+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+   "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+   "date": "2026-12-22T12:01:04+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+   "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+   "date": "2026-12-22T12:00:00+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "BleepingComputer",
+   "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+   "date": "2026-12-22T11:11:31+00:00"
+  },
+  {
+   "topic": "Digital transformation",
+   "source": "CIO",
+   "title": "The AI Change Radar for governing your portfolio and scaling value",
+   "link": "https://www.cio.com/article/4264031/the-ai-change-radar-for-governing-your-portfolio-and-scaling-value.html",
+   "date": "2026-12-22T11:01:56+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "BleepingComputer",
+   "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+   "date": "2026-12-22T10:05:05+00:00"
+  },
+  {
+   "topic": "Digital transformation",
+   "source": "CIO",
+   "title": "The AI rush is over",
+   "link": "https://www.cio.com/article/4263240/the-ai-rush-is-over.html",
+   "date": "2026-12-22T10:03:57+00:00"
+  },
+  {
+   "topic": "Digital transformation",
+   "source": "CIO",
+   "title": "Why AI has elevated business process management to the C-suite",
+   "link": "https://www.cio.com/article/4264021/why-ai-has-elevated-business-process-management-to-the-c-suite.html",
+   "date": "2026-12-22T10:01:53+00:00"
+  },
+  {
+   "topic": "AI",
+   "source": "MIT Technology Review",
+   "title": "AI in science: 5 existential questions, answered",
+   "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+   "date": "2026-12-22T10:00:00+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "BleepingComputer",
+   "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
+   "link": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+   "date": "2026-12-22T09:01:11+00:00"
+  },
+  {
+   "topic": "Microsoft",
+   "source": "Microsoft Security",
+   "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
+   "date": "2026-12-22T02:00:00+00:00"
+  },
+  {
+   "topic": "Education",
+   "source": "EdSurge",
+   "title": "What’s Ahead for Education and Edtech in 2027",
+   "link": "https://www.edsurge.com/news/whats-ahead-for-education-and-edtech-in-2027",
+   "date": "2026-12-22T00:00:00+00:00"
   },
   {
    "topic": "DevOps",
@@ -16,20 +100,6 @@
    "date": "2026-12-21T22:20:26+00:00"
   },
   {
-   "topic": "Cybersecurity",
-   "source": "BleepingComputer",
-   "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
-   "link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
-   "date": "2026-12-21T21:02:55+00:00"
-  },
-  {
-   "topic": "Digital transformation",
-   "source": "CIO",
-   "title": "Third-party access is a first-line cybersecurity priority",
-   "link": "https://www.cio.com/article/4264098/third-party-access-is-a-first-line-cybersecurity-priority.html",
-   "date": "2026-12-21T19:57:08+00:00"
-  },
-  {
    "topic": "AI",
    "source": "MIT Technology Review",
    "title": "Why biologists sense an AI reckoning ahead",
@@ -37,39 +107,11 @@
    "date": "2026-12-21T19:26:41+00:00"
   },
   {
-   "topic": "Cybersecurity",
-   "source": "BleepingComputer",
-   "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
-   "date": "2026-12-21T19:02:59+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-   "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-   "date": "2026-12-21T18:53:31+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
-   "link": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
-   "date": "2026-12-21T18:33:29+00:00"
-  },
-  {
    "topic": "DevOps",
    "source": "Kubernetes",
    "title": "Kubernetes v1.38: kubectl user preferences (kuberc) are now stable",
    "link": "https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/",
    "date": "2026-12-21T18:30:00+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
-   "link": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
-   "date": "2026-12-21T18:09:44+00:00"
   },
   {
    "topic": "DevOps",
@@ -98,27 +140,6 @@
    "title": "Ten Great DevOps Job Opportunities",
    "link": "https://devops.com/ten-great-devops-job-opportunities-37",
    "date": "2026-12-21T14:35:13+00:00"
-  },
-  {
-   "topic": "Digital transformation",
-   "source": "CIO",
-   "title": "10 reasons IT teams fail to exceed expectations",
-   "link": "https://www.cio.com/article/4262203/10-reasons-it-teams-fail-to-exceed-expectations.html",
-   "date": "2026-12-21T10:04:11+00:00"
-  },
-  {
-   "topic": "Digital transformation",
-   "source": "CIO",
-   "title": "8 famous AI disasters",
-   "link": "https://www.cio.com/article/190888/5-famous-analytics-and-ai-disasters.html",
-   "date": "2026-12-21T10:00:00+00:00"
-  },
-  {
-   "topic": "Digital transformation",
-   "source": "CIO",
-   "title": "The economic dark matter of the AI-powered enterprise",
-   "link": "https://www.cio.com/article/4263165/the-economic-dark-matter-of-the-ai-powered-enterprise.html",
-   "date": "2026-12-21T09:00:00+00:00"
   },
   {
    "topic": "DevOps",
@@ -164,13 +185,6 @@
   },
   {
    "topic": "Microsoft",
-   "source": "Microsoft Security",
-   "title": "How Project Hyenas found a missing reference in ksmbd",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
-   "date": "2026-12-17T21:07:16+00:00"
-  },
-  {
-   "topic": "Microsoft",
    "source": "Azure Blog",
    "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
    "link": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
@@ -196,20 +210,6 @@
    "title": "Bots have taken over the internet. The data confirms it",
    "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
    "date": "2026-12-16T14:00:00+00:00"
-  },
-  {
-   "topic": "AI",
-   "source": "MIT Technology Review",
-   "title": "Modernizing enterprise infrastructure for AI",
-   "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-   "date": "2026-12-16T13:30:00+00:00"
-  },
-  {
-   "topic": "Education",
-   "source": "EdSurge",
-   "title": "What AI Can’t Measure: Building Belonging in a New Kind of School",
-   "link": "https://www.edsurge.com/news/what-ai-cant-measure-building-belonging-in-a-new-kind-of-school",
-   "date": "2026-12-16T00:00:00+00:00"
   },
   {
    "topic": "Education",
