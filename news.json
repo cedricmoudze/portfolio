@@ -1,12 +1,75 @@
 {
- "updated": "2026-12-23T13:58:31+00:00",
+ "updated": "2026-12-23T23:09:31+00:00",
  "items": [
   {
    "topic": "Cybersecurity",
    "source": "BleepingComputer",
-   "title": "Game marketplace itch.io discloses data breach affecting early users",
-   "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-   "date": "2026-12-23T13:54:39+00:00"
+   "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+   "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+   "date": "2026-12-23T20:56:29+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "BleepingComputer",
+   "title": "Australian agencies pause online services over holidays to thwart hackers",
+   "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+   "date": "2026-12-23T20:19:22+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+   "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+   "date": "2026-12-23T19:36:16+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "BleepingComputer",
+   "title": "W3C resets all account passwords after hackers breach its systems",
+   "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+   "date": "2026-12-23T18:33:14+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "DevOps.com",
+   "title": "Best of 2026: OpenAI Expands Into Developer Hardware With Codex Micro Keyboard",
+   "link": "https://devops.com/best-of-2026-openai-expands-into-developer-hardware-with-codex-micro-keyboard",
+   "date": "2026-12-23T18:00:00+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "BleepingComputer",
+   "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+   "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+   "date": "2026-12-23T17:40:49+00:00"
+  },
+  {
+   "topic": "AI",
+   "source": "MIT Technology Review",
+   "title": "See the data behind our investigation of deaths at the border",
+   "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+   "date": "2026-12-23T17:00:00+00:00"
+  },
+  {
+   "topic": "AI",
+   "source": "MIT Technology Review",
+   "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+   "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+   "date": "2026-12-23T17:00:00+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+   "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+   "date": "2026-12-23T16:50:51+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "DevOps.com",
+   "title": "Best of 2026: When AI Goes Really, Really Wrong: How PocketOS Lost All Its Data",
+   "link": "https://devops.com/best-of-2026-when-ai-goes-really-really-wrong-how-pocketos-lost-all-its-data",
+   "date": "2026-12-23T14:00:00+00:00"
   },
   {
    "topic": "DevOps",
@@ -14,41 +77,6 @@
    "title": "Everything Changed in 2026. The Mission of DevOps Didn’t",
    "link": "https://devops.com/everything-changed-in-2026-the-mission-of-devops-didnt",
    "date": "2026-12-23T13:00:00+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
-   "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-   "date": "2026-12-23T12:56:04+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-   "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-   "date": "2026-12-23T12:16:48+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
-   "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-   "date": "2026-12-23T12:09:21+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "Why Helpdesk Verification Has to Work Both Ways",
-   "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
-   "date": "2026-12-23T11:43:04+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "BleepingComputer",
-   "title": "Financial services giant Voya discloses data breach affecting advisors",
-   "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-   "date": "2026-12-23T10:40:05+00:00"
   },
   {
    "topic": "Digital transformation",
@@ -88,8 +116,8 @@
   {
    "topic": "Education",
    "source": "EdSurge",
-   "title": "‘It Has Reminded Us of What Matters Most’: Education’s Bright Spots in 2026",
-   "link": "https://www.edsurge.com/news/it-has-reminded-us-of-what-matters-most-educations-bright-spots-in-2026",
+   "title": "Start Before You Feel Ready, and Other Advice from ‘This Week with EdSurge’ in 2026",
+   "link": "https://www.edsurge.com/news/start-before-you-feel-ready-and-other-advice-from-this-week-with-edsurge-in-2026",
    "date": "2026-12-23T00:00:00+00:00"
   },
   {
@@ -97,6 +125,13 @@
    "source": "EdSurge",
    "title": "Why an AI-Infused Curriculum Won’t Help Most Students",
    "link": "https://www.edsurge.com/news/why-an-ai-infused-curriculum-wont-help-most-students",
+   "date": "2026-12-23T00:00:00+00:00"
+  },
+  {
+   "topic": "Education",
+   "source": "EdSurge",
+   "title": "‘It Has Reminded Us of What Matters Most’: Education’s Bright Spots in 2026",
+   "link": "https://www.edsurge.com/news/it-has-reminded-us-of-what-matters-most-educations-bright-spots-in-2026",
    "date": "2026-12-23T00:00:00+00:00"
   },
   {
@@ -149,25 +184,11 @@
    "date": "2026-12-22T00:00:00+00:00"
   },
   {
-   "topic": "DevOps",
-   "source": "DevOps.com",
-   "title": "The Hero Engineer Problem: Spotting Lead Burnout Before the Exit",
-   "link": "https://devops.com/the-hero-engineer-problem-spotting-lead-burnout-before-the-exit",
-   "date": "2026-12-21T22:20:26+00:00"
-  },
-  {
    "topic": "AI",
    "source": "MIT Technology Review",
    "title": "Why biologists sense an AI reckoning ahead",
    "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
    "date": "2026-12-21T19:26:41+00:00"
-  },
-  {
-   "topic": "DevOps",
-   "source": "Kubernetes",
-   "title": "Kubernetes v1.38: kubectl user preferences (kuberc) are now stable",
-   "link": "https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/",
-   "date": "2026-12-21T18:30:00+00:00"
   },
   {
    "topic": "Microsoft",
@@ -184,32 +205,11 @@
    "date": "2026-12-21T14:00:00+00:00"
   },
   {
-   "topic": "Education",
-   "source": "EdSurge",
-   "title": "I Never Sent Students to the Office. Now, I Am the Office.",
-   "link": "https://www.edsurge.com/news/i-never-sent-students-to-the-office-now-i-am-the-office",
-   "date": "2026-12-21T00:00:00+00:00"
-  },
-  {
    "topic": "Microsoft",
    "source": "Azure Blog",
    "title": "Strengthening security through modernization",
    "link": "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/",
    "date": "2026-12-18T17:00:25+00:00"
-  },
-  {
-   "topic": "AI",
-   "source": "MIT Technology Review",
-   "title": "These 10 charts show what changed in AI in 2026",
-   "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-   "date": "2026-12-17T09:40:09+00:00"
-  },
-  {
-   "topic": "AI",
-   "source": "MIT Technology Review",
-   "title": "Bots have taken over the internet. The data confirms it",
-   "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-   "date": "2026-12-16T14:00:00+00:00"
   },
   {
    "topic": "Education",
