@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-22T23:15:11+00:00",
+ "updated": "2026-12-23T06:11:18+00:00",
  "items": [
+  {
+   "topic": "Microsoft",
+   "source": "Microsoft Security",
+   "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+   "date": "2026-12-23T03:35:12+00:00"
+  },
+  {
+   "topic": "Microsoft",
+   "source": "Microsoft Security",
+   "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+   "date": "2026-12-23T02:43:08+00:00"
+  },
+  {
+   "topic": "Digital transformation",
+   "source": "CIO",
+   "title": "SAP is buying French AI firm Pigment, will make it ‘SAP’s enterprise planning platform of choice’",
+   "link": "https://www.cio.com/article/4264679/sap-is-buying-french-ai-firm-pigment-will-make-it-saps-enterprise-planning-platform-of-choice.html",
+   "date": "2026-12-23T01:53:13+00:00"
+  },
   {
    "topic": "Cybersecurity",
    "source": "BleepingComputer",
@@ -21,6 +42,13 @@
    "title": "German police investigate teen behind AI-built Prime Market drug platform",
    "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
    "date": "2026-12-22T18:50:58+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "Kubernetes",
+   "title": "Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)",
+   "link": "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/",
+   "date": "2026-12-22T18:30:00+00:00"
   },
   {
    "topic": "Cybersecurity",
@@ -70,13 +98,6 @@
    "title": "The AI Change Radar for governing your portfolio and scaling value",
    "link": "https://www.cio.com/article/4264031/the-ai-change-radar-for-governing-your-portfolio-and-scaling-value.html",
    "date": "2026-12-22T11:01:56+00:00"
-  },
-  {
-   "topic": "Digital transformation",
-   "source": "CIO",
-   "title": "The AI rush is over",
-   "link": "https://www.cio.com/article/4263240/the-ai-rush-is-over.html",
-   "date": "2026-12-22T10:03:57+00:00"
   },
   {
    "topic": "Digital transformation",
@@ -142,11 +163,11 @@
    "date": "2026-12-21T16:48:41+00:00"
   },
   {
-   "topic": "DevOps",
-   "source": "GitHub Blog",
-   "title": "These are the Copilot skills GitHub employees use every day",
-   "link": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
-   "date": "2026-12-21T16:00:00+00:00"
+   "topic": "Microsoft",
+   "source": "Azure Blog",
+   "title": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust",
+   "link": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
+   "date": "2026-12-21T14:00:00+00:00"
   },
   {
    "topic": "Education",
@@ -163,32 +184,11 @@
    "date": "2026-12-18T17:00:25+00:00"
   },
   {
-   "topic": "Microsoft",
-   "source": "Microsoft Security",
-   "title": "Accelerating the transition to stronger cryptography",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
-   "date": "2026-12-18T17:00:00+00:00"
-  },
-  {
-   "topic": "Microsoft",
-   "source": "Microsoft Security",
-   "title": "MDASH helps teams strengthen cryptography in source code",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
-   "date": "2026-12-18T17:00:00+00:00"
-  },
-  {
    "topic": "Education",
    "source": "EdSurge",
    "title": "The Lesson I Didn’t Know I Was Teaching Future Teachers: The Hidden Curriculum of Instructional Decisions",
    "link": "https://www.edsurge.com/news/the-lesson-i-didnt-know-i-was-teaching-future-teachers-the-hidden-curriculum-of-instructional-decisions",
    "date": "2026-12-18T00:00:00+00:00"
-  },
-  {
-   "topic": "Microsoft",
-   "source": "Azure Blog",
-   "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
-   "link": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
-   "date": "2026-12-17T17:00:00+00:00"
   },
   {
    "topic": "AI",
