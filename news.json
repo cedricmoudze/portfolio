@@ -1,6 +1,69 @@
 {
- "updated": "2026-12-23T06:11:18+00:00",
+ "updated": "2026-12-23T13:58:31+00:00",
  "items": [
+  {
+   "topic": "Cybersecurity",
+   "source": "BleepingComputer",
+   "title": "Game marketplace itch.io discloses data breach affecting early users",
+   "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+   "date": "2026-12-23T13:54:39+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "DevOps.com",
+   "title": "Everything Changed in 2026. The Mission of DevOps Didn’t",
+   "link": "https://devops.com/everything-changed-in-2026-the-mission-of-devops-didnt",
+   "date": "2026-12-23T13:00:00+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+   "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+   "date": "2026-12-23T12:56:04+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+   "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+   "date": "2026-12-23T12:16:48+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+   "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+   "date": "2026-12-23T12:09:21+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "Why Helpdesk Verification Has to Work Both Ways",
+   "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+   "date": "2026-12-23T11:43:04+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "BleepingComputer",
+   "title": "Financial services giant Voya discloses data breach affecting advisors",
+   "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+   "date": "2026-12-23T10:40:05+00:00"
+  },
+  {
+   "topic": "Digital transformation",
+   "source": "CIO",
+   "title": "Lessons learned when AI-driven layoffs backfire",
+   "link": "https://www.cio.com/article/4261671/lessons-learned-when-ai-driven-layoffs-backfire.html",
+   "date": "2026-12-23T10:02:36+00:00"
+  },
+  {
+   "topic": "Digital transformation",
+   "source": "CIO",
+   "title": "6 IT jobs earning more in 2027",
+   "link": "https://www.cio.com/article/4259616/6-tech-jobs-earning-the-most-in-2027.html",
+   "date": "2026-12-23T10:01:57+00:00"
+  },
   {
    "topic": "Microsoft",
    "source": "Microsoft Security",
@@ -23,25 +86,18 @@
    "date": "2026-12-23T01:53:13+00:00"
   },
   {
-   "topic": "Cybersecurity",
-   "source": "BleepingComputer",
-   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-   "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-   "date": "2026-12-22T22:32:06+00:00"
+   "topic": "Education",
+   "source": "EdSurge",
+   "title": "‘It Has Reminded Us of What Matters Most’: Education’s Bright Spots in 2026",
+   "link": "https://www.edsurge.com/news/it-has-reminded-us-of-what-matters-most-educations-bright-spots-in-2026",
+   "date": "2026-12-23T00:00:00+00:00"
   },
   {
-   "topic": "Cybersecurity",
-   "source": "BleepingComputer",
-   "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-   "date": "2026-12-22T21:25:12+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "BleepingComputer",
-   "title": "German police investigate teen behind AI-built Prime Market drug platform",
-   "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
-   "date": "2026-12-22T18:50:58+00:00"
+   "topic": "Education",
+   "source": "EdSurge",
+   "title": "Why an AI-Infused Curriculum Won’t Help Most Students",
+   "link": "https://www.edsurge.com/news/why-an-ai-infused-curriculum-wont-help-most-students",
+   "date": "2026-12-23T00:00:00+00:00"
   },
   {
    "topic": "DevOps",
@@ -49,27 +105,6 @@
    "title": "Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)",
    "link": "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/",
    "date": "2026-12-22T18:30:00+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-   "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-   "date": "2026-12-22T17:42:41+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-   "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-   "date": "2026-12-22T17:31:20+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "BleepingComputer",
-   "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-   "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-   "date": "2026-12-22T16:32:08+00:00"
   },
   {
    "topic": "DevOps",
@@ -91,20 +126,6 @@
    "title": "The AI bill comes due in 2027, and changes everything",
    "link": "https://www.cio.com/article/4264045/the-ai-bill-comes-due-in-2027-and-changes-everything.html",
    "date": "2026-12-22T12:00:00+00:00"
-  },
-  {
-   "topic": "Digital transformation",
-   "source": "CIO",
-   "title": "The AI Change Radar for governing your portfolio and scaling value",
-   "link": "https://www.cio.com/article/4264031/the-ai-change-radar-for-governing-your-portfolio-and-scaling-value.html",
-   "date": "2026-12-22T11:01:56+00:00"
-  },
-  {
-   "topic": "Digital transformation",
-   "source": "CIO",
-   "title": "Why AI has elevated business process management to the C-suite",
-   "link": "https://www.cio.com/article/4264021/why-ai-has-elevated-business-process-management-to-the-c-suite.html",
-   "date": "2026-12-22T10:01:53+00:00"
   },
   {
    "topic": "AI",
@@ -149,13 +170,6 @@
    "date": "2026-12-21T18:30:00+00:00"
   },
   {
-   "topic": "DevOps",
-   "source": "GitHub Blog",
-   "title": "Highlights from Git 2.98",
-   "link": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
-   "date": "2026-12-21T17:30:16+00:00"
-  },
-  {
    "topic": "Microsoft",
    "source": "Microsoft Security",
    "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
@@ -184,25 +198,11 @@
    "date": "2026-12-18T17:00:25+00:00"
   },
   {
-   "topic": "Education",
-   "source": "EdSurge",
-   "title": "The Lesson I Didn’t Know I Was Teaching Future Teachers: The Hidden Curriculum of Instructional Decisions",
-   "link": "https://www.edsurge.com/news/the-lesson-i-didnt-know-i-was-teaching-future-teachers-the-hidden-curriculum-of-instructional-decisions",
-   "date": "2026-12-18T00:00:00+00:00"
-  },
-  {
    "topic": "AI",
    "source": "MIT Technology Review",
    "title": "These 10 charts show what changed in AI in 2026",
    "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
    "date": "2026-12-17T09:40:09+00:00"
-  },
-  {
-   "topic": "Education",
-   "source": "EdSurge",
-   "title": "After Reading and Writing: Why the Essay Was Always a Proxy for Something Else",
-   "link": "https://www.edsurge.com/news/after-reading-and-writing-why-the-essay-was-always-a-proxy-for-something-else",
-   "date": "2026-12-17T00:00:00+00:00"
   },
   {
    "topic": "AI",
