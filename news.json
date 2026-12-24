@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-23T23:09:31+00:00",
+ "updated": "2026-12-24T06:18:13+00:00",
  "items": [
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+   "date": "2026-12-24T05:48:28+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "DevOps.com",
+   "title": "Why Our Server Won’t Let a School Bus Trip Close Early",
+   "link": "https://devops.com/why-our-server-wont-let-a-school-bus-trip-close-early",
+   "date": "2026-12-24T01:07:57+00:00"
+  },
+  {
+   "topic": "Microsoft",
+   "source": "Microsoft Security",
+   "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+   "date": "2026-12-23T22:22:29+00:00"
+  },
   {
    "topic": "Cybersecurity",
    "source": "BleepingComputer",
@@ -31,6 +52,13 @@
   },
   {
    "topic": "DevOps",
+   "source": "Kubernetes",
+   "title": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
+   "link": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
+   "date": "2026-12-23T18:30:00+00:00"
+  },
+  {
+   "topic": "DevOps",
    "source": "DevOps.com",
    "title": "Best of 2026: OpenAI Expands Into Developer Hardware With Codex Micro Keyboard",
    "link": "https://devops.com/best-of-2026-openai-expands-into-developer-hardware-with-codex-micro-keyboard",
@@ -56,13 +84,6 @@
    "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
    "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
    "date": "2026-12-23T17:00:00+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-   "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-   "date": "2026-12-23T16:50:51+00:00"
   },
   {
    "topic": "DevOps",
@@ -142,20 +163,6 @@
    "date": "2026-12-22T18:30:00+00:00"
   },
   {
-   "topic": "DevOps",
-   "source": "GitHub Blog",
-   "title": "What if your data analytics agent can learn in between requests?",
-   "link": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
-   "date": "2026-12-22T16:00:00+00:00"
-  },
-  {
-   "topic": "DevOps",
-   "source": "DevOps.com",
-   "title": "Didn’t We Already Build a Software Factory?",
-   "link": "https://devops.com/didnt-we-already-build-a-software-factory",
-   "date": "2026-12-22T14:50:11+00:00"
-  },
-  {
    "topic": "Digital transformation",
    "source": "CIO",
    "title": "The AI bill comes due in 2027, and changes everything",
@@ -189,13 +196,6 @@
    "title": "Why biologists sense an AI reckoning ahead",
    "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
    "date": "2026-12-21T19:26:41+00:00"
-  },
-  {
-   "topic": "Microsoft",
-   "source": "Microsoft Security",
-   "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
-   "date": "2026-12-21T16:48:41+00:00"
   },
   {
    "topic": "Microsoft",
