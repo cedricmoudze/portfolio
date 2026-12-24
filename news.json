@@ -1,12 +1,75 @@
 {
- "updated": "2026-12-24T06:18:13+00:00",
+ "updated": "2026-12-24T18:52:27+00:00",
  "items": [
+  {
+   "topic": "DevOps",
+   "source": "DevOps.com",
+   "title": "Best of 2026: Claude Code Can Now Run Your Desktop",
+   "link": "https://devops.com/best-of-2026-claude-code-can-now-run-your-desktop",
+   "date": "2026-12-24T18:00:00+00:00"
+  },
   {
    "topic": "Cybersecurity",
    "source": "The Hacker News",
-   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-   "date": "2026-12-24T05:48:28+00:00"
+   "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+   "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+   "date": "2026-12-24T16:02:30+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+   "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+   "date": "2026-12-24T14:09:37+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+   "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+   "date": "2026-12-24T14:06:20+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "BleepingComputer",
+   "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+   "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+   "date": "2026-12-24T14:00:43+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "DevOps.com",
+   "title": "Best of 2026: A Blog Post About COBOL Just Cost IBM $30 Billion. Here’s What Actually Happened.",
+   "link": "https://devops.com/best-of-2026-a-blog-post-about-cobol-just-cost-ibm-30-billion-heres-what-actually-happened",
+   "date": "2026-12-24T14:00:00+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "BleepingComputer",
+   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+   "date": "2026-12-24T13:02:50+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "BleepingComputer",
+   "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+   "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+   "date": "2026-12-24T10:50:25+00:00"
+  },
+  {
+   "topic": "Digital transformation",
+   "source": "CIO",
+   "title": "What IT leaders should know about open-weight AI models",
+   "link": "https://www.cio.com/article/4263241/what-it-leaders-should-know-about-open-weight-ai-models.html",
+   "date": "2026-12-24T10:02:51+00:00"
+  },
+  {
+   "topic": "AI",
+   "source": "MIT Technology Review",
+   "title": "AI is giving people an extreme case of future shock",
+   "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+   "date": "2026-12-24T10:00:00+00:00"
   },
   {
    "topic": "DevOps",
@@ -23,34 +86,6 @@
    "date": "2026-12-23T22:22:29+00:00"
   },
   {
-   "topic": "Cybersecurity",
-   "source": "BleepingComputer",
-   "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-   "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-   "date": "2026-12-23T20:56:29+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "BleepingComputer",
-   "title": "Australian agencies pause online services over holidays to thwart hackers",
-   "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-   "date": "2026-12-23T20:19:22+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-   "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-   "date": "2026-12-23T19:36:16+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "BleepingComputer",
-   "title": "W3C resets all account passwords after hackers breach its systems",
-   "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-   "date": "2026-12-23T18:33:14+00:00"
-  },
-  {
    "topic": "DevOps",
    "source": "Kubernetes",
    "title": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
@@ -65,13 +100,6 @@
    "date": "2026-12-23T18:00:00+00:00"
   },
   {
-   "topic": "Cybersecurity",
-   "source": "BleepingComputer",
-   "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-   "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-   "date": "2026-12-23T17:40:49+00:00"
-  },
-  {
    "topic": "AI",
    "source": "MIT Technology Review",
    "title": "See the data behind our investigation of deaths at the border",
@@ -84,20 +112,6 @@
    "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
    "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
    "date": "2026-12-23T17:00:00+00:00"
-  },
-  {
-   "topic": "DevOps",
-   "source": "DevOps.com",
-   "title": "Best of 2026: When AI Goes Really, Really Wrong: How PocketOS Lost All Its Data",
-   "link": "https://devops.com/best-of-2026-when-ai-goes-really-really-wrong-how-pocketos-lost-all-its-data",
-   "date": "2026-12-23T14:00:00+00:00"
-  },
-  {
-   "topic": "DevOps",
-   "source": "DevOps.com",
-   "title": "Everything Changed in 2026. The Mission of DevOps Didn’t",
-   "link": "https://devops.com/everything-changed-in-2026-the-mission-of-devops-didnt",
-   "date": "2026-12-23T13:00:00+00:00"
   },
   {
    "topic": "Digital transformation",
@@ -163,13 +177,6 @@
    "date": "2026-12-22T18:30:00+00:00"
   },
   {
-   "topic": "Digital transformation",
-   "source": "CIO",
-   "title": "The AI bill comes due in 2027, and changes everything",
-   "link": "https://www.cio.com/article/4264045/the-ai-bill-comes-due-in-2027-and-changes-everything.html",
-   "date": "2026-12-22T12:00:00+00:00"
-  },
-  {
    "topic": "AI",
    "source": "MIT Technology Review",
    "title": "AI in science: 5 existential questions, answered",
@@ -189,13 +196,6 @@
    "title": "What’s Ahead for Education and Edtech in 2027",
    "link": "https://www.edsurge.com/news/whats-ahead-for-education-and-edtech-in-2027",
    "date": "2026-12-22T00:00:00+00:00"
-  },
-  {
-   "topic": "AI",
-   "source": "MIT Technology Review",
-   "title": "Why biologists sense an AI reckoning ahead",
-   "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-   "date": "2026-12-21T19:26:41+00:00"
   },
   {
    "topic": "Microsoft",
