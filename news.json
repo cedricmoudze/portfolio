@@ -1,6 +1,69 @@
 {
- "updated": "2026-12-25T06:19:09+00:00",
+ "updated": "2026-12-25T18:46:57+00:00",
  "items": [
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+   "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+   "date": "2026-12-25T18:28:52+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "DevOps.com",
+   "title": "Best of 2026: Atlassian Extends AI Reach of Jira Into Agentic Engineering Workflows",
+   "link": "https://devops.com/best-of-2026-atlassian-extends-ai-reach-of-jira-into-agentic-engineering-workflows",
+   "date": "2026-12-25T18:00:00+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+   "date": "2026-12-25T17:19:21+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+   "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+   "date": "2026-12-25T15:53:47+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "BleepingComputer",
+   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+   "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+   "date": "2026-12-25T15:21:32+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "DevOps.com",
+   "title": "Best of 2026: IBM Bob Takes AI Coding Assistants to the Next Level",
+   "link": "https://devops.com/best-of-2026-ibm-bob-takes-ai-coding-assistants-to-the-next-level",
+   "date": "2026-12-25T14:00:00+00:00"
+  },
+  {
+   "topic": "Digital transformation",
+   "source": "CIO",
+   "title": "Making AI intelligence a collective effort",
+   "link": "https://www.cio.com/article/4263166/making-ai-intelligence-a-collective-effort.html",
+   "date": "2026-12-25T10:01:51+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+   "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+   "date": "2026-12-25T10:01:01+00:00"
+  },
+  {
+   "topic": "Digital transformation",
+   "source": "CIO",
+   "title": "AI is embedding intelligence and efficiency into the IT operations landscape at lower costs",
+   "link": "https://www.cio.com/article/4265171/ai-is-embedding-intelligence-and-efficiency-into-the-it-operations-landscape-at-lower-costs.html",
+   "date": "2026-12-25T08:43:53+00:00"
+  },
   {
    "topic": "Cybersecurity",
    "source": "BleepingComputer",
@@ -16,46 +79,11 @@
    "date": "2026-12-24T18:00:00+00:00"
   },
   {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-   "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-   "date": "2026-12-24T16:02:30+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-   "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-   "date": "2026-12-24T14:09:37+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-   "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-   "date": "2026-12-24T14:06:20+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "BleepingComputer",
-   "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-   "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-   "date": "2026-12-24T14:00:43+00:00"
-  },
-  {
    "topic": "DevOps",
    "source": "DevOps.com",
    "title": "Best of 2026: A Blog Post About COBOL Just Cost IBM $30 Billion. Here’s What Actually Happened.",
    "link": "https://devops.com/best-of-2026-a-blog-post-about-cobol-just-cost-ibm-30-billion-heres-what-actually-happened",
    "date": "2026-12-24T14:00:00+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "BleepingComputer",
-   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-   "date": "2026-12-24T13:02:50+00:00"
   },
   {
    "topic": "Digital transformation",
@@ -72,13 +100,6 @@
    "date": "2026-12-24T10:00:00+00:00"
   },
   {
-   "topic": "DevOps",
-   "source": "DevOps.com",
-   "title": "Why Our Server Won’t Let a School Bus Trip Close Early",
-   "link": "https://devops.com/why-our-server-wont-let-a-school-bus-trip-close-early",
-   "date": "2026-12-24T01:07:57+00:00"
-  },
-  {
    "topic": "Microsoft",
    "source": "Microsoft Security",
    "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
@@ -91,13 +112,6 @@
    "title": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
    "link": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
    "date": "2026-12-23T18:30:00+00:00"
-  },
-  {
-   "topic": "DevOps",
-   "source": "DevOps.com",
-   "title": "Best of 2026: OpenAI Expands Into Developer Hardware With Codex Micro Keyboard",
-   "link": "https://devops.com/best-of-2026-openai-expands-into-developer-hardware-with-codex-micro-keyboard",
-   "date": "2026-12-23T18:00:00+00:00"
   },
   {
    "topic": "AI",
@@ -121,13 +135,6 @@
    "date": "2026-12-23T10:02:36+00:00"
   },
   {
-   "topic": "Digital transformation",
-   "source": "CIO",
-   "title": "6 IT jobs earning more in 2027",
-   "link": "https://www.cio.com/article/4259616/6-tech-jobs-earning-the-most-in-2027.html",
-   "date": "2026-12-23T10:01:57+00:00"
-  },
-  {
    "topic": "Microsoft",
    "source": "Microsoft Security",
    "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
@@ -140,13 +147,6 @@
    "title": "Defending against a critical JSON.parse vulnerability in Node.js",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
    "date": "2026-12-23T02:43:08+00:00"
-  },
-  {
-   "topic": "Digital transformation",
-   "source": "CIO",
-   "title": "SAP is buying French AI firm Pigment, will make it ‘SAP’s enterprise planning platform of choice’",
-   "link": "https://www.cio.com/article/4264679/sap-is-buying-french-ai-firm-pigment-will-make-it-saps-enterprise-planning-platform-of-choice.html",
-   "date": "2026-12-23T01:53:13+00:00"
   },
   {
    "topic": "Education",
