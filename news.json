@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-26T06:06:49+00:00",
+ "updated": "2026-12-26T13:21:08+00:00",
  "items": [
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+   "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+   "date": "2026-12-26T08:47:44+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+   "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+   "date": "2026-12-26T06:46:11+00:00"
+  },
   {
    "topic": "Cybersecurity",
    "source": "The Hacker News",
@@ -21,20 +35,6 @@
    "title": "Best of 2026: Atlassian Extends AI Reach of Jira Into Agentic Engineering Workflows",
    "link": "https://devops.com/best-of-2026-atlassian-extends-ai-reach-of-jira-into-agentic-engineering-workflows",
    "date": "2026-12-25T18:00:00+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-   "date": "2026-12-25T17:19:21+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-   "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-   "date": "2026-12-25T15:53:47+00:00"
   },
   {
    "topic": "Cybersecurity",
