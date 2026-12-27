@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-27T13:31:22+00:00",
+ "updated": "2026-12-27T22:24:35+00:00",
  "items": [
+  {
+   "topic": "DevOps",
+   "source": "DevOps.com",
+   "title": "Best of 2026: SpaceXAI’s Grok 4.5 Undercuts Anthropic and OpenAI on Coding Agent Pricing",
+   "link": "https://devops.com/best-of-2026-spacexais-grok-4-5-undercuts-anthropic-and-openai-on-coding-agent-pricing",
+   "date": "2026-12-27T18:00:00+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "BleepingComputer",
+   "title": "Vodafone data breach exposes banking details of some UK customers",
+   "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+   "date": "2026-12-27T16:40:59+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "BleepingComputer",
+   "title": "Rogers warns of data breach impacting internet and TV customers",
+   "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+   "date": "2026-12-27T15:37:46+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "DevOps.com",
+   "title": "Best of 2026: Google CEO Says 75% of New Code is AI-Generated",
+   "link": "https://devops.com/best-of-2026-google-ceo-says-75-of-new-code-is-ai-generated",
+   "date": "2026-12-27T14:00:00+00:00"
+  },
   {
    "topic": "DevOps",
    "source": "DevOps.com",
@@ -23,13 +51,6 @@
    "date": "2026-12-26T15:32:34+00:00"
   },
   {
-   "topic": "Cybersecurity",
-   "source": "BleepingComputer",
-   "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-   "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
-   "date": "2026-12-26T14:31:40+00:00"
-  },
-  {
    "topic": "DevOps",
    "source": "DevOps.com",
    "title": "Best of 2026: Microsoft Confirms Copilot ‘Super App’ Is Coming This Year — and It’s About More Than Convenience",
@@ -49,27 +70,6 @@
    "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
    "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
    "date": "2026-12-26T06:46:11+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-   "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-   "date": "2026-12-25T22:10:54+00:00"
-  },
-  {
-   "topic": "DevOps",
-   "source": "DevOps.com",
-   "title": "Best of 2026: Atlassian Extends AI Reach of Jira Into Agentic Engineering Workflows",
-   "link": "https://devops.com/best-of-2026-atlassian-extends-ai-reach-of-jira-into-agentic-engineering-workflows",
-   "date": "2026-12-25T18:00:00+00:00"
-  },
-  {
-   "topic": "DevOps",
-   "source": "DevOps.com",
-   "title": "Best of 2026: IBM Bob Takes AI Coding Assistants to the Next Level",
-   "link": "https://devops.com/best-of-2026-ibm-bob-takes-ai-coding-assistants-to-the-next-level",
-   "date": "2026-12-25T14:00:00+00:00"
   },
   {
    "topic": "Digital transformation",
