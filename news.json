@@ -1,33 +1,89 @@
 {
- "updated": "2026-12-28T06:51:07+00:00",
+ "updated": "2026-12-28T22:37:05+00:00",
  "items": [
   {
    "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-   "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-   "date": "2026-12-28T05:46:55+00:00"
+   "source": "BleepingComputer",
+   "title": "Blackboard confirms security breach behind global LMS outage",
+   "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+   "date": "2026-12-28T21:37:41+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "BleepingComputer",
+   "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+   "date": "2026-12-28T19:59:35+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "DevOps.com",
+   "title": "Best of 2026: Developers Using Anthropic Claude Code Hit by Token Drain Crisis",
+   "link": "https://devops.com/best-of-2026-claude-code-quota-limits-usage-problems",
+   "date": "2026-12-28T18:00:00+00:00"
   },
   {
    "topic": "Cybersecurity",
    "source": "The Hacker News",
-   "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-   "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
-   "date": "2026-12-28T04:34:56+00:00"
+   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+   "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+   "date": "2026-12-28T17:00:39+00:00"
   },
   {
    "topic": "Cybersecurity",
    "source": "The Hacker News",
-   "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-   "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-   "date": "2026-12-28T04:16:20+00:00"
+   "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+   "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+   "date": "2026-12-28T16:27:40+00:00"
   },
   {
    "topic": "Cybersecurity",
    "source": "The Hacker News",
-   "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-   "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-   "date": "2026-12-28T03:49:24+00:00"
+   "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+   "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+   "date": "2026-12-28T16:09:24+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+   "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+   "date": "2026-12-28T16:04:50+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "GitHub Blog",
+   "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+   "link": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+   "date": "2026-12-28T16:00:00+00:00"
+  },
+  {
+   "topic": "Digital transformation",
+   "source": "CIO",
+   "title": "12 times attackers exploited critical AI-discovered bugs in 2026",
+   "link": "https://www.cio.com/article/4265405/12-times-attackers-exploited-critical-ai-discovered-bugs-in-2026-3.html",
+   "date": "2026-12-28T14:12:16+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "DevOps.com",
+   "title": "Best of 2026: DevOps: The Never-Ending Story",
+   "link": "https://devops.com/best-of-2026-devops-the-never-ending-story",
+   "date": "2026-12-28T14:00:00+00:00"
+  },
+  {
+   "topic": "Digital transformation",
+   "source": "CIO",
+   "title": "CIOs’ hard-earned IT leadership lessons of 2026",
+   "link": "https://www.cio.com/article/4262205/cios-hard-earned-it-leadership-lessons-of-2026.html",
+   "date": "2026-12-28T10:04:03+00:00"
+  },
+  {
+   "topic": "Digital transformation",
+   "source": "CIO",
+   "title": "If AI speeds up coding, why don’t companies see real benefits?",
+   "link": "https://www.cio.com/article/4261682/if-ai-speeds-up-coding-why-dont-companies-see-real-benefits.html",
+   "date": "2026-12-28T10:02:04+00:00"
   },
   {
    "topic": "DevOps",
@@ -37,20 +93,6 @@
    "date": "2026-12-27T18:00:00+00:00"
   },
   {
-   "topic": "Cybersecurity",
-   "source": "BleepingComputer",
-   "title": "Vodafone data breach exposes banking details of some UK customers",
-   "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-   "date": "2026-12-27T16:40:59+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "BleepingComputer",
-   "title": "Rogers warns of data breach impacting internet and TV customers",
-   "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-   "date": "2026-12-27T15:37:46+00:00"
-  },
-  {
    "topic": "DevOps",
    "source": "DevOps.com",
    "title": "Best of 2026: Google CEO Says 75% of New Code is AI-Generated",
@@ -58,39 +100,11 @@
    "date": "2026-12-27T14:00:00+00:00"
   },
   {
-   "topic": "DevOps",
-   "source": "DevOps.com",
-   "title": "Best of 2026: Anthropic Hits Pause on Claude Agent SDK Billing Change, For Now",
-   "link": "https://devops.com/best-of-2026-anthropic-hits-pause-on-claude-agent-sdk-billing-change-for-now",
-   "date": "2026-12-26T18:00:00+00:00"
-  },
-  {
-   "topic": "DevOps",
-   "source": "DevOps.com",
-   "title": "Best of 2026: Microsoft Confirms Copilot ‘Super App’ Is Coming This Year — and It’s About More Than Convenience",
-   "link": "https://devops.com/best-of-2026-microsoft-confirms-copilot-super-app-is-coming-this-year-and-its-about-more-than-convenience",
-   "date": "2026-12-26T14:00:00+00:00"
-  },
-  {
    "topic": "Digital transformation",
    "source": "CIO",
    "title": "Making AI intelligence a collective effort",
    "link": "https://www.cio.com/article/4263166/making-ai-intelligence-a-collective-effort.html",
    "date": "2026-12-25T10:01:51+00:00"
-  },
-  {
-   "topic": "Digital transformation",
-   "source": "CIO",
-   "title": "AI is embedding intelligence and efficiency into the IT operations landscape at lower costs",
-   "link": "https://www.cio.com/article/4265171/ai-is-embedding-intelligence-and-efficiency-into-the-it-operations-landscape-at-lower-costs.html",
-   "date": "2026-12-25T08:43:53+00:00"
-  },
-  {
-   "topic": "Digital transformation",
-   "source": "CIO",
-   "title": "What IT leaders should know about open-weight AI models",
-   "link": "https://www.cio.com/article/4263241/what-it-leaders-should-know-about-open-weight-ai-models.html",
-   "date": "2026-12-24T10:02:51+00:00"
   },
   {
    "topic": "AI",
@@ -128,13 +142,6 @@
    "date": "2026-12-23T17:00:00+00:00"
   },
   {
-   "topic": "Digital transformation",
-   "source": "CIO",
-   "title": "Lessons learned when AI-driven layoffs backfire",
-   "link": "https://www.cio.com/article/4261671/lessons-learned-when-ai-driven-layoffs-backfire.html",
-   "date": "2026-12-23T10:02:36+00:00"
-  },
-  {
    "topic": "Microsoft",
    "source": "Microsoft Security",
    "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
@@ -168,13 +175,6 @@
    "title": "‘It Has Reminded Us of What Matters Most’: Education’s Bright Spots in 2026",
    "link": "https://www.edsurge.com/news/it-has-reminded-us-of-what-matters-most-educations-bright-spots-in-2026",
    "date": "2026-12-23T00:00:00+00:00"
-  },
-  {
-   "topic": "DevOps",
-   "source": "Kubernetes",
-   "title": "Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)",
-   "link": "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/",
-   "date": "2026-12-22T18:30:00+00:00"
   },
   {
    "topic": "AI",
