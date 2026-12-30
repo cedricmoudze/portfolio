@@ -1,12 +1,40 @@
 {
- "updated": "2026-12-29T20:05:29+00:00",
+ "updated": "2026-12-30T06:43:32+00:00",
  "items": [
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+   "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+   "date": "2026-12-30T05:18:45+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+   "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+   "date": "2026-12-30T02:38:42+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "BleepingComputer",
+   "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+   "date": "2026-12-29T20:36:45+00:00"
+  },
   {
    "topic": "Cybersecurity",
    "source": "BleepingComputer",
    "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
    "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
    "date": "2026-12-29T19:17:32+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "Kubernetes",
+   "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
+   "link": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/",
+   "date": "2026-12-29T18:30:00+00:00"
   },
   {
    "topic": "DevOps",
@@ -30,32 +58,11 @@
    "date": "2026-12-29T16:11:48+00:00"
   },
   {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-   "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
-   "date": "2026-12-29T16:11:45+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
-   "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
-   "date": "2026-12-29T16:07:53+00:00"
-  },
-  {
    "topic": "DevOps",
    "source": "GitHub Blog",
    "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
    "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
    "date": "2026-12-29T16:00:00+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "BleepingComputer",
-   "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-   "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-   "date": "2026-12-29T15:00:16+00:00"
   },
   {
    "topic": "Digital transformation",
@@ -98,13 +105,6 @@
    "title": "12 times attackers exploited critical AI-discovered bugs in 2026",
    "link": "https://www.cio.com/article/4265405/12-times-attackers-exploited-critical-ai-discovered-bugs-in-2026-3.html",
    "date": "2026-12-28T14:12:16+00:00"
-  },
-  {
-   "topic": "DevOps",
-   "source": "DevOps.com",
-   "title": "Best of 2026: DevOps: The Never-Ending Story",
-   "link": "https://devops.com/best-of-2026-devops-the-never-ending-story",
-   "date": "2026-12-28T14:00:00+00:00"
   },
   {
    "topic": "Digital transformation",
