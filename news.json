@@ -1,33 +1,82 @@
 {
- "updated": "2026-12-30T06:43:32+00:00",
+ "updated": "2026-12-30T19:40:01+00:00",
  "items": [
   {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-   "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-   "date": "2026-12-30T05:18:45+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-   "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-   "date": "2026-12-30T02:38:42+00:00"
+   "topic": "DevOps",
+   "source": "DevOps.com",
+   "title": "Best of 2026: HashiCorp Suspends HCP Terraform Cloud Service After Intrusion",
+   "link": "https://devops.com/best-of-2026-hashicorp-suspends-hcp-terraform-cloud-service-after-intrusion",
+   "date": "2026-12-30T18:00:00+00:00"
   },
   {
    "topic": "Cybersecurity",
    "source": "BleepingComputer",
-   "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-   "date": "2026-12-29T20:36:45+00:00"
+   "title": "Princess Cruises phishing emails use real customer booking data",
+   "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+   "date": "2026-12-30T16:31:42+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "GitHub Blog",
+   "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+   "link": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+   "date": "2026-12-30T16:00:00+00:00"
   },
   {
    "topic": "Cybersecurity",
    "source": "BleepingComputer",
-   "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-   "date": "2026-12-29T19:17:32+00:00"
+   "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+   "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+   "date": "2026-12-30T15:26:18+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+   "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+   "date": "2026-12-30T15:18:58+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+   "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+   "date": "2026-12-30T15:07:26+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "DevOps.com",
+   "title": "Best of 2026: GitHub Hit by Widespread Outage, Halting Work for Global Developers",
+   "link": "https://devops.com/best-of-2026-github-hit-by-widespread-outage-halting-work-for-global-developers",
+   "date": "2026-12-30T14:00:00+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "BleepingComputer",
+   "title": "Apache Software Foundation discloses breach, resets credentials",
+   "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+   "date": "2026-12-30T13:58:29+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "BleepingComputer",
+   "title": "Webinar: Why protecting passwords is no longer enough",
+   "link": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+   "date": "2026-12-30T13:10:18+00:00"
+  },
+  {
+   "topic": "Digital transformation",
+   "source": "CIO",
+   "title": "5 AI lessons to leverage in 2027",
+   "link": "https://www.cio.com/article/4263832/5-ai-lessons-to-leverage-in-2027.html",
+   "date": "2026-12-30T10:02:29+00:00"
+  },
+  {
+   "topic": "Digital transformation",
+   "source": "CIO",
+   "title": "IT jobs report: AI and ML skills still calling the shots",
+   "link": "https://www.cio.com/article/4201347/information-technology-jobs-report.html",
+   "date": "2026-12-30T10:00:00+00:00"
   },
   {
    "topic": "DevOps",
@@ -44,20 +93,6 @@
    "date": "2026-12-29T18:00:00+00:00"
   },
   {
-   "topic": "Cybersecurity",
-   "source": "BleepingComputer",
-   "title": "Wyoming declares state of emergency after flood of cyberattacks",
-   "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
-   "date": "2026-12-29T16:32:43+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-   "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-   "date": "2026-12-29T16:11:48+00:00"
-  },
-  {
    "topic": "DevOps",
    "source": "GitHub Blog",
    "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
@@ -72,46 +107,11 @@
    "date": "2026-12-29T14:55:58+00:00"
   },
   {
-   "topic": "DevOps",
-   "source": "DevOps.com",
-   "title": "Best of 2026: Google’s Next Coding Agent Could Change How Developers Think About Their Work",
-   "link": "https://devops.com/best-of-2026-googles-next-coding-agent-could-change-how-developers-think-about-their-work",
-   "date": "2026-12-29T14:00:00+00:00"
-  },
-  {
    "topic": "Digital transformation",
    "source": "CIO",
    "title": "The 12 IT outages that defined 2026",
    "link": "https://www.cio.com/article/4263242/the-12-it-outages-that-defined-2026.html",
    "date": "2026-12-29T10:03:07+00:00"
-  },
-  {
-   "topic": "DevOps",
-   "source": "DevOps.com",
-   "title": "Best of 2026: Developers Using Anthropic Claude Code Hit by Token Drain Crisis",
-   "link": "https://devops.com/best-of-2026-claude-code-quota-limits-usage-problems",
-   "date": "2026-12-28T18:00:00+00:00"
-  },
-  {
-   "topic": "DevOps",
-   "source": "GitHub Blog",
-   "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
-   "link": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
-   "date": "2026-12-28T16:00:00+00:00"
-  },
-  {
-   "topic": "Digital transformation",
-   "source": "CIO",
-   "title": "12 times attackers exploited critical AI-discovered bugs in 2026",
-   "link": "https://www.cio.com/article/4265405/12-times-attackers-exploited-critical-ai-discovered-bugs-in-2026-3.html",
-   "date": "2026-12-28T14:12:16+00:00"
-  },
-  {
-   "topic": "Digital transformation",
-   "source": "CIO",
-   "title": "CIOs’ hard-earned IT leadership lessons of 2026",
-   "link": "https://www.cio.com/article/4262205/cios-hard-earned-it-leadership-lessons-of-2026.html",
-   "date": "2026-12-28T10:04:03+00:00"
   },
   {
    "topic": "AI",
