@@ -17,7 +17,7 @@ CSV columns: `utc_time, local_time, country, region, city, timezone, asn, networ
 3. **Worker.** Create a free Cloudflare account → Workers & Pages → Create → Worker → name it `portfolio-visits` → Deploy → Edit code → replace everything with `worker.js` from this folder → Deploy.
 4. **Settings of the Worker** → Variables and Secrets:
    - `LOG_REPO` = `cedricmoudze/portfolio-visits` (text)
-   - `ALLOWED_ORIGIN` = `https://cedricmoudze.github.io` (text)
+   - `ALLOWED_ORIGIN` = `https://cedricmoudze.github.io,https://cedric.namsoft.africa` (text, comma-separated)
    - `GITHUB_TOKEN` = the token from step 2 (**Secret**)
 5. The Worker URL is set in `const EP` at the bottom of `index.html`. The Worker is deployed by uploading `worker.js` directly (Cloudflare cannot clone this repository, which uses SHA-256 commit IDs).
 

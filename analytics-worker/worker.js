@@ -1,4 +1,4 @@
-// Anonymous visit counter for cedricmoudze.github.io/portfolio
+// Anonymous visit counter for cedric.namsoft.africa and cedricmoudze.github.io/portfolio
 // Runs as a Cloudflare Worker. It receives a small beacon from the site, adds
 // coarse location and network data that Cloudflare already attaches to the
 // request (country, region, city, time zone, network/company name), and appends
@@ -8,7 +8,7 @@
 // Secrets / variables (set in Cloudflare, never in this file):
 //   GITHUB_TOKEN   fine-grained token, "Contents: Read and write" on the log repo only
 //   LOG_REPO       e.g. cedricmoudze/portfolio-visits   (private repository)
-//   ALLOWED_ORIGIN https://cedricmoudze.github.io
+//   ALLOWED_ORIGIN comma-separated site origins, e.g. https://cedricmoudze.github.io,https://cedric.namsoft.africa
 //   GEO_CONTINENTS, GEO_COUNTRIES, GEO_LOCATION, GEO_PHONE, GEO_ROLES  see geo() below
 //   CV_REGIONAL_PATH  path of the regional CV inside the PRIVATE repo (served by /cv)
 //   CV_NEUTRAL_URL    public CV for everyone else
@@ -17,7 +17,9 @@ const HEADER = "utc_time,local_time,country,region,city,timezone,asn,network_or_
 
 export default {
   async fetch(req, env, ctx) {
-    const allowed = env.ALLOWED_ORIGIN || "https://cedricmoudze.github.io";
+    const origins = (env.ALLOWED_ORIGIN || "https://cedricmoudze.github.io,https://cedric.namsoft.africa").split(",").map((s) => s.trim()).filter(Boolean);
+    const origin = req.headers.get("Origin") || "";
+    const allowed = origins.includes(origin) ? origin : origins[0];
     const cors = {
       "Access-Control-Allow-Origin": allowed,
       "Access-Control-Allow-Methods": "POST, OPTIONS",
@@ -71,7 +73,7 @@ function regional(req, env) {
 async function cv(req, env, ctx) {
   const ua = req.headers.get("User-Agent") || "";
   const ref = req.headers.get("Referer") || "";
-  const neutral = env.CV_NEUTRAL_URL || "https://cedricmoudze.github.io/portfolio/Cedric-Moudze-Tatsum-CV.pdf";
+  const neutral = env.CV_NEUTRAL_URL || "https://cedric.namsoft.africa/Cedric-Moudze-Tatsum-CV.pdf";
   if (regional(req, env) && env.CV_REGIONAL_PATH) {
     const r = await fetch(`https://api.github.com/repos/${env.LOG_REPO}/contents/${env.CV_REGIONAL_PATH}`, {
       headers: {
