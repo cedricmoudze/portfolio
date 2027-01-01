@@ -1,6 +1,55 @@
 {
- "updated": "2026-12-31T19:57:01+00:00",
+ "updated": "2027-01-01T07:07:42+00:00",
  "items": [
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+   "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+   "date": "2027-01-01T07:02:29+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+   "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+   "date": "2027-01-01T06:54:38+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+   "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+   "date": "2027-01-01T05:47:13+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+   "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+   "date": "2027-01-01T02:03:26+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "BleepingComputer",
+   "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+   "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+   "date": "2026-12-31T20:56:54+00:00"
+  },
+  {
+   "topic": "Microsoft",
+   "source": "Microsoft Security",
+   "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+   "date": "2026-12-31T20:00:00+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "Kubernetes",
+   "title": "Kubernetes v1.38: Reporting Node Drain Progress",
+   "link": "https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/",
+   "date": "2026-12-31T18:30:00+00:00"
+  },
   {
    "topic": "DevOps",
    "source": "DevOps.com",
@@ -16,27 +65,6 @@
    "date": "2026-12-31T16:14:11+00:00"
   },
   {
-   "topic": "Cybersecurity",
-   "source": "BleepingComputer",
-   "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
-   "link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
-   "date": "2026-12-31T15:49:47+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
-   "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
-   "date": "2026-12-31T15:17:26+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "BleepingComputer",
-   "title": "Zoho confirms data breach after hackers compromise employee accounts",
-   "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
-   "date": "2026-12-31T14:45:30+00:00"
-  },
-  {
    "topic": "DevOps",
    "source": "DevOps.com",
    "title": "Best of 2026: GitHub Faces Scaling Issues as AI Development Surges",
@@ -44,25 +72,11 @@
    "date": "2026-12-31T14:00:00+00:00"
   },
   {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
-   "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
-   "date": "2026-12-31T11:54:01+00:00"
-  },
-  {
    "topic": "Digital transformation",
    "source": "CIO",
    "title": "The bottom line on what ‘business benefit’ really means",
    "link": "https://www.cio.com/article/4262214/the-bottom-line-on-what-business-benefit-really-means.html",
    "date": "2026-12-31T09:31:48+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
-   "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
-   "date": "2026-12-31T08:51:31+00:00"
   },
   {
    "topic": "Microsoft",
@@ -107,13 +121,6 @@
    "date": "2026-12-30T10:00:00+00:00"
   },
   {
-   "topic": "DevOps",
-   "source": "Kubernetes",
-   "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
-   "link": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/",
-   "date": "2026-12-29T18:30:00+00:00"
-  },
-  {
    "topic": "Digital transformation",
    "source": "CIO",
    "title": "Citrix cloud breach exposes customer data, triggers widespread credential reset warning",
@@ -154,13 +161,6 @@
    "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
    "date": "2026-12-23T03:35:12+00:00"
-  },
-  {
-   "topic": "Microsoft",
-   "source": "Microsoft Security",
-   "title": "Defending against a critical JSON.parse vulnerability in Node.js",
-   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
-   "date": "2026-12-23T02:43:08+00:00"
   },
   {
    "topic": "Education",
