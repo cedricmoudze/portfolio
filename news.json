@@ -1,33 +1,68 @@
 {
- "updated": "2027-01-01T07:07:42+00:00",
+ "updated": "2027-01-01T19:57:42+00:00",
  "items": [
+  {
+   "topic": "DevOps",
+   "source": "DevOps.com",
+   "title": "Best of 2026: Claude Code Remote Control Keeps Your Agent Local and Puts it in Your Pocket",
+   "link": "https://devops.com/best-of-2026-claude-code-remote-control-keeps-your-agent-local-and-puts-it-in-your-pocket",
+   "date": "2027-01-01T18:00:00+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "DevOps.com",
+   "title": "Most-Read Stories of 2026",
+   "link": "https://devops.com/most-read-stories-of-2026",
+   "date": "2027-01-01T16:00:00+00:00"
+  },
+  {
+   "topic": "DevOps",
+   "source": "DevOps.com",
+   "title": "Best of 2026: Meta Introduces Confucius Code Agent: A New Approach to AI-Powered Software Engineering",
+   "link": "https://devops.com/best-of-2026-meta-introduces-confucius-code-agent-a-new-approach-to-ai-powered-software-engineering",
+   "date": "2027-01-01T14:00:00+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "BleepingComputer",
+   "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+   "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+   "date": "2027-01-01T13:31:39+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+   "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+   "date": "2027-01-01T11:30:00+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+   "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+   "date": "2027-01-01T11:20:28+00:00"
+  },
+  {
+   "topic": "Cybersecurity",
+   "source": "The Hacker News",
+   "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+   "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+   "date": "2027-01-01T10:32:44+00:00"
+  },
+  {
+   "topic": "Digital transformation",
+   "source": "CIO",
+   "title": "10 AI predictions for 2027",
+   "link": "https://www.cio.com/article/3630070/12-ai-predictions-for-2025.html",
+   "date": "2027-01-01T10:00:00+00:00"
+  },
   {
    "topic": "Cybersecurity",
    "source": "The Hacker News",
    "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
    "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
    "date": "2027-01-01T07:02:29+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
-   "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
-   "date": "2027-01-01T06:54:38+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
-   "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
-   "date": "2027-01-01T05:47:13+00:00"
-  },
-  {
-   "topic": "Cybersecurity",
-   "source": "The Hacker News",
-   "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
-   "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
-   "date": "2027-01-01T02:03:26+00:00"
   },
   {
    "topic": "Cybersecurity",
@@ -58,20 +93,6 @@
    "date": "2026-12-31T18:00:00+00:00"
   },
   {
-   "topic": "Cybersecurity",
-   "source": "BleepingComputer",
-   "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
-   "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
-   "date": "2026-12-31T16:14:11+00:00"
-  },
-  {
-   "topic": "DevOps",
-   "source": "DevOps.com",
-   "title": "Best of 2026: GitHub Faces Scaling Issues as AI Development Surges",
-   "link": "https://devops.com/best-of-2026-github-faces-scaling-issues-as-ai-development-surges",
-   "date": "2026-12-31T14:00:00+00:00"
-  },
-  {
    "topic": "Digital transformation",
    "source": "CIO",
    "title": "The bottom line on what ‘business benefit’ really means",
@@ -87,24 +108,10 @@
   },
   {
    "topic": "DevOps",
-   "source": "DevOps.com",
-   "title": "Best of 2026: HashiCorp Suspends HCP Terraform Cloud Service After Intrusion",
-   "link": "https://devops.com/best-of-2026-hashicorp-suspends-hcp-terraform-cloud-service-after-intrusion",
-   "date": "2026-12-30T18:00:00+00:00"
-  },
-  {
-   "topic": "DevOps",
    "source": "GitHub Blog",
    "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
    "link": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
    "date": "2026-12-30T16:00:00+00:00"
-  },
-  {
-   "topic": "DevOps",
-   "source": "DevOps.com",
-   "title": "Best of 2026: GitHub Hit by Widespread Outage, Halting Work for Global Developers",
-   "link": "https://devops.com/best-of-2026-github-hit-by-widespread-outage-halting-work-for-global-developers",
-   "date": "2026-12-30T14:00:00+00:00"
   },
   {
    "topic": "Digital transformation",
@@ -119,13 +126,6 @@
    "title": "IT jobs report: AI and ML skills still calling the shots",
    "link": "https://www.cio.com/article/4201347/information-technology-jobs-report.html",
    "date": "2026-12-30T10:00:00+00:00"
-  },
-  {
-   "topic": "Digital transformation",
-   "source": "CIO",
-   "title": "Citrix cloud breach exposes customer data, triggers widespread credential reset warning",
-   "link": "https://www.cio.com/article/4265521/citrix-cloud-breach-exposes-customer-data-triggers-widespread-credential-reset-warning-2.html",
-   "date": "2026-12-29T14:55:58+00:00"
   },
   {
    "topic": "AI",
